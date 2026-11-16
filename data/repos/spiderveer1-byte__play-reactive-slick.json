@@ -1,0 +1,30 @@
+{
+  "repo": "spiderveer1-byte/play-reactive-slick",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/spiderveer1-byte/play-reactive-slick",
+  "description": "Play + Postgres starter template with a clean UI",
+  "homepage": null,
+  "language": "HTML",
+  "topics": [
+    "activator",
+    "css",
+    "database",
+    "html",
+    "javascript",
+    "knoldus",
+    "play-framework",
+    "sbt",
+    "scala",
+    "slick"
+  ],
+  "license": "MIT",
+  "stars": 149,
+  "forks": 0,
+  "open_issues": 0,
+  "created_at": "2026-11-06T14:29:06Z",
+  "pushed_at": "2026-11-16T00:27:51Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/287470748?v=4",
+  "last_seen": "2026-W46"
+}

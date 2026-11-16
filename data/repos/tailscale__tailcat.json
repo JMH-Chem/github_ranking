@@ -1,0 +1,19 @@
+{
+  "repo": "tailscale/tailcat",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/tailscale/tailcat",
+  "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
+  "homepage": "https://tailscale.com/tailcat",
+  "language": "Go",
+  "topics": [],
+  "license": "BSD-3-Clause",
+  "stars": 9960,
+  "forks": 460,
+  "open_issues": 47,
+  "created_at": "2024-10-29T17:21:12Z",
+  "pushed_at": "2026-11-15T05:25:13Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/48932923?v=4",
+  "last_seen": "2026-W46"
+}

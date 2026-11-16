@@ -1,0 +1,26 @@
+{
+  "repo": "Minireel/HGhub",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/Minireel/HGhub",
+  "description": "Plug-in media player",
+  "homepage": "https://minireel.github.io/HGhub/",
+  "language": "Rust",
+  "topics": [
+    "android",
+    "drama",
+    "free",
+    "movie-web-app",
+    "reels",
+    "windows"
+  ],
+  "license": null,
+  "stars": 9160,
+  "forks": 7434,
+  "open_issues": 6,
+  "created_at": "2026-11-03T14:04:27Z",
+  "pushed_at": "2026-11-16T05:55:45Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/328980256?v=4",
+  "last_seen": "2026-W46"
+}

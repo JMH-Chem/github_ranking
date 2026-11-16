@@ -1,0 +1,30 @@
+{
+  "repo": "zgsfsec/Full-Chain-Sentinel-System",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/zgsfsec/Full-Chain-Sentinel-System",
+  "description": "全链哨兵，是集Web 渗透、安卓 App 安全测试、iOS APP安全测试、攻防批量打点、自动化应急响应、开源漏洞监测、网络安全检查为一体的网络安全 Agent，用于安全服务交付自动化辅助，禁止用于非法用途。",
+  "homepage": null,
+  "language": "TypeScript",
+  "topics": [
+    "agent",
+    "blue-team",
+    "cybersecurity",
+    "cybersecurity-tools",
+    "pentest-tool",
+    "pentest-tools",
+    "pentesting-tools",
+    "security",
+    "security-tools",
+    "self-agent-id"
+  ],
+  "license": "MIT",
+  "stars": 956,
+  "forks": 283,
+  "open_issues": 0,
+  "created_at": "2026-10-16T04:05:37Z",
+  "pushed_at": "2026-11-16T05:27:57Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/88515720?v=4",
+  "last_seen": "2026-W46"
+}

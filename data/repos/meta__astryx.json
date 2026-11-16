@@ -1,0 +1,19 @@
+{
+  "repo": "meta/astryx",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/meta/astryx",
+  "description": "An open source design system that's fully customizable and agent ready",
+  "homepage": "http://astryx.atmeta.com",
+  "language": "TypeScript",
+  "topics": [],
+  "license": "MIT",
+  "stars": 29083,
+  "forks": 2275,
+  "open_issues": 719,
+  "created_at": "2026-01-09T16:20:32Z",
+  "pushed_at": "2026-11-16T06:15:28Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/69631?v=4",
+  "last_seen": "2026-W46"
+}

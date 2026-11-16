@@ -1,0 +1,29 @@
+{
+  "repo": "serveroshq/panel",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/serveroshq/panel",
+  "description": "The open source ServerOS panel: one place to run the Linux servers you already own.",
+  "homepage": "https://serveros.com",
+  "language": "PHP",
+  "topics": [
+    "agpl",
+    "control-panel",
+    "devops",
+    "laravel",
+    "open-source",
+    "self-hosted",
+    "server-management",
+    "serveros",
+    "vps"
+  ],
+  "license": "AGPL-3.0",
+  "stars": 856,
+  "forks": 66,
+  "open_issues": 19,
+  "created_at": "2026-11-09T00:47:33Z",
+  "pushed_at": "2026-11-15T20:01:06Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/300786045?v=4",
+  "last_seen": "2026-W46"
+}

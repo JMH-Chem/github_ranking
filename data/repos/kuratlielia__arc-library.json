@@ -1,0 +1,29 @@
+{
+  "repo": "kuratlielia/arc-library",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/kuratlielia/arc-library",
+  "description": "Arc Library: free, open source React components with calm motion. Copy the code or install with the shadcn CLI.",
+  "homepage": "https://uiarc.dev",
+  "language": "TypeScript",
+  "topics": [
+    "components",
+    "design-system",
+    "motion",
+    "nextjs",
+    "open-source",
+    "react",
+    "shadcn",
+    "typescript",
+    "ui-library"
+  ],
+  "license": "MIT",
+  "stars": 1287,
+  "forks": 60,
+  "open_issues": 10,
+  "created_at": "2026-09-24T11:29:16Z",
+  "pushed_at": "2026-11-01T14:16:10Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/82137127?v=4",
+  "last_seen": "2026-W46"
+}

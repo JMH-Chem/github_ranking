@@ -1,0 +1,33 @@
+{
+  "repo": "expo/exact",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/expo/exact",
+  "description": "Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can build it, run it, see it, and test it on every one of them.",
+  "homepage": null,
+  "language": "Rust",
+  "topics": [
+    "ai-agents",
+    "appkit",
+    "coding-agents",
+    "cross-platform",
+    "css",
+    "ios",
+    "linux",
+    "macos",
+    "native-apps",
+    "rust",
+    "swift",
+    "uikit",
+    "web"
+  ],
+  "license": "MIT",
+  "stars": 4356,
+  "forks": 114,
+  "open_issues": 86,
+  "created_at": "2026-11-02T01:29:01Z",
+  "pushed_at": "2026-11-16T06:09:42Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/12504344?v=4",
+  "last_seen": "2026-W46"
+}

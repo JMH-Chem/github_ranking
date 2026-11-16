@@ -1,0 +1,31 @@
+{
+  "repo": "milind-soni/OpenMausBot",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/milind-soni/OpenMausBot",
+  "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+  "homepage": "https://www.mausbot.com/",
+  "language": "TypeScript",
+  "topics": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "docker",
+    "electron",
+    "grok",
+    "grok-bot",
+    "grok-bot-alternative",
+    "self-hosted",
+    "typescript"
+  ],
+  "license": "Apache-2.0",
+  "stars": 23641,
+  "forks": 3288,
+  "open_issues": 1109,
+  "created_at": "2026-08-11T18:58:55Z",
+  "pushed_at": "2026-11-16T06:11:11Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/46266943?v=4",
+  "last_seen": "2026-W46"
+}

@@ -1,0 +1,141 @@
+{
+  "week": "2026-W46",
+  "start": "2026-11-09",
+  "end": "2026-11-15",
+  "captured_at": "2026-11-16T06:17:28+00:00",
+  "source": "https://github.com/trending?since=weekly",
+  "entries": [
+    {
+      "rank": 1,
+      "repo": "meta/astryx",
+      "stars_week": 13501,
+      "stars_total": 29083,
+      "forks": 2275,
+      "language": "TypeScript",
+      "prev_rank": null,
+      "is_new": true,
+      "weeks_on_chart": 1,
+      "streak": 1
+    },
+    {
+      "rank": 2,
+      "repo": "anthropics/skills",
+      "stars_week": 6077,
+      "stars_total": 195498,
+      "forks": 22976,
+      "language": "Python",
+      "prev_rank": 13,
+      "is_new": false,
+      "weeks_on_chart": 2,
+      "streak": 2
+    },
+    {
+      "rank": 3,
+      "repo": "sherlock-project/sherlock",
+      "stars_week": 10412,
+      "stars_total": 112664,
+      "forks": 13002,
+      "language": "Python",
+      "prev_rank": null,
+      "is_new": true,
+      "weeks_on_chart": 1,
+      "streak": 1
+    },
+    {
+      "rank": 4,
+      "repo": "backnotprop/plannotator",
+      "stars_week": 1719,
+      "stars_total": 12033,
+      "forks": 1113,
+      "language": "TypeScript",
+      "prev_rank": null,
+      "is_new": true,
+      "weeks_on_chart": 1,
+      "streak": 1
+    },
+    {
+      "rank": 5,
+      "repo": "vercel-labs/agent-browser",
+      "stars_week": 4217,
+      "stars_total": 51737,
+      "forks": 3620,
+      "language": "Rust",
+      "prev_rank": null,
+      "is_new": true,
+      "weeks_on_chart": 1,
+      "streak": 1
+    },
+    {
+      "rank": 6,
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "stars_week": 4548,
+      "stars_total": 72598,
+      "forks": 57598,
+      "language": "Python",
+      "prev_rank": null,
+      "is_new": true,
+      "weeks_on_chart": 1,
+      "streak": 1
+    },
+    {
+      "rank": 7,
+      "repo": "we-promise/sure",
+      "stars_week": 4556,
+      "stars_total": 15789,
+      "forks": 1383,
+      "language": "Ruby",
+      "prev_rank": null,
+      "is_new": true,
+      "weeks_on_chart": 1,
+      "streak": 1
+    },
+    {
+      "rank": 8,
+      "repo": "milind-soni/OpenMausBot",
+      "stars_week": 5463,
+      "stars_total": 23640,
+      "forks": 3288,
+      "language": "TypeScript",
+      "prev_rank": null,
+      "is_new": true,
+      "weeks_on_chart": 1,
+      "streak": 1
+    },
+    {
+      "rank": 9,
+      "repo": "google/elephant-goldfish-model",
+      "stars_week": 5060,
+      "stars_total": 19939,
+      "forks": 1482,
+      "language": "Python",
+      "prev_rank": null,
+      "is_new": true,
+      "weeks_on_chart": 1,
+      "streak": 1
+    },
+    {
+      "rank": 10,
+      "repo": "google-deepmind/mujoco",
+      "stars_week": 1922,
+      "stars_total": 18102,
+      "forks": 2215,
+      "language": "C++",
+      "prev_rank": null,
+      "is_new": true,
+      "weeks_on_chart": 1,
+      "streak": 1
+    },
+    {
+      "rank": 11,
+      "repo": "addyosmani/agent-skills",
+      "stars_week": 3889,
+      "stars_total": 118035,
+      "forks": 12349,
+      "language": "JavaScript",
+      "prev_rank": null,
+      "is_new": true,
+      "weeks_on_chart": 1,
+      "streak": 1
+    }
+  ]
+}

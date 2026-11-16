@@ -1,0 +1,26 @@
+{
+  "repo": "HolyArrs/HolyArrs",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/HolyArrs/HolyArrs",
+  "description": "One self-hosted app for your shows, movies and music.",
+  "homepage": "https://holyarrs.com",
+  "language": "Go",
+  "topics": [
+    "docker",
+    "homelab",
+    "jellyfin",
+    "media-server",
+    "plex",
+    "self-hosted"
+  ],
+  "license": "AGPL-3.0",
+  "stars": 1284,
+  "forks": 67,
+  "open_issues": 108,
+  "created_at": "2026-11-09T23:53:25Z",
+  "pushed_at": "2026-11-15T20:18:24Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/348458842?v=4",
+  "last_seen": "2026-W46"
+}

@@ -1,0 +1,19 @@
+{
+  "repo": "Lee-xeo/Claude-Cage",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/Lee-xeo/Claude-Cage",
+  "description": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
+  "homepage": "https://lee-xeo.github.io/Claude-Cage/",
+  "language": "Go",
+  "topics": [],
+  "license": "MIT",
+  "stars": 5852,
+  "forks": 662,
+  "open_issues": 132,
+  "created_at": "2026-10-31T15:07:08Z",
+  "pushed_at": "2026-11-16T01:48:19Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/120454108?v=4",
+  "last_seen": "2026-W46"
+}

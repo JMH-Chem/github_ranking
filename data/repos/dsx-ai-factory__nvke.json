@@ -1,0 +1,25 @@
+{
+  "repo": "dsx-ai-factory/nvke",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/dsx-ai-factory/nvke",
+  "description": "NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.",
+  "homepage": "https://docs.nvidia.com/nvke/",
+  "language": "Go",
+  "topics": [
+    "bare-metal",
+    "cluster-api",
+    "gpu",
+    "kubernetes",
+    "nvidia"
+  ],
+  "license": "Apache-2.0",
+  "stars": 1230,
+  "forks": 162,
+  "open_issues": 215,
+  "created_at": "2026-08-04T15:42:58Z",
+  "pushed_at": "2026-11-15T01:47:35Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/311157577?v=4",
+  "last_seen": "2026-W46"
+}

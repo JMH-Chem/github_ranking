@@ -1,0 +1,26 @@
+{
+  "repo": "addyosmani/agent-skills",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/addyosmani/agent-skills",
+  "description": "Production-grade engineering skills for AI coding agents.",
+  "homepage": "https://skills.addy.ie",
+  "language": "JavaScript",
+  "topics": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "cursor",
+    "skills"
+  ],
+  "license": "MIT",
+  "stars": 118035,
+  "forks": 12349,
+  "open_issues": 130,
+  "created_at": "2026-02-15T20:20:26Z",
+  "pushed_at": "2026-11-14T04:33:56Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/110953?v=4",
+  "last_seen": "2026-W46"
+}

@@ -1,0 +1,28 @@
+{
+  "repo": "patch-gg/pixelfx",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/patch-gg/pixelfx",
+  "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+  "homepage": "https://patch-gg.github.io/pixelfx/",
+  "language": "JavaScript",
+  "topics": [
+    "agent-skills",
+    "animation",
+    "canvas",
+    "claude-code-plugin",
+    "gamedev",
+    "pixel-art",
+    "sprite-sheet",
+    "vfx"
+  ],
+  "license": "MIT",
+  "stars": 7633,
+  "forks": 998,
+  "open_issues": 13,
+  "created_at": "2026-10-30T06:43:25Z",
+  "pushed_at": "2026-11-13T08:43:39Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/337959018?v=4",
+  "last_seen": "2026-W46"
+}

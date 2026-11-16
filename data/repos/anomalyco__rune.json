@@ -1,0 +1,19 @@
+{
+  "repo": "anomalyco/rune",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/anomalyco/rune",
+  "description": "Rune: Native UI framework",
+  "homepage": null,
+  "language": "Rust",
+  "topics": [],
+  "license": "MIT",
+  "stars": 7255,
+  "forks": 286,
+  "open_issues": 421,
+  "created_at": "2026-10-22T05:51:40Z",
+  "pushed_at": "2026-11-16T04:59:27Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
+  "last_seen": "2026-W46"
+}

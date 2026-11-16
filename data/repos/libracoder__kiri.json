@@ -1,0 +1,27 @@
+{
+  "repo": "libracoder/kiri",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/libracoder/kiri",
+  "description": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
+  "homepage": "https://runkiri.com",
+  "language": "Rust",
+  "topics": [
+    "containers",
+    "docker",
+    "kubernetes",
+    "linux",
+    "macos",
+    "oci",
+    "windows"
+  ],
+  "license": "Apache-2.0",
+  "stars": 7112,
+  "forks": 320,
+  "open_issues": 124,
+  "created_at": "2026-11-02T16:11:30Z",
+  "pushed_at": "2026-11-16T04:47:52Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/32944039?v=4",
+  "last_seen": "2026-W46"
+}

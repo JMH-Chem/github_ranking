@@ -1,0 +1,26 @@
+{
+  "repo": "opencoredev/islandcn",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/opencoredev/islandcn",
+  "description": "The open-source Dynamic Island for React, installed with shadcn.",
+  "homepage": "https://islandcn.dev",
+  "language": "TypeScript",
+  "topics": [
+    "dynamic-island",
+    "nextjs",
+    "react",
+    "shadcn",
+    "typescript",
+    "ui-components"
+  ],
+  "license": "MIT",
+  "stars": 743,
+  "forks": 62,
+  "open_issues": 0,
+  "created_at": "2026-11-13T11:50:50Z",
+  "pushed_at": "2026-11-13T15:14:36Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/218007078?v=4",
+  "last_seen": "2026-W46"
+}

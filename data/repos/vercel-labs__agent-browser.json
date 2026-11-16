@@ -1,0 +1,19 @@
+{
+  "repo": "vercel-labs/agent-browser",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/vercel-labs/agent-browser",
+  "description": "Browser automation CLI for AI agents",
+  "homepage": "https://agent-browser.dev",
+  "language": "Rust",
+  "topics": [],
+  "license": "Apache-2.0",
+  "stars": 51737,
+  "forks": 3620,
+  "open_issues": 588,
+  "created_at": "2026-01-11T05:38:15Z",
+  "pushed_at": "2026-11-15T12:43:23Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/108547162?v=4",
+  "last_seen": "2026-W46"
+}

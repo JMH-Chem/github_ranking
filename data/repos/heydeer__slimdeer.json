@@ -1,0 +1,30 @@
+{
+  "repo": "heydeer/slimdeer",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/heydeer/slimdeer",
+  "description": "Smaller images, same picture. Compress PNGs to PNG or WebP with automatic quality. PNG output is 8–12% smaller than TinyPNG at equal quality on the median image. Command line and browser.",
+  "homepage": "https://heydeer.ai/open-source/pngdeer",
+  "language": "Rust",
+  "topics": [
+    "cli",
+    "color-quantization",
+    "image-compression",
+    "png",
+    "png-compression",
+    "rust",
+    "tinypng",
+    "tinypng-alternative",
+    "tinypng-cli",
+    "webassembly"
+  ],
+  "license": "MIT",
+  "stars": 562,
+  "forks": 47,
+  "open_issues": 2,
+  "created_at": "2026-10-25T05:09:24Z",
+  "pushed_at": "2026-11-04T05:09:50Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/331110110?v=4",
+  "last_seen": "2026-W46"
+}

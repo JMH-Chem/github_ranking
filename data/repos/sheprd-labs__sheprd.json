@@ -1,0 +1,29 @@
+{
+  "repo": "sheprd-labs/sheprd",
+  "first_seen": "2026-W46",
+  "url": "https://github.com/sheprd-labs/sheprd",
+  "description": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.",
+  "homepage": "https://sheprd.org",
+  "language": "Rust",
+  "topics": [
+    "ai-agents",
+    "desktop-app",
+    "developer-tools",
+    "git-worktrees",
+    "gpui",
+    "herdr",
+    "macos",
+    "rust",
+    "terminal"
+  ],
+  "license": "Apache-2.0",
+  "stars": 2307,
+  "forks": 202,
+  "open_issues": 160,
+  "created_at": "2026-09-20T05:22:39Z",
+  "pushed_at": "2026-11-16T06:15:59Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/351814903?v=4",
+  "last_seen": "2026-W46"
+}
