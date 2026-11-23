@@ -1,0 +1,25 @@
+{
+  "repo": "ag-ui-protocol/ag-ui",
+  "first_seen": "2026-W47",
+  "url": "https://github.com/ag-ui-protocol/ag-ui",
+  "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+  "homepage": "https://ag-ui.com",
+  "language": "TypeScript",
+  "topics": [
+    "ag-ui-protocol",
+    "agent-frontend",
+    "agent-ui",
+    "agentic-workflow",
+    "ai-agents"
+  ],
+  "license": "MIT",
+  "stars": 21255,
+  "forks": 2160,
+  "open_issues": 607,
+  "created_at": "2025-05-07T12:49:37Z",
+  "pushed_at": "2026-11-22T21:50:14Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/209775067?v=4",
+  "last_seen": "2026-W47"
+}

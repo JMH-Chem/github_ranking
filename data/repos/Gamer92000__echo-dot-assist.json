@@ -1,0 +1,27 @@
+{
+  "repo": "Gamer92000/echo-dot-assist",
+  "first_seen": "2026-W47",
+  "url": "https://github.com/Gamer92000/echo-dot-assist",
+  "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+  "homepage": null,
+  "language": "C",
+  "topics": [
+    "assist",
+    "echo-dot",
+    "esphome-api",
+    "home-assistant",
+    "music-assistant",
+    "sendspin",
+    "voice-assistant"
+  ],
+  "license": "MIT",
+  "stars": 1452,
+  "forks": 124,
+  "open_issues": 57,
+  "created_at": "2026-09-21T22:04:22Z",
+  "pushed_at": "2026-11-19T22:18:36Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/42619277?v=4",
+  "last_seen": "2026-W47"
+}

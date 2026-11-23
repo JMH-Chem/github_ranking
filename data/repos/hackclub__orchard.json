@@ -1,0 +1,31 @@
+{
+  "repo": "hackclub/orchard",
+  "first_seen": "2026-W47",
+  "url": "https://github.com/hackclub/orchard",
+  "description": "Open-source, self-hosted Deployment Platform. Deploy from Git to your own server with one command.",
+  "homepage": "https://orchard.hackclub.com",
+  "language": "TypeScript",
+  "topics": [
+    "deployment",
+    "docker",
+    "hackclub",
+    "homelab",
+    "kubernetes",
+    "mcp",
+    "paas",
+    "paas-devops",
+    "postgresql",
+    "self-hosted",
+    "selfhosted"
+  ],
+  "license": "AGPL-3.0",
+  "stars": 127,
+  "forks": 9,
+  "open_issues": 12,
+  "created_at": "2026-11-17T03:13:58Z",
+  "pushed_at": "2026-11-19T16:55:46Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/5633654?v=4",
+  "last_seen": "2026-W47"
+}

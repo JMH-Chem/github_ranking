@@ -1,0 +1,31 @@
+{
+  "repo": "getarcaneapp/arcane",
+  "first_seen": "2026-W47",
+  "url": "https://github.com/getarcaneapp/arcane",
+  "description": "Modern Docker Management, Designed for Everyone",
+  "homepage": "https://getarcane.app",
+  "language": "Go",
+  "topics": [
+    "compose",
+    "container-management",
+    "containers",
+    "docker",
+    "docker-compose",
+    "docker-management",
+    "go",
+    "self-hosted",
+    "sveltekit",
+    "typescript",
+    "web-ui"
+  ],
+  "license": "BSD-3-Clause",
+  "stars": 10317,
+  "forks": 585,
+  "open_issues": 25,
+  "created_at": "2025-04-19T00:43:29Z",
+  "pushed_at": "2026-11-23T05:20:49Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
+  "last_seen": "2026-W47"
+}

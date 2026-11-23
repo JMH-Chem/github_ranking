@@ -1,0 +1,25 @@
+{
+  "repo": "piomin/ai-software-factory",
+  "first_seen": "2026-W47",
+  "url": "https://github.com/piomin/ai-software-factory",
+  "description": "AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM",
+  "homepage": null,
+  "language": "Dockerfile",
+  "topics": [
+    "claude-code",
+    "kubernetes",
+    "opencode",
+    "tekton",
+    "vllm"
+  ],
+  "license": null,
+  "stars": 138,
+  "forks": 24,
+  "open_issues": 0,
+  "created_at": "2026-11-18T22:42:16Z",
+  "pushed_at": "2026-11-21T18:04:46Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/2892502?v=4",
+  "last_seen": "2026-W47"
+}

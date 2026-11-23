@@ -1,0 +1,30 @@
+{
+  "repo": "mmclucknorrismm/cmangos-helm",
+  "first_seen": "2026-W47",
+  "url": "https://github.com/mmclucknorrismm/cmangos-helm",
+  "description": "CMaNGOS Helm: Wield the Helm, Command Your Realm",
+  "homepage": null,
+  "language": "HTML",
+  "topics": [
+    "game-server",
+    "helm",
+    "helm-chart",
+    "homelab",
+    "kubernetes",
+    "mangos",
+    "tbc",
+    "vanilla-wow",
+    "wow-emulator",
+    "wrath-of-the-lich-king"
+  ],
+  "license": "MIT",
+  "stars": 153,
+  "forks": 0,
+  "open_issues": 0,
+  "created_at": "2026-11-15T19:39:38Z",
+  "pushed_at": "2026-11-23T04:59:16Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/195990453?v=4",
+  "last_seen": "2026-W47"
+}

@@ -1,0 +1,28 @@
+{
+  "repo": "ChromeDevTools/chrome-devtools-mcp",
+  "first_seen": "2026-W47",
+  "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "description": "Chrome DevTools for coding agents",
+  "homepage": "https://developer.chrome.com/docs/devtools/agents",
+  "language": "TypeScript",
+  "topics": [
+    "browser",
+    "chrome",
+    "chrome-devtools",
+    "debugging",
+    "devtools",
+    "mcp",
+    "mcp-server",
+    "puppeteer"
+  ],
+  "license": "Apache-2.0",
+  "stars": 58906,
+  "forks": 4920,
+  "open_issues": 139,
+  "created_at": "2025-09-11T10:39:55Z",
+  "pushed_at": "2026-11-23T05:21:32Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/11260967?v=4",
+  "last_seen": "2026-W47"
+}

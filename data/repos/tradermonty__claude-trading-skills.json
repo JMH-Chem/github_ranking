@@ -1,0 +1,19 @@
+{
+  "repo": "tradermonty/claude-trading-skills",
+  "first_seen": "2026-W47",
+  "url": "https://github.com/tradermonty/claude-trading-skills",
+  "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+  "homepage": "https://tradermonty.github.io/claude-trading-skills/",
+  "language": "Python",
+  "topics": [],
+  "license": "MIT",
+  "stars": 7841,
+  "forks": 1502,
+  "open_issues": 51,
+  "created_at": "2025-10-19T16:37:29Z",
+  "pushed_at": "2026-11-23T06:39:33Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/205491838?v=4",
+  "last_seen": "2026-W47"
+}

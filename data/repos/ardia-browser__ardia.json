@@ -1,0 +1,19 @@
+{
+  "repo": "ardia-browser/ardia",
+  "first_seen": "2026-W47",
+  "url": "https://github.com/ardia-browser/ardia",
+  "description": "A free Chromium browser for the Mac: Arc's sidebar, Dia's polish. Chat on Discord: discord.gg/TdhuXrbcA6",
+  "homepage": "https://ardia.dev",
+  "language": "TypeScript",
+  "topics": [],
+  "license": "GPL-3.0",
+  "stars": 2858,
+  "forks": 378,
+  "open_issues": 1167,
+  "created_at": "2026-06-19T19:56:08Z",
+  "pushed_at": "2026-11-23T07:26:55Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/355555179?v=4",
+  "last_seen": "2026-W47"
+}

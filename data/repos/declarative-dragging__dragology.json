@@ -1,0 +1,25 @@
+{
+  "repo": "declarative-dragging/dragology",
+  "first_seen": "2026-W47",
+  "url": "https://github.com/declarative-dragging/dragology",
+  "description": "Declarative dragging for SVG on the web",
+  "homepage": "https://declarative-dragging.github.io",
+  "language": "TypeScript",
+  "topics": [
+    "direct-manipulation",
+    "drag-and-drop",
+    "react",
+    "svg",
+    "typescript"
+  ],
+  "license": "MIT",
+  "stars": 822,
+  "forks": 33,
+  "open_issues": 4,
+  "created_at": "2026-10-29T01:58:11Z",
+  "pushed_at": "2026-11-19T10:18:27Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/272422100?v=4",
+  "last_seen": "2026-W47"
+}

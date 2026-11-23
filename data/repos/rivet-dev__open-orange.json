@@ -1,0 +1,30 @@
+{
+  "repo": "rivet-dev/open-orange",
+  "first_seen": "2026-W47",
+  "url": "https://github.com/rivet-dev/open-orange",
+  "description": "Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers.",
+  "homepage": "https://openorange.dev",
+  "language": "TypeScript",
+  "topics": [
+    "cloudflare",
+    "cloudflare-workers",
+    "durable-objects",
+    "nodejs",
+    "rivet",
+    "self-hosted",
+    "serverless",
+    "sqlite",
+    "typescript",
+    "wrangler"
+  ],
+  "license": "Apache-2.0",
+  "stars": 707,
+  "forks": 30,
+  "open_issues": 13,
+  "created_at": "2026-11-12T00:44:12Z",
+  "pushed_at": "2026-11-22T15:05:09Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/57733614?v=4",
+  "last_seen": "2026-W47"
+}
