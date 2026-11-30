@@ -1,0 +1,327 @@
+{
+  "week": "2026-W48",
+  "generated_at": "2026-11-30T08:05:54+00:00",
+  "categories": [
+    {
+      "key": "ai-llm",
+      "name": "AI·LLM·에이전트",
+      "repos": [
+        {
+          "repo": "nexu-io/opengame",
+          "score": 11.4305,
+          "stars_week": 3854,
+          "stars_week_estimated": true,
+          "stars": 3854,
+          "age_days": 4,
+          "reason": "최근 7일 ★ 약 +3,854 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "alesha-pro/llm.asm",
+          "score": 11.429,
+          "stars_week": 3850,
+          "stars_week_estimated": true,
+          "stars": 3850,
+          "age_days": 5,
+          "reason": "최근 7일 ★ 약 +3,850 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "DeadInternetStudios/100x-engineer-skill",
+          "score": 10.8343,
+          "stars_week": 2505,
+          "stars_week_estimated": true,
+          "stars": 2505,
+          "age_days": 6,
+          "reason": "최근 7일 ★ 약 +2,505 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "erkamyaman/safe-anything",
+          "score": 9.4089,
+          "stars_week": 894,
+          "stars_week_estimated": true,
+          "stars": 894,
+          "age_days": 7,
+          "reason": "최근 7일 ★ 약 +894 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "INK-Q/agy-fast",
+          "score": 8.1052,
+          "stars_week": 1787,
+          "stars_week_estimated": true,
+          "stars": 2808,
+          "age_days": 11,
+          "reason": "최근 7일 ★ 약 +1,787 (추정) · 공개 11일 차"
+        }
+      ]
+    },
+    {
+      "key": "devtools",
+      "name": "개발 도구·CLI·생산성",
+      "repos": [
+        {
+          "repo": "flint63-code/gitdesk-windows",
+          "score": 10.1458,
+          "stars_week": 1523,
+          "stars_week_estimated": true,
+          "stars": 1523,
+          "age_days": 2,
+          "reason": "최근 7일 ★ 약 +1,523 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "beautifulrem/tdl-next",
+          "score": 9.651,
+          "stars_week": 1065,
+          "stars_week_estimated": true,
+          "stars": 1065,
+          "age_days": 3,
+          "reason": "최근 7일 ★ 약 +1,065 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "pithings/unkernel",
+          "score": 6.7149,
+          "stars_week": 1801,
+          "stars_week_estimated": true,
+          "stars": 4374,
+          "age_days": 17,
+          "reason": "최근 7일 ★ 약 +1,801 (추정) · 공개 17일 차"
+        },
+        {
+          "repo": "seanhowarthdev/Roam-Control",
+          "score": 2.6915,
+          "stars_week": 180,
+          "stars_week_estimated": true,
+          "stars": 2213,
+          "age_days": 86,
+          "reason": "최근 7일 ★ 약 +180 (추정) · 공개 86일 차"
+        },
+        {
+          "repo": "tobi/qmd",
+          "score": 2.6474,
+          "stars_week": 396,
+          "stars_week_estimated": false,
+          "stars": 31728,
+          "age_days": 356,
+          "reason": "이번 주 ★ +396 · 2025년 시작"
+        }
+      ]
+    },
+    {
+      "key": "web",
+      "name": "웹·프론트엔드",
+      "repos": [
+        {
+          "repo": "linjiejim/ohmwork",
+          "score": 9.4813,
+          "stars_week": 942,
+          "stars_week_estimated": true,
+          "stars": 942,
+          "age_days": 6,
+          "reason": "최근 7일 ★ 약 +942 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "RMvdesi/obsidian-prism",
+          "score": 7.5364,
+          "stars_week": 1860,
+          "stars_week_estimated": true,
+          "stars": 3454,
+          "age_days": 13,
+          "reason": "최근 7일 ★ 약 +1,860 (추정) · 공개 13일 차"
+        },
+        {
+          "repo": "ardia-browser/ardia",
+          "score": 3.4373,
+          "stars_week": 562,
+          "stars_week_estimated": false,
+          "stars": 3376,
+          "age_days": 163,
+          "reason": "이번 주 ★ +562 · 공개 163일 차"
+        },
+        {
+          "repo": "declarative-dragging/dragology",
+          "score": 3.2203,
+          "stars_week": 190,
+          "stars_week_estimated": true,
+          "stars": 867,
+          "age_days": 32,
+          "reason": "최근 7일 ★ 약 +190 (추정) · 공개 32일 차"
+        },
+        {
+          "repo": "ngocanhnckh/renderlint",
+          "score": 3.061,
+          "stars_week": 163,
+          "stars_week_estimated": true,
+          "stars": 813,
+          "age_days": 35,
+          "reason": "최근 7일 ★ 약 +163 (추정) · 공개 35일 차"
+        }
+      ]
+    },
+    {
+      "key": "infra",
+      "name": "백엔드·인프라·DevOps",
+      "repos": [
+        {
+          "repo": "kimriverogacu15-png/cmangos-helm-charts",
+          "score": 7.4282,
+          "stars_week": 213,
+          "stars_week_estimated": true,
+          "stars": 213,
+          "age_days": 3,
+          "reason": "최근 7일 ★ 약 +213 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "floprey2/microsoft-powerpoint-guide",
+          "score": 7.4021,
+          "stars_week": 209,
+          "stars_week_estimated": true,
+          "stars": 209,
+          "age_days": 3,
+          "reason": "최근 7일 ★ 약 +209 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "Goblinmine/homelab-diagram",
+          "score": 5.333,
+          "stars_week": 678,
+          "stars_week_estimated": true,
+          "stars": 2132,
+          "age_days": 22,
+          "reason": "최근 7일 ★ 약 +678 (추정) · 공개 22일 차"
+        },
+        {
+          "repo": "2hjaito/davish",
+          "score": 2.9526,
+          "stars_week": 132,
+          "stars_week_estimated": true,
+          "stars": 642,
+          "age_days": 34,
+          "reason": "최근 7일 ★ 약 +132 (추정) · 공개 34일 차"
+        },
+        {
+          "repo": "OpenTodoApp/OpenTodo",
+          "score": 2.6527,
+          "stars_week": 117,
+          "stars_week_estimated": true,
+          "stars": 856,
+          "age_days": 51,
+          "reason": "최근 7일 ★ 약 +117 (추정) · 공개 51일 차"
+        }
+      ]
+    },
+    {
+      "key": "data",
+      "name": "데이터·DB·ML 엔지니어링",
+      "repos": [
+        {
+          "repo": "gary23w/f-ck_data_brokers",
+          "score": 10.8209,
+          "stars_week": 2481,
+          "stars_week_estimated": true,
+          "stars": 2481,
+          "age_days": 3,
+          "reason": "최근 7일 ★ 약 +2,481 (추정) · 공개 일주일 이내"
+        }
+      ]
+    },
+    {
+      "key": "security",
+      "name": "보안",
+      "repos": [
+        {
+          "repo": "sresarehumantoo/ARTEX-CC",
+          "score": 7.4526,
+          "stars_week": 336,
+          "stars_week_estimated": true,
+          "stars": 384,
+          "age_days": 8,
+          "reason": "최근 7일 ★ 약 +336 (추정) · 공개 8일 차"
+        },
+        {
+          "repo": "kolline17-cell/noid-privacy-hardening-tool",
+          "score": 7.4282,
+          "stars_week": 213,
+          "stars_week_estimated": true,
+          "stars": 213,
+          "age_days": 3,
+          "reason": "최근 7일 ★ 약 +213 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "Venky7514/Stalker-Search",
+          "score": 6.0034,
+          "stars_week": 107,
+          "stars_week_estimated": true,
+          "stars": 122,
+          "age_days": 8,
+          "reason": "최근 7일 ★ 약 +107 (추정) · 공개 8일 차"
+        },
+        {
+          "repo": "vulnix0x4/a-better-antivirus",
+          "score": 5.3273,
+          "stars_week": 204,
+          "stars_week_estimated": true,
+          "stars": 379,
+          "age_days": 13,
+          "reason": "최근 7일 ★ 약 +204 (추정) · 공개 13일 차"
+        },
+        {
+          "repo": "shirudo-dev/shirudo",
+          "score": 3.3476,
+          "stars_week": 375,
+          "stars_week_estimated": true,
+          "stars": 2517,
+          "age_days": 47,
+          "reason": "최근 7일 ★ 약 +375 (추정) · 공개 47일 차"
+        }
+      ]
+    },
+    {
+      "key": "etc",
+      "name": "모바일·게임·그래픽스·기타",
+      "repos": [
+        {
+          "repo": "Marvisak/VIctory",
+          "score": 13.2624,
+          "stars_week": 14479,
+          "stars_week_estimated": true,
+          "stars": 14479,
+          "age_days": 6,
+          "reason": "최근 7일 ★ 약 +14,479 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "trustno1-coder/VIctory-NVIDIA",
+          "score": 12.7358,
+          "stars_week": 9897,
+          "stars_week_estimated": true,
+          "stars": 9897,
+          "age_days": 4,
+          "reason": "최근 7일 ★ 약 +9,897 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "4lwayz/portwatch-vi",
+          "score": 11.2986,
+          "stars_week": 6794,
+          "stars_week_estimated": true,
+          "stars": 7765,
+          "age_days": 8,
+          "reason": "최근 7일 ★ 약 +6,794 (추정) · 공개 8일 차"
+        },
+        {
+          "repo": "xcl-dev/xcl",
+          "score": 10.6078,
+          "stars_week": 6918,
+          "stars_week_estimated": true,
+          "stars": 8895,
+          "age_days": 9,
+          "reason": "최근 7일 ★ 약 +6,918 (추정) · 공개 9일 차"
+        },
+        {
+          "repo": "AFK-surf/xnulinux",
+          "score": 9.8646,
+          "stars_week": 3723,
+          "stars_week_estimated": true,
+          "stars": 4787,
+          "age_days": 9,
+          "reason": "최근 7일 ★ 약 +3,723 (추정) · 공개 9일 차"
+        }
+      ]
+    }
+  ]
+}
