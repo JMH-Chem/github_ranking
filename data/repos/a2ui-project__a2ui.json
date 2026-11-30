@@ -1,0 +1,32 @@
+{
+  "repo": "a2ui-project/a2ui",
+  "first_seen": "2026-W48",
+  "url": "https://github.com/a2ui-project/a2ui",
+  "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+  "homepage": "https://a2ui.org/",
+  "language": "TypeScript",
+  "topics": [
+    "a2a",
+    "a2ui",
+    "agent",
+    "angular",
+    "flutter",
+    "generative-ui",
+    "jetpack-compose",
+    "lit",
+    "llm",
+    "mcp",
+    "react",
+    "swiftui"
+  ],
+  "license": "Apache-2.0",
+  "stars": 19065,
+  "forks": 1515,
+  "open_issues": 527,
+  "created_at": "2025-09-24T23:14:02Z",
+  "pushed_at": "2026-11-30T00:27:08Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/265316950?v=4",
+  "last_seen": "2026-W48"
+}

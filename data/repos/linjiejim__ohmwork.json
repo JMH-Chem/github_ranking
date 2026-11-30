@@ -1,0 +1,26 @@
+{
+  "repo": "linjiejim/ohmwork",
+  "first_seen": "2026-W48",
+  "url": "https://github.com/linjiejim/ohmwork",
+  "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
+  "homepage": "https://ohmwork.linjiejim.com",
+  "language": "TypeScript",
+  "topics": [
+    "education",
+    "electronics",
+    "learning",
+    "mdx",
+    "react",
+    "simulation"
+  ],
+  "license": "MIT",
+  "stars": 942,
+  "forks": 75,
+  "open_issues": 1,
+  "created_at": "2026-11-24T05:08:10Z",
+  "pushed_at": "2026-11-30T06:39:03Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/18286145?v=4",
+  "last_seen": "2026-W48"
+}

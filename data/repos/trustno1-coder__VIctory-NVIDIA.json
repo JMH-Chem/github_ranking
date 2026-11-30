@@ -1,0 +1,26 @@
+{
+  "repo": "trustno1-coder/VIctory-NVIDIA",
+  "first_seen": "2026-W48",
+  "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+  "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+  "homepage": null,
+  "language": "Rust",
+  "topics": [
+    "compatibility-layer",
+    "directx-12",
+    "dlss",
+    "frame-generation",
+    "nvidia",
+    "rust"
+  ],
+  "license": "GPL-3.0",
+  "stars": 9897,
+  "forks": 3017,
+  "open_issues": 1950,
+  "created_at": "2026-11-25T23:35:29Z",
+  "pushed_at": "2026-11-29T22:54:50Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/361337194?v=4",
+  "last_seen": "2026-W48"
+}

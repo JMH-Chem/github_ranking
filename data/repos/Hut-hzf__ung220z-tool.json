@@ -1,0 +1,19 @@
+{
+  "repo": "Hut-hzf/ung220z-tool",
+  "first_seen": "2026-W48",
+  "url": "https://github.com/Hut-hzf/ung220z-tool",
+  "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+  "homepage": null,
+  "language": "Python",
+  "topics": [],
+  "license": "MIT",
+  "stars": 6269,
+  "forks": 1367,
+  "open_issues": 28,
+  "created_at": "2026-11-15T11:16:46Z",
+  "pushed_at": "2026-11-29T07:19:49Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/192405006?v=4",
+  "last_seen": "2026-W48"
+}

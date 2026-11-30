@@ -1,0 +1,19 @@
+{
+  "repo": "AFK-surf/xnulinux",
+  "first_seen": "2026-W48",
+  "url": "https://github.com/AFK-surf/xnulinux",
+  "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+  "homepage": null,
+  "language": "C",
+  "topics": [],
+  "license": null,
+  "stars": 4787,
+  "forks": 255,
+  "open_issues": 38,
+  "created_at": "2026-11-20T10:18:31Z",
+  "pushed_at": "2026-11-29T15:21:20Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/221804798?v=4",
+  "last_seen": "2026-W48"
+}

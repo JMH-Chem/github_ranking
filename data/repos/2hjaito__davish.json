@@ -1,0 +1,27 @@
+{
+  "repo": "2hjaito/davish",
+  "first_seen": "2026-W48",
+  "url": "https://github.com/2hjaito/davish",
+  "description": "Your server, as a desktop. A lightweight SSH client with an OS-like UI. Nothing to install on the server.",
+  "homepage": "https://davish.app",
+  "language": "Go",
+  "topics": [
+    "devops",
+    "linux",
+    "server-management",
+    "server-monitor",
+    "ssh",
+    "ssh-client",
+    "terminal"
+  ],
+  "license": "GPL-3.0",
+  "stars": 642,
+  "forks": 52,
+  "open_issues": 33,
+  "created_at": "2026-10-26T16:57:09Z",
+  "pushed_at": "2026-11-30T01:23:55Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/89396036?v=4",
+  "last_seen": "2026-W48"
+}
