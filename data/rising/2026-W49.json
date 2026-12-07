@@ -1,0 +1,363 @@
+{
+  "week": "2026-W49",
+  "generated_at": "2026-12-07T07:59:31+00:00",
+  "categories": [
+    {
+      "key": "ai-llm",
+      "name": "AI·LLM·에이전트",
+      "repos": [
+        {
+          "repo": "wrong-nebula/forma",
+          "score": 12.9751,
+          "stars_week": 11765,
+          "stars_week_estimated": true,
+          "stars": 11765,
+          "age_days": 4,
+          "reason": "최근 7일 ★ 약 +11,765 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "seeARMS/keystone",
+          "score": 9.8468,
+          "stars_week": 1227,
+          "stars_week_estimated": true,
+          "stars": 1227,
+          "age_days": 5,
+          "reason": "최근 7일 ★ 약 +1,227 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "sherwinvishesh/clara",
+          "score": 7.4118,
+          "stars_week": 685,
+          "stars_week_estimated": true,
+          "stars": 979,
+          "age_days": 10,
+          "reason": "최근 7일 ★ 약 +685 (추정) · 공개 10일 차"
+        },
+        {
+          "repo": "ethanplusai/designtaste",
+          "score": 7.1177,
+          "stars_week": 170,
+          "stars_week_estimated": true,
+          "stars": 170,
+          "age_days": 3,
+          "reason": "최근 7일 ★ 약 +170 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "RinDig/icm-architect",
+          "score": 6.8185,
+          "stars_week": 4453,
+          "stars_week_estimated": false,
+          "stars": 7689,
+          "age_days": 141,
+          "reason": "이번 주 ★ +4,453 · 전체 스타의 58%가 이번 주 유입 · 공개 141일 차"
+        }
+      ]
+    },
+    {
+      "key": "devtools",
+      "name": "개발 도구·CLI·생산성",
+      "repos": [
+        {
+          "repo": "Wangdev0/ebti",
+          "score": 9.7572,
+          "stars_week": 1150,
+          "stars_week_estimated": true,
+          "stars": 1150,
+          "age_days": 6,
+          "reason": "최근 7일 ★ 약 +1,150 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "Henglie/Evihcra",
+          "score": 8.3493,
+          "stars_week": 676,
+          "stars_week_estimated": true,
+          "stars": 772,
+          "age_days": 8,
+          "reason": "최근 7일 ★ 약 +676 (추정) · 공개 8일 차"
+        },
+        {
+          "repo": "WhiteBr1ck/agy-powertools",
+          "score": 6.3154,
+          "stars_week": 1770,
+          "stars_week_estimated": true,
+          "stars": 5058,
+          "age_days": 20,
+          "reason": "최근 7일 ★ 약 +1,770 (추정) · 공개 20일 차"
+        },
+        {
+          "repo": "Alishahryar1/free-claude-code",
+          "score": 3.8551,
+          "stars_week": 3869,
+          "stars_week_estimated": false,
+          "stars": 77866,
+          "age_days": 312,
+          "reason": "이번 주 ★ +3,869 · 2026년 시작"
+        },
+        {
+          "repo": "HKUDS/CLI-Anything",
+          "score": 3.8179,
+          "stars_week": 3567,
+          "stars_week_estimated": false,
+          "stars": 71587,
+          "age_days": 273,
+          "reason": "이번 주 ★ +3,567 · 2026년 시작"
+        }
+      ]
+    },
+    {
+      "key": "web",
+      "name": "웹·프론트엔드",
+      "repos": [
+        {
+          "repo": "ydj515/ui-pattern-atlas",
+          "score": 4.6354,
+          "stars_week": 137,
+          "stars_week_estimated": true,
+          "stars": 294,
+          "age_days": 15,
+          "reason": "최근 7일 ★ 약 +137 (추정) · 공개 15일 차"
+        },
+        {
+          "repo": "CloakHQ/CloakBrowser",
+          "score": 3.5889,
+          "stars_week": 2025,
+          "stars_week_estimated": false,
+          "stars": 35578,
+          "age_days": 287,
+          "reason": "이번 주 ★ +2,025 · 2026년 시작"
+        },
+        {
+          "repo": "bilalgursen/liquid-glass",
+          "score": 3.4824,
+          "stars_week": 369,
+          "stars_week_estimated": true,
+          "stars": 2004,
+          "age_days": 38,
+          "reason": "최근 7일 ★ 약 +369 (추정) · 공개 38일 차"
+        },
+        {
+          "repo": "shader-effects-inc/shaders",
+          "score": 3.4372,
+          "stars_week": 633,
+          "stars_week_estimated": true,
+          "stars": 6145,
+          "age_days": 68,
+          "reason": "최근 7일 ★ 약 +633 (추정) · 공개 68일 차"
+        },
+        {
+          "repo": "XiaoYouChR/Ghost-Downloader-3",
+          "score": 3.3752,
+          "stars_week": 4098,
+          "stars_week_estimated": false,
+          "stars": 25018,
+          "age_days": 1209,
+          "reason": "이번 주 ★ +4,098 · 2023년 시작"
+        }
+      ]
+    },
+    {
+      "key": "infra",
+      "name": "백엔드·인프라·DevOps",
+      "repos": [
+        {
+          "repo": "hyscaler/HyScribe",
+          "score": 6.323,
+          "stars_week": 440,
+          "stars_week_estimated": true,
+          "stars": 754,
+          "age_days": 12,
+          "reason": "최근 7일 ★ 약 +440 (추정) · 공개 12일 차"
+        },
+        {
+          "repo": "rushiranpise/Shizuku-Next",
+          "score": 3.8594,
+          "stars_week": 384,
+          "stars_week_estimated": false,
+          "stars": 2966,
+          "age_days": 71,
+          "reason": "이번 주 ★ +384 · 공개 71일 차"
+        },
+        {
+          "repo": "ArnasDon/wacrm",
+          "score": 3.5407,
+          "stars_week": 644,
+          "stars_week_estimated": false,
+          "stars": 3712,
+          "age_days": 234,
+          "reason": "이번 주 ★ +644 · 2026년 시작"
+        },
+        {
+          "repo": "ChiefGyk3D/Clouds-Against-Humanity",
+          "score": 3.5048,
+          "stars_week": 609,
+          "stars_week_estimated": true,
+          "stars": 4957,
+          "age_days": 57,
+          "reason": "최근 7일 ★ 약 +609 (추정) · 공개 57일 차"
+        },
+        {
+          "repo": "shaongitbd/doory",
+          "score": 3.2352,
+          "stars_week": 378,
+          "stars_week_estimated": true,
+          "stars": 3136,
+          "age_days": 58,
+          "reason": "최근 7일 ★ 약 +378 (추정) · 공개 58일 차"
+        }
+      ]
+    },
+    {
+      "key": "data",
+      "name": "데이터·DB·ML 엔지니어링",
+      "repos": [
+        {
+          "repo": "prakash-taylor42/solarwinds-engineer-toolset-12",
+          "score": 7.1177,
+          "stars_week": 170,
+          "stars_week_estimated": true,
+          "stars": 170,
+          "age_days": 3,
+          "reason": "최근 7일 ★ 약 +170 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "contrastdata/lakeserve",
+          "score": 6.4815,
+          "stars_week": 107,
+          "stars_week_estimated": true,
+          "stars": 107,
+          "age_days": 4,
+          "reason": "최근 7일 ★ 약 +107 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "designfuchen/word-atlas",
+          "score": 3.9549,
+          "stars_week": 949,
+          "stars_week_estimated": true,
+          "stars": 5693,
+          "age_days": 42,
+          "reason": "최근 7일 ★ 약 +949 (추정) · 공개 42일 차"
+        },
+        {
+          "repo": "kividbio/kividb",
+          "score": 3.1206,
+          "stars_week": 277,
+          "stars_week_estimated": true,
+          "stars": 2060,
+          "age_days": 52,
+          "reason": "최근 7일 ★ 약 +277 (추정) · 공개 52일 차"
+        },
+        {
+          "repo": "opengeos/GeoLibre",
+          "score": 2.362,
+          "stars_week": 194,
+          "stars_week_estimated": false,
+          "stars": 9257,
+          "age_days": 193,
+          "reason": "이번 주 ★ +194 · 2026년 시작"
+        }
+      ]
+    },
+    {
+      "key": "security",
+      "name": "보안",
+      "repos": [
+        {
+          "repo": "egorov1998/acronis-cyber-backup-16",
+          "score": 7.1177,
+          "stars_week": 170,
+          "stars_week_estimated": true,
+          "stars": 170,
+          "age_days": 3,
+          "reason": "최근 7일 ★ 약 +170 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "testcompupa-sketch/avast-premium-security-fadalan",
+          "score": 5.8861,
+          "stars_week": 135,
+          "stars_week_estimated": true,
+          "stars": 174,
+          "age_days": 9,
+          "reason": "최근 7일 ★ 약 +135 (추정) · 공개 9일 차"
+        },
+        {
+          "repo": "failsafe-security/artex",
+          "score": 4.471,
+          "stars_week": 313,
+          "stars_week_estimated": true,
+          "stars": 1161,
+          "age_days": 26,
+          "reason": "최근 7일 ★ 약 +313 (추정) · 공개 26일 차"
+        },
+        {
+          "repo": "scottsturrock/open-suite",
+          "score": 3.2316,
+          "stars_week": 319,
+          "stars_week_estimated": true,
+          "stars": 2235,
+          "age_days": 49,
+          "reason": "최근 7일 ★ 약 +319 (추정) · 공개 49일 차"
+        },
+        {
+          "repo": "aixisstudio/Wiretap",
+          "score": 2.5199,
+          "stars_week": 110,
+          "stars_week_estimated": true,
+          "stars": 1034,
+          "age_days": 66,
+          "reason": "최근 7일 ★ 약 +110 (추정) · 공개 66일 차"
+        }
+      ]
+    },
+    {
+      "key": "etc",
+      "name": "모바일·게임·그래픽스·기타",
+      "repos": [
+        {
+          "repo": "larpcity/larp",
+          "score": 12.2401,
+          "stars_week": 6918,
+          "stars_week_estimated": true,
+          "stars": 6918,
+          "age_days": 1,
+          "reason": "최근 7일 ★ 약 +6,918 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "mxhm11cr/WSM",
+          "score": 11.6912,
+          "stars_week": 4653,
+          "stars_week_estimated": true,
+          "stars": 4653,
+          "age_days": 4,
+          "reason": "최근 7일 ★ 약 +4,653 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "nvdriver/nvdriver",
+          "score": 10.3894,
+          "stars_week": 5763,
+          "stars_week_estimated": true,
+          "stars": 7409,
+          "age_days": 9,
+          "reason": "최근 7일 ★ 약 +5,763 (추정) · 공개 9일 차"
+        },
+        {
+          "repo": "Reukix/Reloc",
+          "score": 8.7318,
+          "stars_week": 3191,
+          "stars_week_estimated": true,
+          "stars": 5015,
+          "age_days": 11,
+          "reason": "최근 7일 ★ 약 +3,191 (추정) · 공개 11일 차"
+        },
+        {
+          "repo": "Xanerix/guoapp",
+          "score": 7.0232,
+          "stars_week": 2092,
+          "stars_week_estimated": false,
+          "stars": 4535,
+          "age_days": 65,
+          "reason": "이번 주 ★ +2,092 · 전체 스타의 46%가 이번 주 유입 · 공개 65일 차"
+        }
+      ]
+    }
+  ]
+}
