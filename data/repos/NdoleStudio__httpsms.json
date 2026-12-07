@@ -1,0 +1,28 @@
+{
+  "repo": "NdoleStudio/httpsms",
+  "first_seen": "2026-W49",
+  "url": "https://github.com/NdoleStudio/httpsms",
+  "description": "Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.",
+  "homepage": "https://httpsms.com",
+  "language": "Go",
+  "topics": [
+    "android-sms",
+    "android-sms-sender",
+    "httpsms",
+    "sms",
+    "sms-api",
+    "sms-gateway",
+    "sms-manager",
+    "sms-manager-api"
+  ],
+  "license": "AGPL-3.0",
+  "stars": 7200,
+  "forks": 1260,
+  "open_issues": 6,
+  "created_at": "2022-05-29T14:02:55Z",
+  "pushed_at": "2026-12-02T11:43:42Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/13936519?v=4",
+  "last_seen": "2026-W49"
+}

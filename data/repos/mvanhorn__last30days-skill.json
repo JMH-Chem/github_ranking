@@ -2,7 +2,7 @@
   "repo": "mvanhorn/last30days-skill",
   "first_seen": "2026-W47",
   "url": "https://github.com/mvanhorn/last30days-skill",
-  "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+  "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
   "homepage": null,
   "language": "Python",
   "topics": [
@@ -28,13 +28,13 @@
     "youtube"
   ],
   "license": "MIT",
-  "stars": 77747,
-  "forks": 6981,
-  "open_issues": 36,
+  "stars": 81605,
+  "forks": 7572,
+  "open_issues": 55,
   "created_at": "2026-01-23T20:37:37Z",
-  "pushed_at": "2026-11-30T06:40:20Z",
+  "pushed_at": "2026-12-07T06:39:03Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W49"
 }

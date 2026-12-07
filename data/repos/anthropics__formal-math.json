@@ -1,0 +1,19 @@
+{
+  "repo": "anthropics/formal-math",
+  "first_seen": "2026-W49",
+  "url": "https://github.com/anthropics/formal-math",
+  "description": null,
+  "homepage": null,
+  "language": "Lean",
+  "topics": [],
+  "license": "Apache-2.0",
+  "stars": 2164,
+  "forks": 279,
+  "open_issues": 39,
+  "created_at": "2026-08-06T23:56:11Z",
+  "pushed_at": "2026-12-02T18:17:04Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
+  "last_seen": "2026-W49"
+}

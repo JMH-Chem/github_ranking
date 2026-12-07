@@ -1,0 +1,24 @@
+{
+  "repo": "yc-software/qm",
+  "first_seen": "2026-W49",
+  "url": "https://github.com/yc-software/qm",
+  "description": "Multiplayer agent harness for teams",
+  "homepage": "https://labs.ycombinator.com/qm",
+  "language": "TypeScript",
+  "topics": [
+    "ai",
+    "assistant",
+    "harness",
+    "qm"
+  ],
+  "license": "MIT",
+  "stars": 16456,
+  "forks": 2036,
+  "open_issues": 1197,
+  "created_at": "2026-07-29T20:03:08Z",
+  "pushed_at": "2026-12-07T05:01:21Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/153323858?v=4",
+  "last_seen": "2026-W49"
+}

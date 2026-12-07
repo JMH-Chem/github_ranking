@@ -1,0 +1,25 @@
+{
+  "repo": "bitcoin/bitcoin",
+  "first_seen": "2026-W49",
+  "url": "https://github.com/bitcoin/bitcoin",
+  "description": "Bitcoin Core integration/staging tree",
+  "homepage": "https://bitcoincore.org/en/download",
+  "language": "C++",
+  "topics": [
+    "bitcoin",
+    "c-plus-plus",
+    "cryptocurrency",
+    "cryptography",
+    "p2p"
+  ],
+  "license": "MIT",
+  "stars": 91876,
+  "forks": 39766,
+  "open_issues": 881,
+  "created_at": "2010-12-19T15:16:43Z",
+  "pushed_at": "2026-12-06T12:50:40Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/528860?v=4",
+  "last_seen": "2026-W49"
+}

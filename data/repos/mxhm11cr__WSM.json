@@ -1,0 +1,19 @@
+{
+  "repo": "mxhm11cr/WSM",
+  "first_seen": "2026-W49",
+  "url": "https://github.com/mxhm11cr/WSM",
+  "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+  "homepage": null,
+  "language": "C++",
+  "topics": [],
+  "license": "Apache-2.0",
+  "stars": 4653,
+  "forks": 293,
+  "open_issues": 40,
+  "created_at": "2026-12-02T08:36:55Z",
+  "pushed_at": "2026-12-06T18:15:46Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/100222176?v=4",
+  "last_seen": "2026-W49"
+}

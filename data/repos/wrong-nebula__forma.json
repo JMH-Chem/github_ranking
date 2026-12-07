@@ -1,0 +1,28 @@
+{
+  "repo": "wrong-nebula/forma",
+  "first_seen": "2026-W49",
+  "url": "https://github.com/wrong-nebula/forma",
+  "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+  "homepage": null,
+  "language": "Rust",
+  "topics": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp",
+    "rust",
+    "step"
+  ],
+  "license": "GPL-3.0",
+  "stars": 11765,
+  "forks": 964,
+  "open_issues": 156,
+  "created_at": "2026-12-02T18:09:07Z",
+  "pushed_at": "2026-12-07T06:24:26Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/263823322?v=4",
+  "last_seen": "2026-W49"
+}

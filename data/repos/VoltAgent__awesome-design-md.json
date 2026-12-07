@@ -1,0 +1,29 @@
+{
+  "repo": "VoltAgent/awesome-design-md",
+  "first_seen": "2026-W49",
+  "url": "https://github.com/VoltAgent/awesome-design-md",
+  "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+  "homepage": "https://getdesign.md/design-md-pro",
+  "language": null,
+  "topics": [
+    "awesome-list",
+    "design-md",
+    "design-system",
+    "design-tokens",
+    "figma",
+    "landing-page",
+    "vibe-coding",
+    "vibe-design",
+    "vibecoding"
+  ],
+  "license": "MIT",
+  "stars": 136167,
+  "forks": 14939,
+  "open_issues": 305,
+  "created_at": "2026-03-31T16:37:01Z",
+  "pushed_at": "2026-12-06T17:23:54Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/201282378?v=4",
+  "last_seen": "2026-W49"
+}

@@ -2,7 +2,7 @@
   "repo": "shader-effects-inc/shaders",
   "first_seen": "2026-W43",
   "url": "https://github.com/shader-effects-inc/shaders",
-  "description": "WebGPU components for React, Vue, Svelte, Solid, JS & Framer",
+  "description": "The canvas where agents ship magic.",
   "homepage": "https://shaders.com",
   "language": "TypeScript",
   "topics": [
@@ -17,13 +17,13 @@
     "webgpu-shaders"
   ],
   "license": "MIT",
-  "stars": 5474,
-  "forks": 254,
-  "open_issues": 6,
+  "stars": 6145,
+  "forks": 296,
+  "open_issues": 3,
   "created_at": "2026-09-29T16:36:26Z",
-  "pushed_at": "2026-10-21T17:33:36Z",
+  "pushed_at": "2026-12-04T17:50:46Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/265144305?v=4",
-  "last_seen": "2026-W43"
+  "last_seen": "2026-W49"
 }

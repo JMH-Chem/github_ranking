@@ -1,0 +1,19 @@
+{
+  "repo": "krisgfx9/Wireless-Device-Battery-Monitor",
+  "first_seen": "2026-W49",
+  "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+  "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+  "homepage": null,
+  "language": "C++",
+  "topics": [],
+  "license": "GPL-3.0",
+  "stars": 6471,
+  "forks": 553,
+  "open_issues": 3574,
+  "created_at": "2026-11-16T19:28:29Z",
+  "pushed_at": "2026-12-06T00:24:35Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/85200472?v=4",
+  "last_seen": "2026-W49"
+}

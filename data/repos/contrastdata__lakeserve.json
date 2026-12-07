@@ -1,0 +1,28 @@
+{
+  "repo": "contrastdata/lakeserve",
+  "first_seen": "2026-W49",
+  "url": "https://github.com/contrastdata/lakeserve",
+  "description": "Lakeserve: Ultrafast, realtime database on Iceberg, Spark Connect compatible.",
+  "homepage": "https://contrastdb.com/lakeserve",
+  "language": "Rust",
+  "topics": [
+    "apache-iceberg",
+    "database",
+    "datafusion",
+    "iceberg",
+    "lakehouse",
+    "rust",
+    "spark-connect",
+    "sql"
+  ],
+  "license": "Apache-2.0",
+  "stars": 107,
+  "forks": 5,
+  "open_issues": 13,
+  "created_at": "2026-12-03T06:19:36Z",
+  "pushed_at": "2026-12-07T05:59:36Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/291897001?v=4",
+  "last_seen": "2026-W49"
+}

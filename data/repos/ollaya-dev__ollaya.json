@@ -2,7 +2,7 @@
   "repo": "ollaya-dev/ollaya",
   "first_seen": "2026-W43",
   "url": "https://github.com/ollaya-dev/ollaya",
-  "description": "Jev-compatible API server for open decision models. Ollama for decision models: pull and serve 25 model families (Laya, pplx-decider, Clef, Winnow, coba...) locally or self-hosted behind /v1/systemone. The TypeSafe SDK works unchanged: set its base URL and pick an open model. CLI, desktop app, Docker, MCP server, public bench.",
+  "description": "Jev-compatible API server for open decision models. Ollama for decision models: pull and serve 29 model families (Laya, pplx-decider, Clef, Winnow, coba...) locally or self-hosted behind /v1/systemone. The TypeSafe SDK works unchanged: set its base URL and pick an open model. CLI, desktop app, Docker, MCP server, public bench.",
   "homepage": "https://ollaya.dev",
   "language": "Rust",
   "topics": [
@@ -28,13 +28,13 @@
     "typesafe"
   ],
   "license": "Apache-2.0",
-  "stars": 1397,
-  "forks": 86,
-  "open_issues": 6,
+  "stars": 1506,
+  "forks": 99,
+  "open_issues": 11,
   "created_at": "2026-09-23T22:11:15Z",
-  "pushed_at": "2026-10-25T19:35:52Z",
+  "pushed_at": "2026-12-05T18:14:35Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/333103087?v=4",
-  "last_seen": "2026-W43"
+  "last_seen": "2026-W49"
 }

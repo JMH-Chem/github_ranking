@@ -1,0 +1,19 @@
+{
+  "repo": "larpcity/larp",
+  "first_seen": "2026-W49",
+  "url": "https://github.com/larpcity/larp",
+  "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+  "homepage": null,
+  "language": "HLSL",
+  "topics": [],
+  "license": "GPL-3.0",
+  "stars": 6918,
+  "forks": 1250,
+  "open_issues": 809,
+  "created_at": "2026-12-05T11:09:19Z",
+  "pushed_at": "2026-12-07T07:51:02Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/365798485?v=4",
+  "last_seen": "2026-W49"
+}

@@ -1,0 +1,31 @@
+{
+  "repo": "ydj515/ui-pattern-atlas",
+  "first_seen": "2026-W49",
+  "url": "https://github.com/ydj515/ui-pattern-atlas",
+  "description": "A practical UI pattern catalog with use cases, best practices, interactive examples, and reusable React & Tailwind CSS implementations.",
+  "homepage": "https://ui-pattern-atlas.pages.dev/",
+  "language": "TypeScript",
+  "topics": [
+    "accessibility",
+    "design-patterns",
+    "frontend",
+    "react",
+    "storybook",
+    "tailwindcss",
+    "typescript",
+    "ui-components",
+    "ui-patterns",
+    "ux",
+    "vite"
+  ],
+  "license": "MIT",
+  "stars": 294,
+  "forks": 48,
+  "open_issues": 0,
+  "created_at": "2026-11-22T04:33:37Z",
+  "pushed_at": "2026-12-06T07:09:30Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/32935365?v=4",
+  "last_seen": "2026-W49"
+}

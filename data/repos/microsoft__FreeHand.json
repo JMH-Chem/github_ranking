@@ -1,0 +1,27 @@
+{
+  "repo": "microsoft/FreeHand",
+  "first_seen": "2026-W49",
+  "url": "https://github.com/microsoft/FreeHand",
+  "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+  "homepage": "https://microsoft.github.io/FreeHand/",
+  "language": "Python",
+  "topics": [
+    "agent-harness",
+    "agentopt",
+    "ai-agents",
+    "cli",
+    "coding-agent",
+    "llm-agents",
+    "terminal-agent"
+  ],
+  "license": "MIT",
+  "stars": 4063,
+  "forks": 294,
+  "open_issues": 107,
+  "created_at": "2026-11-17T09:07:41Z",
+  "pushed_at": "2026-12-06T20:22:24Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
+  "last_seen": "2026-W49"
+}

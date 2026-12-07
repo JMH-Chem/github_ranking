@@ -1,0 +1,27 @@
+{
+  "repo": "p-e-w/heretic",
+  "first_seen": "2026-W49",
+  "url": "https://github.com/p-e-w/heretic",
+  "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+  "homepage": "https://heretic-project.org",
+  "language": "Python",
+  "topics": [
+    "abliteration",
+    "anti-censorship",
+    "anticensorship",
+    "censorship",
+    "censorship-resistance",
+    "llm",
+    "transformer"
+  ],
+  "license": "AGPL-3.0",
+  "stars": 46137,
+  "forks": 9023,
+  "open_issues": 72,
+  "created_at": "2025-09-21T05:46:16Z",
+  "pushed_at": "2026-11-28T10:32:25Z",
+  "archived": true,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
+  "last_seen": "2026-W49"
+}

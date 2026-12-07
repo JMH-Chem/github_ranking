@@ -2,7 +2,7 @@
   "repo": "designfuchen/word-atlas",
   "first_seen": "2026-W43",
   "url": "https://github.com/designfuchen/word-atlas",
-  "description": "词光 · 一词一画，点亮雅思 — 7,298 IELTS words, each with an original illustration, UK/US audio, 14,596 example sentences and FSRS review. Free, open source, no login. Dataset CC BY 4.0.",
+  "description": "词光 · Word Atlas — Illustrated IELTS vocabulary with 7,298 words, UK/US audio and FSRS review. Open-source app + CC BY 4.0 dataset.",
   "homepage": "https://0xlei.tech/words/",
   "language": "TypeScript",
   "topics": [
@@ -19,14 +19,14 @@
     "vocabulary",
     "webgl"
   ],
-  "license": null,
-  "stars": 841,
-  "forks": 220,
-  "open_issues": 3,
+  "license": "MIT",
+  "stars": 5693,
+  "forks": 1217,
+  "open_issues": 67,
   "created_at": "2026-10-25T08:27:22Z",
-  "pushed_at": "2026-10-26T03:11:05Z",
+  "pushed_at": "2026-11-28T23:23:33Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/17679892?v=4",
-  "last_seen": "2026-W43"
+  "last_seen": "2026-W49"
 }
