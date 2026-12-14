@@ -1,0 +1,33 @@
+{
+  "repo": "51bodila/all-uncensored-ai",
+  "first_seen": "2026-W50",
+  "url": "https://github.com/51bodila/all-uncensored-ai",
+  "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+  "homepage": "https://0xcodila.com/uncensored-ai/",
+  "language": "Python",
+  "topics": [
+    "abliterated",
+    "cli",
+    "gguf",
+    "llm",
+    "local-ai",
+    "local-llm",
+    "offline-ai",
+    "ollama",
+    "privacy",
+    "python",
+    "self-hosted",
+    "uncensored",
+    "uncensored-ai"
+  ],
+  "license": "MIT",
+  "stars": 6539,
+  "forks": 673,
+  "open_issues": 48,
+  "created_at": "2026-12-10T16:25:28Z",
+  "pushed_at": "2026-12-14T08:12:37Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/360441996?v=4",
+  "last_seen": "2026-W50"
+}

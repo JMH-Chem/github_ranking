@@ -1,0 +1,31 @@
+{
+  "repo": "stackia/rtp2httpd",
+  "first_seen": "2026-W50",
+  "url": "https://github.com/stackia/rtp2httpd",
+  "description": "Multicast RTP/RTSP to Unicast HTTP stream converter, with built-in web player, status dashboard, fast channel change support, and more!",
+  "homepage": "https://rtp2httpd.com",
+  "language": "C",
+  "topics": [
+    "china-iptv",
+    "fast-channel-change",
+    "iptv",
+    "iptv-m3u",
+    "iptv-player",
+    "msd-lite",
+    "multicast",
+    "rtp",
+    "rtp-proxy",
+    "rtsp-proxy",
+    "udpxy"
+  ],
+  "license": "GPL-2.0",
+  "stars": 2804,
+  "forks": 427,
+  "open_issues": 57,
+  "created_at": "2023-09-09T16:00:41Z",
+  "pushed_at": "2026-12-09T10:56:23Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/5107241?v=4",
+  "last_seen": "2026-W50"
+}

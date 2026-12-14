@@ -1,0 +1,32 @@
+{
+  "repo": "BitterSecurity/Decepticon",
+  "first_seen": "2026-W50",
+  "url": "https://github.com/BitterSecurity/Decepticon",
+  "description": "Autonomous Hacking Agent for Red Team",
+  "homepage": "https://decepticon.red",
+  "language": "Python",
+  "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "autonomous-exploit-testing",
+    "cybersecurity",
+    "generative-ai",
+    "hacking",
+    "langchain",
+    "langgraph",
+    "llm",
+    "pentest",
+    "pentesting"
+  ],
+  "license": "Apache-2.0",
+  "stars": 13112,
+  "forks": 2338,
+  "open_issues": 14,
+  "created_at": "2025-06-06T12:55:02Z",
+  "pushed_at": "2026-12-14T03:55:53Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/211282590?v=4",
+  "last_seen": "2026-W50"
+}

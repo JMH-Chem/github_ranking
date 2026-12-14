@@ -1,0 +1,31 @@
+{
+  "repo": "bookorbit/bookorbit",
+  "first_seen": "2026-W50",
+  "url": "https://github.com/bookorbit/bookorbit",
+  "description": "BookOrbit: Your Reading Space",
+  "homepage": "https://bookorbit.app",
+  "language": "TypeScript",
+  "topics": [
+    "audiobook-player",
+    "digital-library",
+    "docker",
+    "ebook-reader",
+    "library-management",
+    "metadata-management",
+    "nestjs",
+    "oidc-single-sign-on",
+    "opds",
+    "self-hosted",
+    "vue"
+  ],
+  "license": "AGPL-3.0",
+  "stars": 7975,
+  "forks": 593,
+  "open_issues": 738,
+  "created_at": "2026-05-09T00:04:37Z",
+  "pushed_at": "2026-12-14T06:57:21Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/279911312?v=4",
+  "last_seen": "2026-W50"
+}

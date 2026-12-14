@@ -1,0 +1,26 @@
+{
+  "repo": "xtool-org/xtool",
+  "first_seen": "2026-W50",
+  "url": "https://github.com/xtool-org/xtool",
+  "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+  "homepage": "https://xtool.sh",
+  "language": "Swift",
+  "topics": [
+    "ios",
+    "linux",
+    "swift",
+    "swift-package-manager",
+    "windows",
+    "xcode"
+  ],
+  "license": "MIT",
+  "stars": 18144,
+  "forks": 1262,
+  "open_issues": 151,
+  "created_at": "2024-11-17T08:18:44Z",
+  "pushed_at": "2026-12-13T09:37:38Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/210473630?v=4",
+  "last_seen": "2026-W50"
+}

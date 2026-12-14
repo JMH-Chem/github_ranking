@@ -1,0 +1,23 @@
+{
+  "repo": "tiann/iDroid",
+  "first_seen": "2026-W50",
+  "url": "https://github.com/tiann/iDroid",
+  "description": "Open an app. You're in iOS.",
+  "homepage": "https://idroid.run/",
+  "language": "C++",
+  "topics": [
+    "android",
+    "ios",
+    "virtual-machine"
+  ],
+  "license": "GPL-3.0",
+  "stars": 12542,
+  "forks": 1364,
+  "open_issues": 436,
+  "created_at": "2026-12-09T12:52:57Z",
+  "pushed_at": "2026-12-14T13:43:06Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/4233744?v=4",
+  "last_seen": "2026-W50"
+}

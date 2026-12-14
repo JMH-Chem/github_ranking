@@ -3,7 +3,7 @@
   "first_seen": "2026-W44",
   "url": "https://github.com/l0ng-ai/openidea",
   "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
-  "homepage": null,
+  "homepage": "https://openidea.sh",
   "language": "TypeScript",
   "topics": [
     "code-editor",
@@ -23,13 +23,13 @@
     "terminal"
   ],
   "license": "Apache-2.0",
-  "stars": 3999,
-  "forks": 324,
-  "open_issues": 159,
+  "stars": 14682,
+  "forks": 1427,
+  "open_issues": 455,
   "created_at": "2026-10-21T12:23:14Z",
-  "pushed_at": "2026-11-02T04:11:12Z",
+  "pushed_at": "2026-12-14T13:53:42Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/24760907?v=4",
-  "last_seen": "2026-W44"
+  "last_seen": "2026-W50"
 }

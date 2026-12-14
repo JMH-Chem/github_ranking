@@ -1,0 +1,27 @@
+{
+  "repo": "Ray-lea/Argus",
+  "first_seen": "2026-W50",
+  "url": "https://github.com/Ray-lea/Argus",
+  "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+  "homepage": "https://argustask.com",
+  "language": "Rust",
+  "topics": [
+    "gpui",
+    "process-manager",
+    "rust",
+    "system-monitor",
+    "task-manager",
+    "windows",
+    "windows-11"
+  ],
+  "license": "AGPL-3.0",
+  "stars": 19329,
+  "forks": 641,
+  "open_issues": 189,
+  "created_at": "2026-10-12T12:11:07Z",
+  "pushed_at": "2026-12-14T13:28:10Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/101520596?v=4",
+  "last_seen": "2026-W50"
+}

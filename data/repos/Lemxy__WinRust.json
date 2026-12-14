@@ -1,0 +1,19 @@
+{
+  "repo": "Lemxy/WinRust",
+  "first_seen": "2026-W50",
+  "url": "https://github.com/Lemxy/WinRust",
+  "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+  "homepage": null,
+  "language": "Rust",
+  "topics": [],
+  "license": "Apache-2.0",
+  "stars": 4983,
+  "forks": 319,
+  "open_issues": 102,
+  "created_at": "2026-11-17T14:27:06Z",
+  "pushed_at": "2026-12-13T20:02:29Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/183076981?v=4",
+  "last_seen": "2026-W50"
+}

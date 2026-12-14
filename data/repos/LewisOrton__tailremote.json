@@ -1,0 +1,33 @@
+{
+  "repo": "LewisOrton/tailremote",
+  "first_seen": "2026-W50",
+  "url": "https://github.com/LewisOrton/tailremote",
+  "description": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
+  "homepage": "https://tailremote.com",
+  "language": "C",
+  "topics": [
+    "hevc",
+    "hyprland",
+    "linux",
+    "low-latency",
+    "macos",
+    "omarchy",
+    "remote-desktop",
+    "screen-sharing",
+    "self-hosted",
+    "tailscale",
+    "virtual-display",
+    "webrtc",
+    "windows"
+  ],
+  "license": "AGPL-3.0",
+  "stars": 3824,
+  "forks": 292,
+  "open_issues": 31,
+  "created_at": "2026-12-02T11:33:28Z",
+  "pushed_at": "2026-12-14T06:55:56Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/9100561?v=4",
+  "last_seen": "2026-W50"
+}
