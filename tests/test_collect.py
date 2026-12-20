@@ -87,3 +87,14 @@ def test_targets_all_weeks_newest_first(data_dir):
     assert prepare_summaries.targets("2026-W43") == ["both/weeks", "new/only"]
     assert prepare_summaries.targets("2026-W43", all_weeks=True) == [
         "both/weeks", "new/only", "old/only"]
+
+
+def test_targets_include_rising_picks(data_dir):
+    store.save_week({"week": "2026-W42", "entries": [{"repo": "ranked/old", "rank": 1}]})
+    store.save_week({"week": "2026-W43", "entries": [{"repo": "ranked/new", "rank": 1}]})
+    store.write_json(store.rising_path("2026-W42"),
+                     {"categories": [{"repos": [{"repo": "rising/old"}, {"repo": "ranked/old"}]}]})
+    store.write_json(store.rising_path("2026-W43"), {"categories": [{"repos": [{"repo": "rising/new"}]}]})
+    assert prepare_summaries.targets("2026-W43", include_rising=True) == ["ranked/new", "rising/new"]
+    assert prepare_summaries.targets("2026-W43", all_weeks=True, include_rising=True) == [
+        "ranked/new", "ranked/old", "rising/new", "rising/old"]

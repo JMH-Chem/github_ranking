@@ -4,7 +4,8 @@
     python -m pipeline.prepare_summaries --all-weeks --limit 200 --readme-source raw
 
 Targets are this week's ranked repos first (with --all-weeks, every week's,
-newest first), then the rising shortlist. --readme-source raw reads READMEs
+newest first), then the rising shortlist, then (with --include-rising) the
+repos already picked on the rising pages of those weeks. --readme-source raw reads READMEs
 from raw.githubusercontent.com, for running outside Actions without API
 access. A repo
 is skipped if it already has a summary that is either recent or whose README
@@ -81,7 +82,7 @@ def render_input(doc: dict, readme: str, truncated: bool) -> str:
     return "\n".join(lines)
 
 
-def targets(week: str, all_weeks: bool = False) -> list[str]:
+def targets(week: str, all_weeks: bool = False, include_rising: bool = False) -> list[str]:
     weeks = [w for w in reversed(store.list_weeks()) if w <= week] if all_weeks else [week]
     if week not in weeks or store.load_week(week) is None:
         raise SystemExit(f"no ranking for {week}")
@@ -96,6 +97,13 @@ def targets(week: str, all_weeks: bool = False) -> list[str]:
         store.upsert_repo(rising.meta_of(c), week)
         if c["repo"] not in names:
             names.append(c["repo"])
+
+    if include_rising:
+        for w in weeks:
+            for cat in store.read_json(store.rising_path(w), {}).get("categories", []):
+                for p in cat["repos"]:
+                    if p["repo"] not in names:
+                        names.append(p["repo"])
     return names
 
 
@@ -104,6 +112,8 @@ def main() -> int:
     ap.add_argument("--week", help="defaults to the latest collected week")
     ap.add_argument("--all-weeks", action="store_true",
                     help="target repos ranked in any week up to --week, not just that week")
+    ap.add_argument("--include-rising", action="store_true",
+                    help="also target repos already picked on the rising pages")
     ap.add_argument("--limit", type=int, default=config.SUMMARY_LIMIT_PER_RUN)
     ap.add_argument("--readme-source", choices=["api", "raw"], default="api")
     args = ap.parse_args()
@@ -123,7 +133,7 @@ def main() -> int:
     (config.WORK_DIR / "out").mkdir(parents=True, exist_ok=True)
 
     manifest = {}
-    for name in targets(week, args.all_weeks):
+    for name in targets(week, args.all_weeks, args.include_rising):
         if len(manifest) >= args.limit:
             break
         doc = store.load_repo(name)
