@@ -15,5 +15,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/234883652?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "개발자에게 무료 서브도메인과 DNS 관리를 제공하는 DNSHE 서비스의 안내 저장소",
+    "summary": "이 저장소는 무료 도메인 배포 서비스인 DNSHE를 소개하고 등록 방법, 도메인 접미사, API 문서 링크를 정리해 둔 곳이다. README에 따르면 DNSHE는 싱가포르의 청소년 팀이 운영하는 비영리 플랫폼으로, 신용카드 없이 de5.net, us.ci, cc.cd 같은 접미사의 서브도메인을 무료로 받을 수 있다. 도메인은 기본 1년 동안 유효하고 만료 전 180일 안에 무료로 갱신할 수 있으며, 실제 등록과 DNS 관리는 저장소가 아닌 DNSHE 웹 콘솔에서 한다. 소프트웨어라기보다 서비스 안내 문서에 가깝다.",
+    "features": [
+      "A, AAAA, CNAME, MX, TXT, NS, SRV, CAA 등 여러 DNS 레코드를 관리할 수 있다.",
+      "네임서버(NS)를 바꿔 다른 DNS 업체에 도메인을 맡길 수 있다.",
+      "REST API로 스크립트나 CI/CD에서 도메인과 DNS 레코드를 자동으로 관리할 수 있다.",
+      "만료 전 180일 안에 무료로 갱신할 수 있고, 이메일이나 텔레그램으로 만료 알림을 받는다."
+    ],
+    "use_cases": "개인 블로그, 포트폴리오, 오픈소스 데모, 테스트용 API 주소처럼 비용을 들이지 않고 간단한 도메인이 필요한 학생과 개발자가 참고할 만하다.",
+    "category": "infra",
+    "generated_at": "2026-12-20",
+    "readme_sha": "83219434e5f65e3ee4c7a78d474b34d2ff32da08",
+    "readme_truncated": false
+  }
 }

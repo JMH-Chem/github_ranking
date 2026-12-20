@@ -36,5 +36,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/169157603?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "여러 프로젝트의 다음 할 일과 도메인·DB·서비스·비용을 한눈에 정리하는 로컬 우선 개발자 대시보드",
+    "summary": "StackAtlas는 여러 프로젝트를 오가는 개발자가 각 프로젝트가 어디서 멈췄는지, 다음 단계는 무엇인지, 어떤 도메인·데이터베이스·서비스에 의존하는지를 한곳에서 보는 웹 대시보드다. `npx stackatlas` 한 줄로 내 컴퓨터(localhost)에서 실행되며, 로그인이나 API 토큰이 필요 없고 데이터는 브라우저의 IndexedDB에만 저장된다. 실행 대기열(Execution Queue)로 프로젝트의 다음 할 일을 관리하고, 토폴로지 캔버스(Topology Canvas)로 프로젝트와 의존 자원의 연결을 그림으로 보여주며, 도메인 갱신일과 구독 비용도 추적한다. 도커 컴포즈(Docker Compose) 파일이나 테라폼(Terraform) 상태 파일에서 인프라 정보를 가져올 수 있고, 백업 파일을 점검하는 GitHub Action도 제공한다. TypeScript로 만들었다.",
+    "features": [
+      "프로젝트별 마지막 작업과 다음 단계를 보여주는 실행 대기열을 제공한다",
+      "프로젝트와 도메인·DB·서비스의 연결을 그리는 토폴로지 캔버스를 SVG·PNG·Mermaid로 내보낸다",
+      "도메인 갱신일과 구독 비용을 추적하고 브라우저 알림과 캘린더로 알린다",
+      "Docker Compose 파일과 Terraform 상태 파일에서 인프라 정보를 로컬로 가져온다",
+      "작업 공간 백업을 검사하고 갱신 임박을 경고하는 GitHub Action을 제공한다"
+    ],
+    "use_cases": "여러 사이드 프로젝트나 서비스를 동시에 관리하면서 프로젝트를 바꿀 때마다 맥락을 다시 떠올리기 힘든 개인 개발자나 소규모 팀에 맞다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "1346cac321c35b485aa286d4faae8c17ef801697",
+    "readme_truncated": false
+  }
 }

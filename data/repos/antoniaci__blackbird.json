@@ -20,5 +20,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/57546870?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "사용자 이름이나 이메일로 여러 소셜 네트워크의 계정을 찾아 주는 공개 정보 수집(OSINT) 도구",
+    "summary": "Blackbird는 사용자 이름이나 이메일 주소를 입력하면 600개가 넘는 플랫폼에서 해당 계정이 있는지 찾아 주는 공개 출처 정보 수집(OSINT) 명령줄 도구다. 커뮤니티 프로젝트인 WhatsMyName의 사이트 목록을 활용해 결과의 정확도를 높이며, 결과는 PDF나 CSV로 내보낼 수 있다. 선택 기능인 AI 분석은 계정이 발견된 사이트 이름만 보내 사용자의 행동·기술적 특성을 요약해 주고, 하루 사용량 제한 안에서 무료로 쓸 수 있다. 파이썬으로 만들었으며, README는 교육 목적으로만, 허가를 받고 사용하라고 밝힌다.",
+    "features": [
+      "사용자 이름이나 이메일로 600개 이상 사이트에서 계정을 검색한다.",
+      "WhatsMyName 프로젝트와 연동해 잘못된 결과를 줄인다.",
+      "검색 결과를 PDF와 CSV 파일로 내보낸다.",
+      "발견된 사이트 목록을 바탕으로 AI가 사용자 프로필을 분석하는 선택 기능이 있다."
+    ],
+    "use_cases": "보안 점검이나 조사 업무에서 허가를 받은 범위 안에서 특정 아이디나 이메일이 어떤 서비스에 쓰이고 있는지 확인해야 하는 보안 담당자와 OSINT 조사자에게 맞다.",
+    "category": "security",
+    "generated_at": "2026-12-20",
+    "readme_sha": "9d2ca646a63890d815ffc87d694ee04bdb230e82",
+    "readme_truncated": false
+  }
 }

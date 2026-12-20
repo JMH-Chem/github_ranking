@@ -36,5 +36,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/350477596?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "녹화한 화면과 음성을 AI 에이전트가 읽을 수 있는 자료로 바꿔 주는 오픈소스 화면 녹화 도구",
+    "summary": "Clipy는 화면·카메라·음성을 녹화하고, 그 결과를 사람과 AI 에이전트가 모두 쓸 수 있는 형태로 바꿔 주는 오픈소스 화면 녹화 도구다. 녹화본에서 받아쓰기(전사), 핵심 장면, 장면별 스크린숏을 뽑아 AREC라는 공개 마크다운 형식 파일로 만들기 때문에 Claude Code, Codex, Cursor 같은 에이전트가 사용자가 보여준 내용을 이해할 수 있다. 유튜브·Loom 링크, X 게시물 영상, 영상 파일도 같은 방식으로 처리하며, Claude Code용 /watch·/record 플러그인과 MCP 서버를 제공한다. 이 저장소의 데스크톱 앱과 CLI는 음성 인식까지 내 컴퓨터에서 처리할 수 있어 서버 없이도 쓸 수 있다. 데스크톱 앱은 Tauri 2(Rust)와 React로 만들었다.",
+    "features": [
+      "화면을 녹화하며 말하면 전사, 클릭, 핵심 장면, 스크린숏을 담은 AREC 파일을 만든다",
+      "Claude Code에서 /watch 명령으로 유튜브·Loom·X 영상이나 영상 파일 내용을 에이전트에게 보여준다",
+      "Apple 음성 인식, Parakeet, Whisper로 기기 안에서 음성을 텍스트로 바꾼다",
+      "Ollama나 LM Studio 같은 로컬 모델로 '이 버튼'처럼 말로 가리킨 장면도 찾아낸다",
+      "macOS·윈도우·리눅스 데스크톱 앱, CLI, 크롬 확장, 모바일 앱을 제공한다"
+    ],
+    "use_cases": "버그나 디자인 문제를 글로 설명하기보다 화면으로 보여주고 싶은 개발자, 영상 속 내용을 AI 코딩 에이전트에게 넘겨 작업시키고 싶은 사람에게 맞다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "9d90ea7c1d15c0dc5503bb2f73d3da1fc858df80",
+    "readme_truncated": true
+  }
 }

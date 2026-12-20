@@ -24,5 +24,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/1270698?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "디버거·프로파일러·핫 리로드를 내장한 C#과 .NET용 무료 오픈소스 통합 개발 환경(IDE)",
+    "summary": "Passenger는 윈도우, macOS, 리눅스에서 쓸 수 있는 C#·.NET용 통합 개발 환경(IDE)으로, MIT 라이선스의 무료 오픈소스다. 보통 유료 IDE나 추가 도구에서 제공하던 기능을 계정·라이선스 키·원격 수집(텔레메트리) 없이 기본으로 넣었다. 디버깅하는 프로그램의 실행 과정을 자동으로 기록해 멈춘 지점에서 거꾸로 되짚으며 값을 확인하는 '스텝 백(Step Back)' 디버깅, 실행 중 코드 수정을 반영하는 핫 리로드(Hot Reload), CPU·메모리 프로파일러, 여러 데이터베이스를 다루는 DB Deck을 갖췄다. 도커 컨테이너와 Aspire 앱, Godot 4 게임 디버깅도 지원하며, Claude Code나 Codex 같은 AI 코딩 에이전트가 모델 컨텍스트 프로토콜(MCP)로 빌드·테스트·디버깅을 직접 할 수 있다. .NET 11 위에서 만들어졌고 C# 분석에는 Roslyn을 쓴다.",
+    "features": [
+      "실행 기록을 따라 거꾸로 되짚어 보는 스텝 백 디버깅과 핫 리로드를 제공한다",
+      "호출 트리, 플레임 그래프, 힙 스냅샷 비교를 갖춘 CPU·메모리 프로파일러가 있다",
+      "SQLite, PostgreSQL, SQL Server, MongoDB, Redis 등을 조회·편집하는 DB Deck을 내장했다",
+      "Avalonia·WPF·.NET MAUI의 XAML 미리보기와 윈도우 폼(Windows Forms) 디자이너를 지원한다",
+      "컨테이너·Aspire 서비스와 Godot 4 게임을 디버깅하고, AI 에이전트용 MCP 도구를 제공한다"
+    ],
+    "use_cases": "무료로 쓸 수 있는 .NET IDE가 필요한 개발자, 특히 Visual Studio for Mac 지원이 끝난 뒤 macOS에서 C# 개발 환경을 찾는 사람에게 맞다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "bd859e1be8884181eb88dc5dac8d8433f8082c1c",
+    "readme_truncated": true
+  }
 }

@@ -34,5 +34,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/72222865?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "말로 지시하면 화면을 보고 마우스와 키보드를 대신 조작하는 오픈소스 음성·화면 AI 에이전트",
+    "summary": "Freefall은 사용자의 음성과 화면을 실시간으로 받아 컴퓨터를 대신 조작하는 AI 에이전트로, macOS용 앱이 중심이고 윈도우와 리눅스는 미리보기 버전으로 제공된다. 사용자가 말하는 동안 바로 작업을 시작하고, '내게 한 말인가', '위험한 동작인가' 같은 짧은 판단은 빠른 판단용 모델에 맡겨 큰 모델은 계획만 세우게 한다. OpenAI, Anthropic, 구글 제미나이(Gemini), OpenRouter는 물론 올라마(Ollama) 같은 로컬 모델까지 원하는 모델을 골라 쓸 수 있다. 메시지 전송, 삭제, 결제, 비밀번호 입력 전에는 확인을 받고, Esc를 두 번 누르면 모든 동작이 멈춘다. OpenAI Skydive의 오픈소스 대안을 표방하며 파이썬(Python)과 스위프트(Swift)로 만들어졌다.",
+    "features": [
+      "단축키를 누른 채 말하거나 메뉴 막대에 글로 입력해 작업을 지시한다.",
+      "미리 실행(Dry-run), 백그라운드, 직접 조작(Drive), 안내만 하는 가이드(Guide) 등 여러 모드를 제공한다.",
+      "'아래로 스크롤', '새 탭' 같은 간단한 명령은 모델 호출 없이 바로 실행한다.",
+      "로컬 위스퍼(Whisper) 서버를 쓰면 음성을 내 컴퓨터 안에서만 글자로 바꿀 수 있다.",
+      "모델 컨텍스트 프로토콜(MCP) 서버 기능으로 클로드 코드(Claude Code), 커서(Cursor) 같은 다른 에이전트가 화면 작업을 맡길 수 있다."
+    ],
+    "use_cases": "키보드와 마우스 대신 말로 컴퓨터 작업을 시키고 싶은 사람이나, 여러 AI 모델로 화면 조작 에이전트를 시험해 보고 싶은 개발자에게 맞다. 현재 맥은 애플 실리콘과 macOS 14 이상만 지원한다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "a096ebddc5aa9cfca635ef5cdbed8aa42440c15b",
+    "readme_truncated": true
+  }
 }

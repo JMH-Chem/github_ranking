@@ -33,5 +33,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/108547162?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "AI 에이전트가 UI 컴포넌트를 만들 수 있도록 키보드·포커스·접근성 동작을 모은 라이브러리",
+    "summary": "UI SDK는 AI 에이전트가 사용자 인터페이스를 만들고 다룰 수 있도록 설계된 '동작(behavior)' 라이브러리다. 키보드 탐색, 포커스, 선택, 닫기, 팝업, 드래그 앤 드롭과 여기에 필요한 접근성 속성(ARIA)을 `@ui-sdk/core`에 모았다. 동작을 조합해 기본 요소(primitive)를 정의하면 React, Vue, Svelte, Solid, 웹 컴포넌트(Web Components), Angular용 어댑터에서 같은 구조로 렌더링할 수 있다. 에이전트에게 UI SDK 사용법을 알려주는 스킬(skill)도 함께 제공한다. 현재 베타 단계이며 Apache 2.0 라이선스다.",
+    "features": [
+      "키보드 탐색, 포커스, 선택, 팝업, 드래그 앤 드롭 동작과 ARIA 처리를 제공한다",
+      "definePrimitive로 상태, API, 슬롯을 묶어 컴포넌트의 기본 요소를 정의한다",
+      "React, Vue, Svelte, Solid, 웹 컴포넌트, Angular 어댑터에서 같은 구조로 쓸 수 있다",
+      "코딩 에이전트에 설치할 수 있는 UI SDK 스킬을 함께 제공한다"
+    ],
+    "use_cases": "여러 프레임워크에서 접근성을 갖춘 UI 컴포넌트를 만들고 싶은 프런트엔드 개발자, 특히 AI 코딩 에이전트에게 컴포넌트 작성을 맡기려는 팀에 맞다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "bfde035a72e86f048ad2621495c465e1fe227f1e",
+    "readme_truncated": false
+  }
 }

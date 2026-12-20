@@ -15,5 +15,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/65760973?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "금융 시장의 캔들 차트(K선) 데이터를 학습해 가격 흐름을 예측하는 오픈소스 기반 모델",
+    "summary": "Kronos는 금융 시장의 캔들 차트(K선) 데이터를 위해 사전 학습된 오픈소스 기반 모델(foundation model) 모음으로, 45개가 넘는 세계 거래소의 데이터로 학습했다고 밝히고 있다. 시가·고가·저가·종가·거래량(OHLCV) 같은 연속된 수치를 전용 토크나이저로 계층형 토큰으로 바꾼 뒤, 이를 자기회귀 트랜스포머(Transformer)로 학습하는 2단계 구조를 쓴다. 금융 데이터 특유의 잡음이 많은 특성을 다루도록 설계되었다. 규모가 다른 여러 모델을 허깅페이스(Hugging Face)에 공개했으며, 관련 논문은 AAAI 2026에 채택되었다.",
+    "features": [
+      "KronosPredictor로 과거 K선 데이터를 넣으면 미래 구간의 가격과 거래량을 예측한다.",
+      "여러 종목이나 기간을 한 번에 예측하는 일괄 예측(predict_batch) 기능을 제공한다.",
+      "mini·small·base 모델을 허깅페이스에서 내려받아 바로 쓸 수 있다.",
+      "Qlib으로 중국 A주 데이터를 준비해 미세 조정(파인튜닝)과 간단한 백테스트를 해 보는 예제가 있다."
+    ],
+    "use_cases": "금융 시계열 예측을 연구하는 사람이나 퀀트 투자 실험을 하는 개발자가 사전 학습된 모델을 출발점으로 삼아 자신의 데이터에 맞춰 시험해 볼 때 쓰기 좋다. README는 예제 파이프라인이 실제 투자용 시스템이 아니라고 밝힌다.",
+    "category": "data",
+    "generated_at": "2026-12-20",
+    "readme_sha": "faffa1578cf0172f6b88f5db8a9b1205668ffef1",
+    "readme_truncated": false
+  }
 }

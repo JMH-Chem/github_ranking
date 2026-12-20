@@ -5,3 +5,12 @@
 
 # 2026-12-20: README가 없고 설명(React 웹앱)·언어(Go)·토픽(Flutter)이 서로 맞지 않는 자동 생성 의심 레포
 LowerPyromancerLobby/react-todo-list-app
+
+# 2026-12-21: 포크 0개·같은 날 생성·같은 스타 수(133)인 악성코드 미끼 의심 레포.
+# 상용 소프트웨어 "포터블/설치" 페이지 또는 게임 치트인데, 다운로드 대신 암호화폐 주소만 있다.
+dedimendoza/nsa-ghidra
+Bit-group61/global-mapper
+Andifzj2004/rl-ai-bot
+Vishnu2462006/escapefromtarkov-eyes-ledaren
+adityakusumawijaya/efootball-fps-limit-and-vsync-patcher
+Jeff-Inow/sea-of-thieves-lejaven

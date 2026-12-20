@@ -22,5 +22,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/171874451?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "테이블, 파일, AI 모델 같은 데이터·AI 자산을 한곳에서 관리하고 권한을 거는 오픈소스 데이터 카탈로그",
+    "summary": "Unity Catalog는 데이터와 AI 자산의 목록을 관리하고 접근 권한과 감사를 한 인터페이스로 처리하는 오픈소스 카탈로그다. 표 형태의 데이터, 비정형 파일, 함수, AI 모델, 에이전트, 모델 컨텍스트 프로토콜(MCP) 같은 자산을 함께 등록하고 통제할 수 있다. 델타 레이크(Delta Lake), 아파치 아이스버그(Apache Iceberg), Parquet, CSV 등 여러 형식을 지원하고 공개 API로 DuckDB, Spark 같은 여러 엔진에서 같은 데이터를 읽게 해 주며, Hive 메타스토어 API와 Iceberg REST 카탈로그 API와도 호환된다. Java로 만들었고 Apache 2.0 라이선스이며, 리눅스 재단 산하 LF AI & Data 재단의 샌드박스 프로젝트다.",
+    "features": [
+      "카탈로그, 스키마, 테이블, 볼륨, 함수를 만들고 관리하는 서버와 CLI, 웹 UI를 제공한다.",
+      "델타 레이크, 아이스버그, Parquet, JSON, CSV 등 여러 데이터 형식을 지원한다.",
+      "OpenAPI로 정의된 공개 API로 DuckDB, Spark 등 다양한 처리 엔진과 연결된다.",
+      "AI 에이전트용 지식 계층인 Unity Ontology가 프로토타입으로 제공되며 MCP 엔드포인트를 포함한다."
+    ],
+    "use_cases": "여러 형식과 엔진에 흩어진 데이터와 AI 모델을 한곳에 등록하고 누가 무엇을 읽을 수 있는지 통제해야 하는 데이터 엔지니어와 데이터 플랫폼 팀에게 맞다. API가 아직 안정되지 않았다고 README가 밝히므로 이 점을 감안해야 한다.",
+    "category": "data",
+    "generated_at": "2026-12-20",
+    "readme_sha": "092d7e00da1014107cccb60d83daf4ac39dcb23c",
+    "readme_truncated": false
+  }
 }

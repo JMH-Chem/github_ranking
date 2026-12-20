@@ -26,5 +26,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/191906434?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "공개된 취약점·익스플로잇·패치 정보를 한데 모아 오프라인으로 보는 데스크톱 라이브러리",
+    "summary": "CVEDeck은 CTF 참가자와 침투 테스터를 위해 공개 취약점 정보를 내 컴퓨터의 SQLite 데이터베이스로 내려받아 정리해 보여주는 데스크톱 앱이다. NIST NVD, CISA KEV, EPSS, Exploit-DB, Metasploit, nuclei 템플릿, MITRE ATT&CK, Vulhub 같은 공개 자료를 서로 연결해, 취약점마다 무엇인지, 어떻게 공격받는지, 어떻게 패치하는지, 어떤 도구로 확인하는지, 어디서 연습할 수 있는지를 한 페이지에 담는다. 약 1.5GB 규모로 43만 7천 개 이상의 취약점을 다루며, 제품과 버전을 고르면 그 버전에 영향을 주는 취약점을 계산해 준다. Anthropic API 키를 넣으면 라이브러리를 검색해 답하는 Claude 도우미도 쓸 수 있다. Rust와 Tauri로 만들었고 MIT 라이선스이며, README는 교육·CTF·허가된 테스트 용도로만 쓰라고 밝힌다.",
+    "features": [
+      "NVD, OSV, KEV, EPSS, Exploit-DB, Metasploit 등 공개 자료를 로컬 DB로 모아 서로 연결한다",
+      "취약점마다 원인, 공격 방법, 확인 방법, 수정 방법을 쉬운 말로 정리한 가이드 페이지를 만든다",
+      "7만 3천 개 이상의 취약점에 대해 실제 수정 커밋을 diff로 보여준다",
+      "제품과 버전을 고르면 그 버전에 해당하는 취약점 목록을 계산한다",
+      "Vulhub 실습 환경, 학습 플랫폼·도구 가이드, 선택형 Claude 질의 도우미를 제공한다"
+    ],
+    "use_cases": "CTF를 준비하거나 허가된 침투 테스트를 하면서 특정 취약점의 공격·패치 정보를 인터넷 연결 없이 빠르게 찾아보고 싶은 사람에게 맞다.",
+    "category": "security",
+    "generated_at": "2026-12-20",
+    "readme_sha": "b6664e1c641cdb7b542b63496c53227290b591b4",
+    "readme_truncated": false
+  }
 }

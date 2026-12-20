@@ -26,5 +26,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/173974978?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "게임 씨 오브 시브즈(Sea of Thieves)용 치트 프로그램이라고 소개하는 저장소",
+    "summary": "온라인 해적 게임 씨 오브 시브즈(Sea of Thieves)에서 쓰는 치트(cheat) 프로그램이라고 README가 직접 소개하는 윈도우 10/11용 저장소다. README에 따르면 섬 너머의 배와 플레이어를 표시하는 ESP, 움직이는 배를 맞히도록 대포 조준을 맞춰 주는 기능, 보물·보급품 위치 표시, 순간이동, 이동 속도 증가 같은 기능을 내세운다. 다만 다운로드 항목에는 실제 파일 링크 대신 암호화폐(ETH) 후원 주소만 적혀 있고, 소스 코드나 동작 방식에 대한 설명은 없다.",
+    "features": [
+      "섬과 지형 너머의 배와 플레이어를 표시하는 ESP를 내세운다",
+      "대포와 작살 조준을 자동으로 맞춰 준다고 설명한다",
+      "보물 상자, 보급품, 난파선의 위치 표시를 소개한다",
+      "지도 표시 지점으로 순간이동하는 기능과 이동 속도 증가를 소개한다"
+    ],
+    "use_cases": "게임 치트를 내세우는 저장소이며, README에 실제 다운로드 방법과 소스 코드 설명이 없어 기능 소개 외에 확인할 수 있는 내용은 거의 없다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "4d6fb66de5bbba2fb456f9bfb890f2a31408af8f",
+    "readme_truncated": false
+  }
 }

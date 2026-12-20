@@ -102,7 +102,7 @@ def exclusion_reason(c: dict, blocked: set[str], blocklist: set[str] = frozenset
         return "few-stars"
     if AWESOME_RE.search(c["repo"].split("/")[-1]) or AWESOME_RE.search(c.get("description") or ""):
         return "list"
-    if (c.get("forks") or 0) == 0 and (c.get("stars") or 0) >= 300:
+    if (c.get("forks") or 0) == 0 and (c.get("stars") or 0) >= config.ZERO_FORK_MAX_STARS:
         return "suspicious"
     if (c.get("stars_week") or 0) < config.MIN_STARS_WEEK:
         return "slow"

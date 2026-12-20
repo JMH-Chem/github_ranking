@@ -36,5 +36,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/4406511?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "음성이나 글로 지시하면 데스크톱의 앱을 열고 클릭·입력까지 대신하는 무료 AI 에이전트",
+    "summary": "Opensky는 macOS, 윈도우, 리눅스에서 쓰는 무료 AI 데스크톱 에이전트로, 음성이나 글로 지시하면 앱을 열고 버튼을 가리키거나 클릭·스크롤·입력을 한다. ChatGPT 계정으로 로그인하거나, OpenAI·구글·OpenRouter 등의 API 키를 넣거나, 약 1.9GB 모델을 내려받아 모든 처리를 내 컴퓨터 안에서 할 수 있다. 올라마(Ollama), LM Studio처럼 OpenAI API 형식을 쓰는 자체 서버에도 연결된다. 메시지 전송, 구매, 삭제처럼 중요한 동작 전에는 무엇을 할지 보여 주고 허락을 받는다. OpenAI Skydive의 오픈소스 대안을 표방하며, 일렉트론(Electron) 기반이고 MIT 라이선스이다.",
+    "features": [
+      "단축키(Ctrl+Space)로 불러내 말하거나 입력해 데스크톱 작업을 지시한다.",
+      "맥과 윈도우에서는 음성을 내 컴퓨터 안에서 글자로 바꾸며, 실시간 대화 모드는 제미나이 라이브(Gemini Live) 등을 쓴다.",
+      "스크롤 같은 기본 명령은 스크린샷이나 모델 호출 없이 바로 실행한다.",
+      "보내기·구매·삭제 등 민감한 동작 전에 확인을 받고, 모든 클릭마다 확인하도록 설정할 수도 있다.",
+      "자주 하는 작업 순서를 워크플로로 저장해 다시 실행할 수 있다."
+    ],
+    "use_cases": "말이나 짧은 글로 컴퓨터 작업을 맡기고 싶은 사람, 특히 모델을 직접 고르거나 화면과 음성을 클라우드로 보내지 않고 로컬에서 처리하고 싶은 사람에게 맞다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "519cb5ded3e5e22bf71c02b5a7d4eb2c403c65e4",
+    "readme_truncated": true
+  }
 }

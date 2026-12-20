@@ -42,7 +42,10 @@ ESTABLISHED_DAYS = 365      # repos older than this need real momentum to count 
 ESTABLISHED_MIN_RATIO = 0.05  # weekly gain / total stars
 # Never recommend repos whose name, description or topics contain these words.
 BLOCKED_KEYWORDS = ["jailbreak", "jailbreaks", "keygen", "cracked", "piracy", "warez",
-                    "hentai", "nsfw", "porn"]
+                    "hentai", "nsfw", "porn", "cheat", "cheats", "aimbot", "wallhack"]
+# Repos with this many stars but no forks at all look star-farmed (and are
+# often malware lures: fake "portable" downloads, game cheats).
+ZERO_FORK_MAX_STARS = 100
 # Hand-maintained list of repos to leave out (owner/name or owner/*).
 BLOCKLIST_FILE = ROOT / "pipeline" / "blocklist.txt"
 NEW_REPO_DAYS = 30           # "new repo" search window

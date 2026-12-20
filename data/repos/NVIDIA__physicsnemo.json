@@ -29,5 +29,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "물리 현상을 예측하는 AI 모델을 PyTorch로 만들고 학습·배포하는 엔비디아의 오픈소스 프레임워크",
+    "summary": "PhysicsNeMo는 엔비디아(NVIDIA)가 공개한 PyTorch 기반 프레임워크로, 물리 머신러닝(physics ML)과 과학 머신러닝(SciML)을 위한 재사용 가능한 부품과 처음부터 끝까지 이어지는 학습 예제(레시피)를 제공한다. 공기역학, 날씨 예보, 구조 역학, 지구물리, 의료, 데이터센터 냉각 설계처럼 시뮬레이션에 시간이 많이 드는 분야에서 빠르게 결과를 추정하는 대리 모델(surrogate)을 만들 수 있다. 격자, 메시, 점 구름, 그래프 같은 과학 데이터 구조를 그대로 다루며, ShardTensor로 고해상도 샘플 하나를 여러 GPU에 나눠 학습할 수 있다. FNO, MeshGraphNet, GraphCast, Pangu-Weather, 확산(diffusion) 모델 등 여러 모델 계열이 일반 torch.nn.Module 형태로 들어 있다.",
+    "features": [
+      "FNO, MeshGraphNet, Transolver, GraphCast, 확산 U-Net 등 물리·기상용 모델 계열을 제공한다.",
+      "격자, 메시, 점 구름, 그래프 형태의 과학 데이터를 구조를 유지한 채 다룬다.",
+      "ShardTensor 도메인 병렬화로 큰 샘플 하나를 여러 GPU에 나눠 처리하고 DDP·FSDP2와 함께 쓸 수 있다.",
+      "자동차 공기역학, 지역 날씨 예보, 충돌 해석, 홍수 예측 등 분야별 학습 레시피를 담고 있다.",
+      "Codex, Claude Code 같은 코딩 에이전트용 스킬 두 가지를 함께 제공한다."
+    ],
+    "use_cases": "유체·구조·기상 시뮬레이션을 AI 모델로 빠르게 대신하거나 보완하려는 연구자와 엔지니어가, 이미 쓰는 PyTorch 작업 흐름 안에서 모델과 데이터 처리 부품을 가져다 쓸 때 맞다.",
+    "category": "data",
+    "generated_at": "2026-12-20",
+    "readme_sha": "8d54c23ffc4b11ba3230123b80c8f34939cff21e",
+    "readme_truncated": true
+  }
 }

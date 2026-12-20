@@ -24,5 +24,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/233087417?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "게임 이스케이프 프롬 타르코프(Escape from Tarkov)용 치트 프로그램이라고 소개하는 저장소",
+    "summary": "온라인 슈팅 게임 이스케이프 프롬 타르코프(Escape from Tarkov)에서 쓰는 치트(cheat) 프로그램이라고 README가 직접 소개하는 윈도우 10/11용 저장소다. README에 따르면 벽 너머의 다른 플레이어와 적을 표시하는 ESP, 전리품·퀘스트 아이템·탈출 지점 표시, 조준 보조, 반동 제어, 이동 속도 증가, 순간이동 같은 기능을 내세운다. 다만 다운로드 항목에는 실제 파일 링크 대신 암호화폐(ETH, TRON) 후원 주소만 적혀 있고, 소스 코드나 동작 방식에 대한 설명은 없다.",
+    "features": [
+      "벽 너머의 플레이어와 보스를 표시하는 ESP 기능을 내세운다",
+      "전리품, 퀘스트 아이템, 열쇠, 탈출 지점의 위치 표시를 소개한다",
+      "조준 보조와 반동 제어 기능을 설명한다",
+      "이동 속도 증가와 순간이동 기능을 소개한다"
+    ],
+    "use_cases": "게임 치트를 내세우는 저장소이며, README에 실제 다운로드 방법과 소스 코드 설명이 없어 기능 소개 외에 확인할 수 있는 내용은 거의 없다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "29cd248641d6985a3269616e40bcf07397c2f4cf",
+    "readme_truncated": false
+  }
 }

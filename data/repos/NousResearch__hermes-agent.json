@@ -29,5 +29,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/134168893?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "사용할수록 기억과 스킬을 쌓아 가는 Nous Research의 오픈소스 AI 에이전트",
+    "summary": "Hermes Agent는 Nous Research가 만든 AI 에이전트로, 사용자의 선호를 기억하고 지난 대화를 검색하며 복잡한 작업을 재사용 가능한 스킬로 만들어 둔다. 노트북이나 서버에서 실행하고, 텔레그램(Telegram), 디스코드(Discord), 슬랙(Slack), 왓츠앱(WhatsApp), 시그널(Signal) 같은 메신저나 휴대폰 앱에서 대화를 이어갈 수 있다. OpenRouter, OpenAI, 자체 서버 등 원하는 모델 제공자를 코드 수정 없이 바꿔 쓸 수 있다. 예약 작업, 하위 에이전트 병렬 실행, 도커(Docker)·SSH 등 여러 실행 환경을 지원하며 파이썬(Python)으로 작성되었고 MIT 라이선스이다.",
+    "features": [
+      "여러 줄 편집과 명령어 자동 완성을 갖춘 터미널 화면(TUI)과 데스크톱·모바일 앱을 제공한다.",
+      "하나의 게이트웨이로 여러 메신저에서 같은 에이전트와 대화할 수 있다.",
+      "기억을 스스로 정리하고, 복잡한 작업 뒤에 스킬을 만들어 사용하면서 개선한다.",
+      "자연어로 설정하는 예약 작업(cron)으로 일일 보고나 백업을 자동으로 실행한다.",
+      "OpenClaw, 클로드 코드(Claude Code), 코덱스(Codex), 커서(Cursor)의 설정·기억·스킬을 가져올 수 있다."
+    ],
+    "use_cases": "개인 비서처럼 오래 함께 쓸 AI 에이전트를 직접 운영하고 싶은 사람이, 터미널과 메신저를 오가며 작업을 맡기거나 반복 업무를 예약해 두고 싶을 때 쓰기 좋다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "31c3b57eaa05bc2944e0351dce9326e62451579d",
+    "readme_truncated": false
+  }
 }

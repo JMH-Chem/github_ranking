@@ -33,5 +33,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/28571744?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "아마존 에코 쇼 등 스마트 디스플레이를 홈 어시스턴트 전용 음성 기기로 바꾸는 오픈 펌웨어",
+    "summary": "TECHO5는 아마존 에코 쇼(Echo Show) 5를 비롯한 스마트 디스플레이·스피커에 설치하는 오픈 펌웨어다. 기기의 Fire OS와 알렉사(Alexa) 대신 작은 알파인 리눅스(Alpine Linux) 이미지와 Go로 만든 데몬 하나를 올려, 아마존 클라우드 없이 홈 어시스턴트(Home Assistant)의 로컬 음성 위성 기기로 쓰게 해 준다. 에코 쇼 5·8, 에코 스팟, 에코 닷 여러 세대, 레노버 ThinkSmart View, Skylight Calendar 15 등을 지원하며, 일부 기기는 공개된 잠금 해제 도구로 먼저 열어야 한다. 기기 안에서 동작하는 호출어(wake word) 인식, SSH 접속, A/B 방식 무선(OTA) 업데이트를 갖추고 있다.",
+    "features": [
+      "Fire OS와 알렉사를 걷어내고 알파인 리눅스 기반의 가벼운 시스템으로 교체한다.",
+      "홈 어시스턴트와 연결되는 로컬 음성 위성 기기로 동작하며, 호출어를 기기 안에서 인식한다.",
+      "화면이 있는 기기에서는 시계, 날씨, 사진 슬라이드쇼, 대시보드 같은 자체 터치 화면을 제공한다.",
+      "A/B 방식 무선(OTA) 업데이트와 SSH 접속을 지원한다.",
+      "애드온(add-on) API로 홈 화면, 스킨, 호출어 등을 확장할 수 있다."
+    ],
+    "use_cases": "집에 있는 에코 기기를 아마존 클라우드 없이 홈 어시스턴트용 음성 비서나 벽걸이 화면으로 다시 쓰고 싶은 사람에게 맞다. 잠금 해제가 필요 없는 안드로이드 태블릿이나 Meta Portal은 별도 앱인 TECHO5 Panel로 같은 기능을 쓸 수 있다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "8a399ba6ff650151059e84c3d94759a003ce5e71",
+    "readme_truncated": true
+  }
 }

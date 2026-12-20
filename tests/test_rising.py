@@ -47,6 +47,9 @@ def test_exclusions():
     assert rising.exclusion_reason(cand("a/b", description="A curated list of tools"), blocked) == "list"
     assert rising.exclusion_reason(cand("a/b", stars=10), blocked) == "few-stars"
     assert rising.exclusion_reason(cand("a/b", forks=0, stars=5000), blocked) == "suspicious"
+    assert rising.exclusion_reason(cand("a/b", forks=0, stars=133), blocked) == "suspicious"
+    assert rising.exclusion_reason(cand("a/tarkov-esp", description="cheat with aimbot"), blocked) == "keyword"
+    assert rising.exclusion_reason(cand("a/cheatsheet"), blocked) is None
     assert rising.exclusion_reason(cand("a/b", stars_week=60), blocked) == "slow"
     assert rising.exclusion_reason(cand("a/b", stars=90000, stars_week=4000, age_days=2000),
                                    blocked) == "established"

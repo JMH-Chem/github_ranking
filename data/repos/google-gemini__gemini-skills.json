@@ -19,5 +19,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "AI 코딩 도우미가 제미나이(Gemini) API 코드를 올바르게 쓰도록 돕는 스킬 모음",
+    "summary": "제미나이(Gemini) API와 SDK로 앱을 만들 때 필요한 최신 정보를 AI 에이전트에게 알려 주는 스킬(skills) 모음이다. 언어 모델은 학습 시점 이후의 SDK 변경이나 새 권장 방식을 모르기 때문에, 스킬 파일로 관련 맥락을 더해 이 지식 공백을 메우는 방식이다. 텍스트 생성, 함수 호출, 이미지·음악·음성 생성, 검색 증강 생성(RAG), 실시간 음성·영상 스트리밍, 영상 생성 등 분야별 스킬이 들어 있다. README에 따르면 자체 평가에서 스킬을 더했을 때 에이전트가 권장 방식에 맞는 API 코드를 생성하는 비율이 Gemini 3 Flash 87%, Gemini 3.1 Pro 96%로 나타났다. 구글의 공식 지원 제품은 아니라고 밝히고 있다.",
+    "features": [
+      "파이썬(Python)과 타입스크립트(TypeScript) SDK를 이용한 제미나이 API 앱 개발 방법을 담는다.",
+      "명령줄에서 제미나이 API를 호출하는 gemini-api CLI 사용법 스킬을 제공한다.",
+      "제미나이 임베딩과 파일 검색(File Search)으로 RAG를 구성하는 스킬이 있다.",
+      "실시간 양방향 음성·영상 스트리밍, 영상 생성, 3D 월드 생성용 스킬을 포함한다.",
+      "클로드 코드(Claude Code), 커서(Cursor), 코덱스(Codex), 안티그래비티(Antigravity) 등에 설치할 수 있다."
+    ],
+    "use_cases": "AI 코딩 도우미를 이용해 제미나이 API 기반 앱을 만드는 개발자가, 에이전트가 오래된 방식 대신 최신 API 사용법을 따르게 하고 싶을 때 쓰기 좋다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "b09f21a56f311ae4ee165c7c76b1d6d304917812",
+    "readme_truncated": false
+  }
 }

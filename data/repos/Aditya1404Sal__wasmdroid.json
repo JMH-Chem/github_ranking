@@ -28,5 +28,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/91340059?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "웹어셈블리로 컴파일한 리눅스 커널 위에서 안드로이드를 브라우저 탭 안에서 실행하는 프로젝트",
+    "summary": "wasmdroid는 안드로이드 15, 16, 17(LineageOS 22.2, 23.2, 24)을 설치 없이 브라우저 탭 하나에서 실행하는 오픈소스 프로젝트다. 리눅스 커널을 웹어셈블리(WebAssembly)로 컴파일한 unkernel을 바탕으로, arm64용 안드로이드 코드를 JIT 방식으로 웹어셈블리로 번역해 실행하고 화면은 WebGL2로 그린다. 이미 부팅된 휴대폰의 스냅샷을 불러오기 때문에 시작 버튼을 누르고 약 2.6초 뒤 쓸 수 있으며, 내려받은 파일은 브라우저 저장소(OPFS)에 보관해 다음 방문 때는 다시 받지 않는다. APK 설치, 인터넷 사용, 파일 주고받기, 루트 터미널, 다른 사람에게 휴대폰 상태 공유 같은 기능을 갖췄다. Google, LineageOS, microG와는 관계없는 독립 프로젝트이며 저장소 코드는 MIT 라이선스다.",
+    "features": [
+      "안드로이드 15·16·17 중 하나를 골라 브라우저에서 바로 실행하고, 버전마다 데이터를 따로 저장한다",
+      "APK와 앱 번들(.apks, .xapk, .apkm)을 끌어다 놓아 설치하고, microG와 Aurora Store로 앱을 받는다",
+      "컴퓨터와 가상 휴대폰 사이에 파일을 주고받고 루트 터미널을 연다",
+      "휴대폰 상태를 파일로 내려받거나 WebRTC로 다른 사람의 브라우저에 직접 넘겨준다",
+      "자기 컴퓨터에서 개인 중계 서버(relay)를 돌려 속도 제한 없이 인터넷을 쓸 수 있다"
+    ],
+    "use_cases": "안드로이드 기기나 에뮬레이터를 설치하지 않고 앱을 잠깐 시험해 보고 싶은 사람, 브라우저에서 운영체제를 돌리는 웹어셈블리 기술에 관심 있는 개발자에게 맞다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "ec7d19cc2ce6f4baf84d5fafecdceeaa67134fa9",
+    "readme_truncated": false
+  }
 }

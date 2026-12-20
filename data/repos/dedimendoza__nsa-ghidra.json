@@ -36,5 +36,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/366900181?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "NSA의 리버스 엔지니어링 도구 기드라(Ghidra)의 윈도우용 설치·사용법을 소개하는 비공식 안내 저장소",
+    "summary": "미국 국가안보국(NSA)이 만든 리버스 엔지니어링 도구 기드라(Ghidra)를 윈도우 10/11용으로 소개하는 저장소다. README는 실행 파일을 역어셈블(disassemble)하고 기계어를 C와 비슷한 코드로 디컴파일(decompile)하는 방법, 팀이 함께 분석하는 공유 프로젝트 서버, 두 버전의 바이너리를 비교하는 버전 추적 기능을 단계별 예시로 설명한다. 이 저장소는 기드라 공식 저장소가 아닌 'dedimendoza' 계정의 저장소이며, README는 스스로를 정보 제공용 다운로드 안내 페이지라고 밝힌다. 주 언어가 Rust로 표시되어 있지만 README에는 소스 코드나 빌드 방법에 대한 설명이 없다.",
+    "features": [
+      "윈도우 실행 파일(PE)을 불러와 자동 분석하는 방법을 안내한다",
+      "함수를 C와 비슷한 의사 코드로 디컴파일하는 방법을 안내한다",
+      "기드라 서버(Ghidra Server)로 팀 공유 프로젝트를 만드는 방법을 안내한다",
+      "두 바이너리 사이에서 바뀐 함수를 찾는 버전 추적(Version Tracking)을 설명한다",
+      "윈도우 10/11 기준 최소·권장 사양 표를 제공한다"
+    ],
+    "use_cases": "기드라의 기본 사용 흐름을 짧은 예시로 훑어보고 싶은 사람이 참고할 수 있다. 다만 README에는 소스 코드나 빌드 방법 설명이 없고, 공식 기드라 프로젝트의 저장소도 아니다.",
+    "category": "security",
+    "generated_at": "2026-12-20",
+    "readme_sha": "7c4ed24bd2180398f39a15efd76eef560efc0ae8",
+    "readme_truncated": false
+  }
 }

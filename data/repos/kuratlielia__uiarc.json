@@ -27,5 +27,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/82137127?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "부드러운 애니메이션이 들어간 React 컴포넌트와 블록을 shadcn으로 설치하는 오픈소스 UI 라이브러리",
+    "summary": "Arc는 움직임(모션)이 기본으로 들어간 React 컴포넌트와 화면 블록을 모은 라이브러리다. 모든 항목은 내 프로젝트에 그대로 들어오는 소스 코드여서 자유롭게 고칠 수 있고, shadcn CLI로 설치하거나 파일을 직접 복사해 쓴다. 이 저장소에는 무료 오픈소스 부분인 컴포넌트 121개와 블록 22개, 그리고 이들이 함께 쓰는 디자인·모션 토큰이 들어 있으며, 일부 항목은 유료인 Arc Pro에만 있다. CSS 모듈과 Motion 라이브러리로 만들었고, Next.js와 Vite에서 Tailwind 없이도 동작하며 키보드 조작과 '움직임 줄이기' 설정을 지원한다.",
+    "features": [
+      "버튼, 입력 필드, 선택 상자, 슬라이더, 날짜 선택기, 차트 등 121개의 무료 컴포넌트를 제공한다.",
+      "shadcn CLI로 이름만 적어 설치하거나 파일을 직접 복사해 쓸 수 있다.",
+      "색상 대신 의미 있는 디자인 토큰을 써서 다크 모드와 강조 색상을 한곳에서 바꿀 수 있다.",
+      "모든 애니메이션이 사용자의 '움직임 줄이기(prefers-reduced-motion)' 설정을 따른다."
+    ],
+    "use_cases": "React 19와 Next.js 또는 Vite로 웹 앱을 만들면서 애니메이션이 자연스러운 UI 부품을 가져다 내 코드처럼 고쳐 쓰고 싶은 프론트엔드 개발자에게 맞다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "9c0decdd8676dbbbd89e88f21edd7c05d28f696e",
+    "readme_truncated": true
+  }
 }
