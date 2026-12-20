@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "generated_at": "2026-12-20T14:40:02+00:00",
+  "generated_at": "2026-12-20T15:04:54+00:00",
   "categories": [
     {
       "key": "ai-llm",
@@ -76,6 +76,15 @@
           "reason": "최근 7일 ★ 약 +2,550 (추정) · 공개 19일 차"
         },
         {
+          "repo": "google/anneal",
+          "score": 6.39,
+          "stars_week": 1690,
+          "stars_week_estimated": true,
+          "stars": 4588,
+          "age_days": 19,
+          "reason": "최근 7일 ★ 약 +1,690 (추정) · 공개 19일 차"
+        },
+        {
           "repo": "adramelech/MyXterm",
           "score": 4.2345,
           "stars_week": 112,
@@ -92,15 +101,6 @@
           "stars": 1230,
           "age_days": 30,
           "reason": "최근 7일 ★ 약 +287 (추정) · 공개 30일 차"
-        },
-        {
-          "repo": "l0ng-ai/openidea",
-          "score": 4.1621,
-          "stars_week": 1903,
-          "stars_week_estimated": true,
-          "stars": 14682,
-          "age_days": 54,
-          "reason": "최근 7일 ★ 약 +1,903 (추정) · 공개 54일 차"
         }
       ]
     },

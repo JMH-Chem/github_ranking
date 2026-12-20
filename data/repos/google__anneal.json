@@ -1,0 +1,40 @@
+{
+  "repo": "google/anneal",
+  "first_seen": "2026-W50",
+  "url": "https://github.com/google/anneal",
+  "description": "Formal verification for Rust programs in Lean 4",
+  "homepage": "https://anneal.rs",
+  "language": "Lean",
+  "topics": [
+    "formal-verification",
+    "lean4",
+    "rust",
+    "verification"
+  ],
+  "license": "Apache-2.0",
+  "stars": 4588,
+  "forks": 146,
+  "open_issues": 559,
+  "created_at": "2026-11-24T18:24:40Z",
+  "pushed_at": "2026-12-14T07:29:36Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "Rust 프로그램이 명세대로 동작하는지 Lean 4 증명으로 확인하는 형식 검증 도구",
+    "summary": "Anneal은 Rust 코드가 정해 둔 명세(specification)를 지키는지 수학적으로 증명해 확인하는 형식 검증(formal verification) 도구로, Google이 공개했다. Rust는 안전한(safe) 코드의 메모리 안전성을 타입 검사로 보장하지만 unsafe 코드는 검사하지 않는데, Anneal은 이 보장을 unsafe 코드와 개발자가 정한 정확성 조건까지 넓히는 것을 목표로 한다. 사용자가 프로그램, 명세, 증명을 주면 `cargo anneal verify`가 셋을 맞춰 보고, 무엇이 증명됐고 무엇을 가정했으며 무엇이 틀렸는지 사람이 읽을 수 있는 영수증(receipt)을 만든다. 증명 확인은 증명 보조기 Lean 4의 작은 커널이 맡고, 신뢰해야 하는 코드(TCB)를 작게 유지하는 구조다. README는 아직 알파 단계라 정확성을 보증하는 도구로 믿기는 이르고, 버그를 찾는 용도로는 쓸모가 있다고 밝힌다.",
+    "features": [
+      "`cargo anneal verify`로 Rust 코드가 명세를 지키고 정의되지 않은 동작(UB)이 없는지 검증한다.",
+      "증명된 것, 가정한 것, 틀린 것을 정리한 검증 영수증을 만든다.",
+      "증명은 Lean 4 커널이 처음부터 다시 확인해, 잘못된 증명이 통과하지 못하게 한다.",
+      "Rust 컴파일러의 중간 표현(MIR)을 Lean으로 옮겨 모델링하고, Miri·rustc와 비교 테스트로 그 모델을 점검한다.",
+      "명세 작성·증명 확장·경계 점검을 돕는 코딩 에이전트용 스킬을 함께 제공한다."
+    ],
+    "use_cases": "unsafe Rust 코드가 많은 시스템·보안 소프트웨어를 만들면서 특정 조건이 항상 지켜진다는 것을 증명하고 싶은 개발자나 연구자에게 맞다. 아직 알파 단계라 실험적으로 써 보는 용도에 가깝다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "94e85002b7c4e48d73c8785585988c1f8d9505d0",
+    "readme_truncated": false
+  }
+}
