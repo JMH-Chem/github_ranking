@@ -27,5 +27,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/236685631?v=4",
-  "last_seen": "2026-W47"
+  "last_seen": "2026-W47",
+  "ko": {
+    "one_liner": "웹 화면에서 도커(Docker) 컨테이너와 컴포즈를 관리하는 셀프호스팅 도구",
+    "summary": "Arcane은 누구나 쓰기 쉬운 도커(Docker) 관리 도구를 표방하는 오픈소스 프로젝트이다. 컨테이너와 도커 컴포즈(Docker Compose)를 명령어 대신 웹 화면(Web UI)에서 다룰 수 있도록 하는 것을 목표로 하며, 자기 서버에 직접 설치해 쓰는 셀프호스팅 방식이다. README 자체에는 기능 설명이 거의 없고, 설치와 설정 방법은 공식 문서 사이트에서 안내한다. 백엔드는 Go, 화면은 SvelteKit과 TypeScript로 만들어졌으며, main 브랜치는 v3 버전이다.",
+    "features": [
+      "도커 컨테이너를 웹 화면에서 관리한다",
+      "도커 컴포즈(Docker Compose) 구성을 다룰 수 있다",
+      "자기 서버에 직접 설치하는 셀프호스팅 방식이다",
+      "소프트웨어 구성 명세서(SBOM)를 공개한다",
+      "크라우드인(Crowdin)으로 여러 언어 번역을 받는다"
+    ],
+    "use_cases": "집이나 회사 서버에서 도커 컨테이너를 운영하면서 명령어 대신 웹 화면으로 상태를 보고 관리하고 싶은 사람에게 맞다.",
+    "category": "infra",
+    "generated_at": "2026-12-20",
+    "readme_sha": "c62141d565f2dfbdfef514c3e1aee08094632494",
+    "readme_truncated": false
+  }
 }

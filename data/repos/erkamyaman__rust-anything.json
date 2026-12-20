@@ -36,5 +36,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/88717125?v=4",
-  "last_seen": "2026-W47"
+  "last_seen": "2026-W47",
+  "ko": {
+    "one_liner": "기존 프로그램의 동작을 기록해 러스트 이식본과 비교·검증하는 CLI 도구",
+    "summary": "Rust Anything은 기존 프로그램이 하는 일을 기록한 뒤, 같은 입력을 러스트(Rust)로 다시 짠 버전에 넣어 결과가 어디서 달라지는지 보여주는 오픈소스 CLI다. 앱 전체를 한 번에 바꾸지 않고 함수·모듈 단위로 조금씩 옮기면서, 매 단계마다 기록된 원래 동작과 맞는지 '게이트(gate)' 검사로 확인한다. TypeScript, Python, C, Go, Ruby, Java 등으로 된 CLI, HTTP 서버, 라이브러리를 대상으로 하며, 옮기기 전에 속도가 얼마나 빨라질 수 있는지 측정하는 기능도 있다. 코딩 에이전트와 함께 쓰거나 모델 없이도 쓸 수 있고, 계정이나 텔레메트리가 없다. 별도의 유료판(Pro)과 Mac 앱(Rustify)도 있다.",
+    "features": [
+      "원래 프로그램의 입력과 결과를 기록하고 러스트 이식본에 다시 넣어 차이를 보여준다",
+      "`worth-it` 명령으로 실제 실행을 측정해 러스트로 옮길 가치가 있는지 알려준다",
+      "`analyze` 명령으로 의존 관계에 따라 이식 순서를 정한 마이그레이션 계획을 만든다",
+      "HTTP 트래픽 캡처와 요청 분배 기능으로 서버 전체를 경로별로 조금씩 옮길 수 있다",
+      "코딩 에이전트 연결과 로컬 MCP 서버를 지원한다"
+    ],
+    "use_cases": "느린 코드나 서비스를 러스트로 옮기려는 개발팀이, 옮긴 코드가 원래와 똑같이 동작하는지 단계마다 확인하고 싶을 때 쓰면 좋다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "c19edb1cea5fbed2be949ca8a6d10c6d8a8d8d21",
+    "readme_truncated": true
+  }
 }

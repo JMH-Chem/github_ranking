@@ -1,0 +1,34 @@
+{
+  "repo": "VlcekM/MeitouClient",
+  "first_seen": "2026-W51",
+  "url": "https://github.com/VlcekM/MeitouClient",
+  "description": "Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.",
+  "homepage": "https://meitou.kenshi.wiki/",
+  "language": "C#",
+  "topics": [],
+  "license": "GPL-3.0",
+  "stars": 446,
+  "forks": 76,
+  "open_issues": 101,
+  "created_at": "2026-10-06T13:09:25Z",
+  "pushed_at": "2026-12-20T15:31:15Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/84700611?v=4",
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "게임 Kenshi의 엔진을 C#과 자체 Vulkan 렌더러로 다시 구현한 오픈소스 프로젝트",
+    "summary": "MeitouClient는 오픈월드 게임 Kenshi의 게임 엔진을 C#/.NET으로 새로 구현한 프로젝트로, 원래 게임의 콘텐츠·모드·세이브 파일을 그대로 실행하는 것을 목표로 한다. 게임 데이터는 포함하지 않으며, 합법적으로 설치한 Kenshi가 있어야 실행된다. Steam이나 GOG로 설치한 게임 폴더를 자동으로 찾고, 기존 Forgotten Construction Set 모드와 호환되며 C# 코드 모드용 API도 제공한다. 런처가 게임 설치·업데이트·모드 관리를 맡고 Windows·Linux·macOS용으로 배포된다. GPL-3.0-or-later로 공개되어 있으며, 원래 게임의 독점 코드나 디컴파일한 코드는 배포하지 않는다고 README는 밝힌다.",
+    "features": [
+      "Kenshi의 원본 콘텐츠, 모드, 세이브 파일을 수정 없이 실행하는 것을 목표로 한다.",
+      "자체 Vulkan 렌더러로 그래픽을 그린다.",
+      "기존 Kenshi 모드와 호환되고, C#으로 코드 모드를 만들 수 있는 API를 제공한다.",
+      "런처가 게임 설치·업데이트·모드 관리를 하며 Windows·Linux·macOS를 지원한다."
+    ],
+    "use_cases": "Kenshi를 가진 플레이어가 다른 운영체제에서 게임을 돌리거나 새로운 방식의 모드를 만들어 보고 싶을 때 맞다. 게임 엔진 재구현에 관심 있는 개발자에게도 참고가 된다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "e3c99345f845856ea6028a5ff004d3d69304f6c0",
+    "readme_truncated": false
+  }
+}

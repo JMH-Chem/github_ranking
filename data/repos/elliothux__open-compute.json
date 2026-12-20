@@ -28,13 +28,29 @@
     "wrangler"
   ],
   "license": "Apache-2.0",
-  "stars": 2793,
-  "forks": 82,
-  "open_issues": 22,
+  "stars": 2109,
+  "forks": 69,
+  "open_issues": 18,
   "created_at": "2026-08-23T04:34:25Z",
-  "pushed_at": "2026-10-31T00:40:53Z",
+  "pushed_at": "2026-10-25T08:14:52Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/23466520?v=4",
-  "last_seen": "2026-W44"
+  "last_seen": "2026-W43",
+  "ko": {
+    "one_liner": "클라우드플레어 워커스(Cloudflare Workers)와 호환되는 서비스를 내 서버 한 대에서 돌리는 셀프호스팅 플랫폼",
+    "summary": "open-compute는 클라우드플레어 워커스(Cloudflare Workers) 방식으로 작성한 프로그램을 자기 서버 한 대에서 실행하게 해 주는 셀프호스팅 플랫폼이다. 클라우드플레어의 실행 엔진인 workerd는 코드 실행만 담당하므로, 라우팅·상태 저장·스케줄링·배포 관리 같은 플랫폼 기능을 직접 만들어야 하는 문제를 이 프로젝트가 대신 채운다. KV, D1, R2, 듀러블 오브젝트(Durable Objects), 큐, 크론, 워크플로 등 여러 기능을 러스트(Rust)로 만든 실행 파일 하나에 담았고, 쿠버네티스나 레디스 없이 SQLite와 로컬 디스크(선택적으로 S3 호환 저장소)만 쓴다. 전 세계에 분산된 엣지 네트워크나 다중 서버 고가용성 클러스터는 아니라고 밝히며, 호환 범위는 기능별로 문서화되어 있다. Apache-2.0 라이선스다.",
+    "features": [
+      "실행 엔진, 제어 기능, 스케줄러, 각종 바인딩을 실행 파일 하나에 담았다.",
+      "KV, R2, D1, 듀러블 오브젝트, 큐, 크론, 워크플로, 벡터 검색 등을 지원한다.",
+      "외부 데이터베이스 없이 SQLite와 로컬 파일 시스템으로 상태를 저장한다.",
+      "클라우드플레어 v4 API와 cf 배포 도구로 배포하고 대시보드로 관리한다.",
+      "변경 불가능한 배포 단위로 승격과 롤백을 포인터 이동만으로 처리한다."
+    ],
+    "use_cases": "클라우드플레어 워커스로 만든 서비스를 특정 업체에 묶이지 않고 자기 서버에서 운영하고 싶은 개발자나 운영자에게 맞다.",
+    "category": "infra",
+    "generated_at": "2026-12-20",
+    "readme_sha": "2e2f57f97fec89f0a9536ddfaf0ff8249a798619",
+    "readme_truncated": false
+  }
 }

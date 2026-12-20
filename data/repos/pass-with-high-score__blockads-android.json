@@ -33,5 +33,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/173918919?v=4",
-  "last_seen": "2026-W44"
+  "last_seen": "2026-W44",
+  "ko": {
+    "one_liner": "루팅 없이 로컬 VPN 기반 DNS 필터링으로 안드로이드 전체의 광고를 막는 오픈소스 앱",
+    "summary": "BlockAds는 안드로이드 기기 전체에서 광고, 추적기(tracker), 악성 도메인을 차단하는 무료 오픈소스 광고 차단 앱이다. 기기 안에서 로컬 VPN(VpnService)이나 루팅한 기기의 iptables로 DNS 요청을 가로채 필터 목록과 비교하고, 일치하는 요청만 차단한다. 모든 처리는 기기 안에서 이루어지며 데이터를 수집하지 않는다고 설명한다. 선택한 브라우저에 한해 HTTPS 필터링을 켜면 화면 요소 숨김(CSS)과 스크립트 삽입도 할 수 있다. Kotlin과 Jetpack Compose, Material 3로 만들어졌고 네트워크 터널 부분은 Go로 작성되었으며 GPL v3 라이선스다.",
+    "features": [
+      "루팅 없이 쓰는 VPN 모드와 루팅 기기용 루트 프록시 모드(iptables) 중 하나로 시스템 전체 광고를 차단한다.",
+      "StevenBlack, AdGuard DNS, EasyList 등 여러 필터 목록을 기본 제공하고 정해진 주기로 자동 업데이트한다.",
+      "실시간 DNS 요청 기록 검색, 사용자 차단·허용 규칙, 앱별 VPN 제외 설정을 지원한다.",
+      "DNS-over-HTTPS(DoH)와 WireGuard 프로필 가져오기를 지원한다.",
+      "선택한 브라우저의 HTTPS 트래픽에 화면 요소 숨김 규칙과 스크립트렛을 적용하고, 은행·결제·정부 앱 도메인은 예외로 둔다."
+    ],
+    "use_cases": "루팅하지 않은 안드로이드 폰에서 앱과 브라우저의 광고, 추적을 한꺼번에 줄이고 싶은 사람에게 맞다. 개인정보가 기기 밖으로 나가지 않는 광고 차단기를 원하는 사용자도 쓸 만하다.",
+    "category": "security",
+    "generated_at": "2026-12-20",
+    "readme_sha": "1c977c325d920240da02cf7bb9b5de54c16896e0",
+    "readme_truncated": false
+  }
 }

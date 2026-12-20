@@ -27,5 +27,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/113011860?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W48",
+  "ko": {
+    "one_liner": "스위치 포트·VLAN·서버·가상 머신을 이해하는 홈랩 네트워크 구성도 브라우저 편집기",
+    "summary": "homelab-diagram은 집에서 운영하는 서버 환경(홈랩)의 네트워크 구성도를 그리는 웹 브라우저용 편집기다. 일반적인 도형 그리기 도구와 달리 스위치의 실제 포트 줄, 포트별 네트워크와 VLAN, 서버 안의 가상 머신(VM)과 컨테이너 같은 네트워크 개념을 알고 있어, 장비를 입력하면 자동으로 배치하고 케이블을 연결해 준다. 직접 끌어다 놓아 그리거나, AI에게 설명해 프로젝트 파일을 만들게 하거나, 기존 장비 목록(CSV·JSON)을 불러와 시작할 수 있다. 모든 작업은 브라우저 안에서 이뤄지고 데이터는 외부로 올라가지 않으며, C#과 Blazor WebAssembly로 만들어졌고 MIT 라이선스다.",
+    "features": [
+      "스위치 포트, VLAN, 링크 속도, 트렁크 연결 등을 구분해 보여 주고 케이블 경로를 자동으로 정리한다.",
+      "Wi-Fi 클라이언트, WireGuard·Tailscale 터널, UPS 전원, 백업 작업 등을 각기 다른 선으로 표시한다.",
+      "장비·앱 목록을 IP·네트워크·위치와 함께 표로 관리하고, 중복 IP와 끊어진 연결을 찾아 준다.",
+      "모델 컨텍스트 프로토콜(MCP)로 Claude Code 같은 AI 도우미가 열려 있는 구성도를 직접 편집하게 할 수 있다.",
+      "도메인과 Wi-Fi 이름을 가린 PNG·SVG로 내보내 공개적으로 공유할 수 있다."
+    ],
+    "use_cases": "집이나 작은 사무실에서 서버, NAS, 스위치, 가상 머신을 운영하면서 네트워크 구성을 문서로 정리하고 싶은 사람이 쓸 수 있다. 설치 없이 웹에서 바로 쓰거나 Docker로 직접 호스팅할 수 있다.",
+    "category": "infra",
+    "generated_at": "2026-12-20",
+    "readme_sha": "fe7c40dd8344396fb09a4867dcebb261e152a9b3",
+    "readme_truncated": false
+  }
 }

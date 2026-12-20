@@ -36,5 +36,19 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/356367752?v=4",
-  "last_seen": "2026-W47"
+  "last_seen": "2026-W47",
+  "ko": {
+    "one_liner": "블렌더(Blender)용 AI 도우미 애드온이자 MCP 서버라고 소개된 저장소",
+    "summary": "blender-ai-mcp-addon은 3D 프로그램 블렌더(Blender)용 AI 도우미 애드온이자 모델 컨텍스트 프로토콜(MCP) 서버라고 소개된 저장소다. 설명에 따르면 화면을 보며 나누는 채팅, 장면(scene) 도구, 여러 에이전트를 쓰는 작업 흐름을 제공하고 ChatGPT, Claude, Gemini, Ollama, OpenCode와 함께 쓸 수 있다. README가 없고 주 언어도 표시되지 않아, 실제 코드가 있는지와 사용법은 자료만으로 확인할 수 없다.",
+    "features": [
+      "블렌더 안에서 AI와 채팅하며 장면을 다루는 기능을 내세운다",
+      "MCP 서버로 외부 AI 도구와 연결된다고 설명한다",
+      "ChatGPT, Claude, Gemini, Ollama, OpenCode 지원을 내세운다"
+    ],
+    "use_cases": "블렌더 작업에 AI 도우미를 붙여 보려는 사람이 참고할 수 있다. README와 소스 코드 정보가 없으므로 무언가를 내려받기 전에 저장소 내용을 직접 확인해야 한다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": null,
+    "readme_truncated": false
+  }
 }

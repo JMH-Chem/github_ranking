@@ -35,5 +35,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/283062379?v=4",
-  "last_seen": "2026-W43"
+  "last_seen": "2026-W43",
+  "ko": {
+    "one_liner": ".NET 10 마이크로서비스 구조로 만든 항공권 예약 시스템 예제 프로젝트",
+    "summary": "Booking Microservices는 .NET 10으로 만든 항공권 예약 시스템으로, 마이크로서비스 구조를 처음부터 끝까지 어떻게 설계하고 운영하는지 보여 주는 예제 저장소다. 서비스마다 자체 데이터베이스를 갖고, RabbitMQ를 통한 비동기 메시지와 gRPC를 통한 동기 호출로 서로 통신하며, API 게이트웨이와 통합 인증, 관측(observability), 컨테이너·쿠버네티스 배포까지 갖췄다. 코드는 기능별 폴더로 묶는 버티컬 슬라이스 아키텍처(Vertical Slice Architecture)에 도메인 주도 설계(DDD), 명령·조회 책임 분리(CQRS), 이벤트 소싱(Event Sourcing)을 적용했다. 쓰기용 데이터는 PostgreSQL과 EventStoreDB에, 읽기용 데이터는 MongoDB에 저장한다.",
+    "features": [
+      "Identity, Flight, Passenger, Booking 서비스와 YARP 기반 API 게이트웨이로 구성된다.",
+      "Wolverine과 RabbitMQ 위에서 영속적인 인박스·아웃박스(inbox/outbox) 패턴으로 이벤트를 주고받는다.",
+      "Booking 서비스의 쓰기 쪽은 EventStoreDB로 이벤트 소싱을 하고, 조회는 MongoDB 읽기 모델에서만 한다.",
+      "OpenTelemetry, Jaeger, Prometheus, Grafana, Serilog로 로그·추적·지표를 모은다.",
+      ".NET Aspire, Docker Compose, 쿠버네티스 중 하나로 실행할 수 있고 단위·통합·종단간·계약 테스트를 포함한다."
+    ],
+    "use_cases": ".NET으로 마이크로서비스, DDD, CQRS, 이벤트 소싱 같은 설계 기법을 실제 코드로 배우고 싶은 백엔드 개발자에게 맞다. 비슷한 구조의 서비스를 설계할 때 참고 자료로 쓸 수 있다.",
+    "category": "infra",
+    "generated_at": "2026-12-20",
+    "readme_sha": "06b3a007aefd5bc571f66e57c1b5085ea6c163ff",
+    "readme_truncated": false
+  }
 }

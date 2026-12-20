@@ -17,13 +17,29 @@
     "terminal"
   ],
   "license": "Apache-2.0",
-  "stars": 2093,
-  "forks": 170,
-  "open_issues": 103,
+  "stars": 1684,
+  "forks": 143,
+  "open_issues": 51,
   "created_at": "2026-09-20T05:22:39Z",
-  "pushed_at": "2026-11-02T04:04:58Z",
+  "pushed_at": "2026-10-26T04:25:21Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/7703?v=4",
-  "last_seen": "2026-W44"
+  "last_seen": "2026-W43",
+  "ko": {
+    "one_liner": "여러 코딩 에이전트를 Git 워크트리별로 나란히 돌리고 결과를 검토하는 데스크톱 앱",
+    "summary": "이 저장소는 Herdr용 네이티브 클라이언트로 시작했으며, 현재 README에서는 'Sheprd'라는 이름의 데스크톱 앱으로 소개된다. Claude Code나 Codex 같은 코딩 에이전트를 내 컴퓨터나 원격 컴퓨터에서 동시에 실행하고, 에이전트마다 별도의 Git 워크트리(작업 사본)를 주어 서로 파일이 섞이지 않게 한다. 누가 답을 기다리는지 한눈에 보고, 앱 안에서 변경 내용을 검토해 메모를 에이전트에게 보낼 수 있으며, 같은 대화와 터미널을 휴대폰에서도 이어 볼 수 있다. Rust와 GPUI로 만들었고 macOS, Linux, Windows를 지원하며 Apache-2.0 라이선스다.",
+    "features": [
+      "저장소마다 새 워크트리를 만들어 에이전트별로 독립된 작업 공간을 준다.",
+      "터미널이나 네이티브 채팅 화면에서 에이전트의 도구 호출을 지켜보고 작업 도중 방향을 바꿀 수 있다.",
+      "변경 사항 검토 화면에서 줄마다 메모를 남겨 한 번에 에이전트에게 보내고, 체크포인트로 이전 단계로 되돌릴 수 있다.",
+      "휴대폰·태블릿과 연결해 원격으로 채팅을 이어가고 파일 수정이나 커밋을 할 수 있다.",
+      "계정 연결 없이 가상의 프로젝트로 기능을 체험하는 데모 모드를 제공한다."
+    ],
+    "use_cases": "여러 코딩 에이전트에게 동시에 다른 작업을 맡기고 진행 상황과 결과를 한곳에서 관리하고 싶은 개발자에게 맞다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "8778bab4186e9f2134c7353c5c2fe3dea4e6ec66",
+    "readme_truncated": false
+  }
 }

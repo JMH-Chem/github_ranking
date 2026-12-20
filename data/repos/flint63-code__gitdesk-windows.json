@@ -35,5 +35,19 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/360285106?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W48",
+  "ko": {
+    "one_liner": "윈도우용 Git 그래픽 클라이언트라고 소개된 C# 저장소",
+    "summary": "gitdesk-windows는 저장소 설명에서 윈도우용 무료 오픈소스 Git 그래픽 사용자 인터페이스(GUI) 클라이언트라고 소개하는 프로젝트다. 설명에 따르면 커밋 기록을 그림으로 보여 주고, 브랜치 관리, SSH, Git LFS 등을 지원한다. 주 언어는 C#이다. README가 없어 실제 기능, 설치 방법, 소스 코드 구성은 확인되지 않는다.",
+    "features": [
+      "저장소 설명상 커밋 기록을 시각적으로 보여 준다.",
+      "저장소 설명상 브랜치 관리 기능을 제공한다.",
+      "저장소 설명상 SSH와 Git LFS를 지원한다."
+    ],
+    "use_cases": "윈도우에서 명령줄 대신 그래픽 화면으로 Git을 다루고 싶은 사용자를 대상으로 한다고 소개되어 있다. README가 없어 내용을 확인할 수 없으므로, 내려받기 전에 소스 코드와 배포 파일을 직접 확인해야 한다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": null,
+    "readme_truncated": false
+  }
 }

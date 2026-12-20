@@ -1,0 +1,40 @@
+{
+  "repo": "realidkroo/Mochy-Music",
+  "first_seen": "2026-W51",
+  "url": "https://github.com/realidkroo/Mochy-Music",
+  "description": "A modern, cool, sleek music player. made with <3",
+  "homepage": "https://realidkroo.github.io/Mochy-Music/",
+  "language": "Kotlin",
+  "topics": [
+    "music",
+    "music-player",
+    "player",
+    "player-video",
+    "players"
+  ],
+  "license": "GPL-3.0",
+  "stars": 2222,
+  "forks": 114,
+  "open_issues": 127,
+  "created_at": "2026-06-15T12:13:15Z",
+  "pushed_at": "2026-11-23T03:49:22Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/123474119?v=4",
+  "last_seen": "2026-W47",
+  "ko": {
+    "one_liner": "YouTube Music 등 외부 서비스에서 음악을 가져와 재생하는 안드로이드용 오픈소스 음악 플레이어",
+    "summary": "Mochy Music은 안드로이드용 오픈소스 음악 플레이어로, 현재 베타 단계다. 음악을 직접 보관하지 않고 YouTube Music 같은 외부 서비스에서 요청할 때마다 가져와 재생하며, 계정 없이도 검색·재생·가사·다운로드를 쓸 수 있다. 로그인은 YouTube Music 보관함 동기화, Spotify·Apple Music·Tidal 재생목록 가져오기, Discord 상태 표시에만 필요하고, 각 서비스의 실제 로그인 페이지를 앱 안에서 연 뒤 받은 세션 정보만 기기에 저장한다고 README는 설명한다. ViviMusic을 바탕으로 만든 포크이며 Kotlin으로 작성되었고 GPL-3.0으로 공개되어 있다. README는 공식 배포처가 이 저장소의 릴리스와 mochy.fun뿐이며 이름을 사칭한 다른 사이트가 있다고 경고한다.",
+    "features": [
+      "계정 없이 음악 검색, 재생, 가사 보기, 다운로드를 할 수 있다.",
+      "YouTube Music 보관함 동기화와 Spotify·Apple Music·Tidal 재생목록 가져오기를 지원한다.",
+      "블러 효과, 애니메이션 속도, 플레이어 간격 등 화면을 직접 꾸밀 수 있고 모듈로 기능을 더할 수 있다.",
+      "자체 업데이트 권한과 Play 서비스가 없는 F-Droid용 빌드도 제공한다."
+    ],
+    "use_cases": "광고 없는 깔끔한 화면으로 음악을 듣고 싶은 안드로이드 사용자에게 맞다. 연결하는 서비스의 이용 약관과 저작권 규정은 사용자가 직접 지켜야 한다고 README가 밝힌다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "ed7f2bb1412d0f934d5db2df8b9db57ab4ad3696",
+    "readme_truncated": false
+  }
+}

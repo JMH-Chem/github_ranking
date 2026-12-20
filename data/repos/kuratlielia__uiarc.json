@@ -19,15 +19,15 @@
     "uiarc"
   ],
   "license": "MIT",
-  "stars": 1572,
-  "forks": 78,
+  "stars": 1519,
+  "forks": 73,
   "open_issues": 21,
   "created_at": "2026-09-24T11:29:16Z",
   "pushed_at": "2026-11-01T14:16:10Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/82137127?v=4",
-  "last_seen": "2026-W51",
+  "last_seen": "2026-W50",
   "ko": {
     "one_liner": "부드러운 애니메이션이 들어간 React 컴포넌트와 블록을 shadcn으로 설치하는 오픈소스 UI 라이브러리",
     "summary": "Arc는 움직임(모션)이 기본으로 들어간 React 컴포넌트와 화면 블록을 모은 라이브러리다. 모든 항목은 내 프로젝트에 그대로 들어오는 소스 코드여서 자유롭게 고칠 수 있고, shadcn CLI로 설치하거나 파일을 직접 복사해 쓴다. 이 저장소에는 무료 오픈소스 부분인 컴포넌트 121개와 블록 22개, 그리고 이들이 함께 쓰는 디자인·모션 토큰이 들어 있으며, 일부 항목은 유료인 Arc Pro에만 있다. CSS 모듈과 Motion 라이브러리로 만들었고, Next.js와 Vite에서 Tailwind 없이도 동작하며 키보드 조작과 '움직임 줄이기' 설정을 지원한다.",

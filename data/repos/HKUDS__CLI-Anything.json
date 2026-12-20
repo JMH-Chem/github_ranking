@@ -7,13 +7,29 @@
   "language": "Python",
   "topics": [],
   "license": "Apache-2.0",
-  "stars": 71587,
-  "forks": 6740,
-  "open_issues": 395,
+  "stars": 57151,
+  "forks": 5130,
+  "open_issues": 223,
   "created_at": "2026-03-08T13:52:57Z",
-  "pushed_at": "2026-11-20T10:05:15Z",
+  "pushed_at": "2026-09-22T02:01:29Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
-  "last_seen": "2026-W49"
+  "last_seen": "2026-W43",
+  "ko": {
+    "one_liner": "여러 소프트웨어를 AI 에이전트가 쓸 수 있는 명령줄 도구로 만들어 주는 생성기와 모음",
+    "summary": "CLI-Anything은 김프(GIMP), 블렌더(Blender), 리브레오피스(LibreOffice) 같은 소프트웨어를 AI 에이전트가 다룰 수 있도록 명령줄 인터페이스(CLI)로 감싸 주는 프로젝트다. 클로드 코드(Claude Code), 커서(Cursor), 코덱스(Codex) 등 코딩 에이전트에 플러그인이나 스킬로 설치한 뒤 명령 하나를 실행하면, 소스 코드 분석부터 명령 설계, 구현, 테스트 작성, 문서화, 설치 패키지 생성까지 7단계로 새 CLI를 만든다. 이미 만들어진 CLI는 CLI-Hub라는 패키지 관리자(cli-anything-hub)로 검색·설치·업데이트할 수 있다. 만들어진 CLI는 JSON 출력과 대화형 모드(REPL)를 갖추고, 에이전트가 찾아 쓸 수 있는 스킬 설명 파일(SKILL.md)을 함께 제공하며, 파이썬(Python)으로 작성되었다.",
+    "features": [
+      "대상 소프트웨어나 저장소를 분석해 CLI, 테스트, 문서, 설치 파일까지 한 번에 생성한다.",
+      "refine 명령으로 기존 CLI에 빠진 기능을 찾아 점진적으로 추가한다.",
+      "CLI-Hub 패키지 관리자로 커뮤니티가 만든 CLI와 공개 CLI를 검색·설치·삭제·실행한다.",
+      "생성된 CLI마다 AI 에이전트가 읽을 수 있는 SKILL.md 설명 파일을 함께 만든다.",
+      "클로드 코드, 커서, 코덱스, OpenCode, Pi 등 여러 코딩 에이전트 환경을 지원한다."
+    ],
+    "use_cases": "AI 코딩 에이전트에게 그래픽·문서·영상 편집 같은 데스크톱 소프트웨어나 사내 도구를 명령으로 조작하게 하고 싶은 개발자에게 맞다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "8a78b5420911eff5e7cc219bf1ecb2a12b562874",
+    "readme_truncated": true
+  }
 }

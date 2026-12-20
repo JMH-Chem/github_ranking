@@ -28,13 +28,29 @@
     "ui-testing"
   ],
   "license": "MIT",
-  "stars": 3900,
-  "forks": 444,
-  "open_issues": 9,
+  "stars": 2881,
+  "forks": 303,
+  "open_issues": 7,
   "created_at": "2026-11-16T19:11:44Z",
-  "pushed_at": "2026-12-06T12:05:34Z",
+  "pushed_at": "2026-11-29T06:04:44Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/132000863?v=4",
-  "last_seen": "2026-W49"
+  "last_seen": "2026-W48",
+  "ko": {
+    "one_liner": "GitHub Actions에서 AI 에이전트 여러 명이 각기 다른 가상 폰으로 모바일 앱을 테스트하는 도구",
+    "summary": "mobile-agent-testers는 Claude Code 에이전트마다 안드로이드 에뮬레이터나 iOS 시뮬레이터를 하나씩 주고, 여러 대를 동시에 돌려 모바일 앱을 탐색 테스트하게 하는 도구다. 각 에이전트는 '스웨덴어로 설정하고 글자를 가장 크게 키운 iPhone SE' 같은 사용자 역할(페르소나)을 맡아 새 사용자처럼 앱을 쓰거나 지정한 기능을 따라가며, 막히는 흐름·번역·화면 배치·접근성 문제를 스크린샷이 붙은 버그 보고서로 남긴다. 모든 작업은 공개 저장소에서 무료인 GitHub Actions 러너에서 돌아가고, 보고서는 사용자의 공개 키로 암호화된다. README는 에이전트 실행이 매번 같지 않고 결과가 틀릴 수 있으므로 결제·로그인 같은 기존 E2E 테스트를 대신하지는 않는다고 밝힌다.",
+    "features": [
+      "페르소나마다 다른 기기·언어·글자 크기로 앱을 탐색하고 스크린샷 버그 보고서를 쓴다.",
+      "Flutter, React Native, Expo, Kotlin·Swift 네이티브, .NET MAUI 등 여러 앱 프레임워크를 지원한다.",
+      "기능 하나를 끝까지 따라가기, 버그 재현, 두 버전 비교, 개선 보고서 같은 여러 용도로 실행할 수 있다.",
+      "에이전트가 지나간 화면과 탭 위치를 지도와 히트맵으로 보여 주는 로컬 대시보드를 제공한다.",
+      "안드로이드에서는 에이전트의 경로를 Maestro 테스트로 바꿔 모델 없이 다시 재생할 수 있다(실험 기능)."
+    ],
+    "use_cases": "다양한 기기와 언어에서 앱이 제대로 보이고 동작하는지 사람이 일일이 확인하기 어려운 모바일 앱 팀에 맞다. 기존 자동 테스트가 놓치는 사용성·번역·접근성 문제를 찾는 보조 수단으로 쓸 수 있다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "1a82faa0fcac74fdc18793dec2ee24ed6b3f3c26",
+    "readme_truncated": false
+  }
 }

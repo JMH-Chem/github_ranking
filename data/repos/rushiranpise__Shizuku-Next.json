@@ -23,5 +23,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/37355997?v=4",
-  "last_seen": "2026-W49"
+  "last_seen": "2026-W49",
+  "ko": {
+    "one_liner": "ADB나 루트 권한으로 앱이 안드로이드 시스템 API를 쓰게 해 주는 Shizuku 개선 포크",
+    "summary": "Shizuku-Next는 앱이 ADB나 루트 권한을 통해 안드로이드 시스템 API를 쓸 수 있게 해 주는 Shizuku의 개선판이다. 원본 RikkaApps/Shizuku와 thedjchi의 포크를 이어받아 개발하며, 패키지 이름과 API를 유지해 기존 호환 앱이 그대로 동작한다. 무선 디버깅, USB 디버깅, 루트, 일부 삼성 기기의 시스템 UID 경로로 시작할 수 있고, 페어링 자동 처리와 부팅 시 자동 시작, 감시 재시작으로 안정성을 높였다. 앱 권한과 배터리·네트워크 접근 관리, 셸, 파일 탐색기, 앱별 방화벽, ADB 모듈 같은 관리 도구도 들어 있다. Kotlin으로 작성되었고 Apache 2.0 라이선스이며 추적이나 분석 기능이 없다고 밝힌다.",
+    "features": [
+      "무선 디버깅, USB 디버깅, 루트, 삼성 시스템 UID 방식으로 Shizuku를 시작한다.",
+      "무선 디버깅 페어링 자동 처리, 부팅 시 시작, 감시 재시작, 자동 복구를 지원한다.",
+      "앱 권한, 앱 작업(app ops), 배터리, 네트워크 접근을 관리하고 셸·로그·파일 탐색기를 제공한다.",
+      "안드로이드 방화벽 체인으로 앱별 인터넷을 막고, 화면에 보이는 앱만 잠시 허용하는 모드가 있다.",
+      "실험적인 ADB 모듈과 Tasker 같은 자동화 앱 연동을 지원한다."
+    ],
+    "use_cases": "루팅 없이 또는 루팅된 기기에서 Shizuku가 필요한 앱을 쓰는 안드로이드 사용자가 더 안정적인 시작 방식과 추가 관리 도구를 원할 때 맞다. 서명 키가 달라 기존 Shizuku를 지운 뒤 설치해야 한다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "13b9cf59efe1a45cc3a494330a6760a1aed306c9",
+    "readme_truncated": false
+  }
 }

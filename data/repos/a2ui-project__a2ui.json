@@ -28,5 +28,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/265316950?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W48",
+  "ko": {
+    "one_liner": "AI 에이전트가 보낸 화면 데이터를 앱이 자체 UI 컴포넌트로 그려 주는 오픈소스 생성형 UI 프레임워크",
+    "summary": "A2UI(Agent-to-User Interface)는 AI 에이전트가 글자뿐 아니라 버튼, 양식, 카드 같은 화면 요소로 사용자와 소통할 수 있게 해 주는 오픈소스 생성형 UI 프레임워크다. 에이전트는 실행 가능한 코드가 아니라 정해진 스키마를 따르는 데이터로 화면을 설명하고, 앱은 이를 React, Angular, Lit, Flutter, SwiftUI, Jetpack Compose 같은 자기 프레임워크의 기본 컴포넌트로 그린다. 앱 개발자가 허용한 컴포넌트와 기능만 쓸 수 있게 제한하므로, 외부 에이전트가 앱의 중요한 기능이나 민감한 데이터에 함부로 접근하지 못하게 하는 데 도움이 된다. 화면을 조금씩 스트리밍해 그리는 프로토콜, 여러 프레임워크용 렌더러, 파이썬·TypeScript·Dart용 에이전트 SDK를 함께 제공하며 Apache 2.0 라이선스다.",
+    "features": [
+      "에이전트가 UI를 코드 대신 스키마로 검증되는 데이터로 표현해, 허용된 범위 안에서만 화면을 구성하게 한다.",
+      "같은 에이전트 출력을 React, Angular, Lit, Flutter, SwiftUI 등 여러 프레임워크에서 각자의 기본 위젯으로 그린다.",
+      "화면을 조금씩 보내며 바로 그리는 스트리밍 방식으로 응답 지연을 줄인다.",
+      "파이썬·TypeScript·Dart용 에이전트 SDK가 프롬프트와 스킬 생성, 모델 출력 검증을 돕는다.",
+      "Agent-to-Agent(A2A), 에이전트 개발 키트(ADK), 모델 컨텍스트 프로토콜(MCP) 앱과 연동할 수 있다."
+    ],
+    "use_cases": "챗봇이나 AI 에이전트가 상황에 맞는 입력 양식이나 화면 흐름을 직접 만들어 보여 주는 앱을 개발하려는 팀이 쓸 수 있다. 웹과 모바일 등 여러 플랫폼에서 같은 에이전트 경험을 일관되게 제공하려 할 때도 알맞다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "ce5c880ee81fa3734e7be8d5eb30a2467904d2f1",
+    "readme_truncated": false
+  }
 }

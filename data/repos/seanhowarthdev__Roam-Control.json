@@ -2,7 +2,7 @@
   "repo": "seanhowarthdev/Roam-Control",
   "first_seen": "2026-W44",
   "url": "https://github.com/seanhowarthdev/Roam-Control",
-  "description": "Choose, test and move an iPhone’s reported location. Available for independent sideloading.",
+  "description": "Choose, test and move an iPhone’s reported location.",
   "homepage": null,
   "language": null,
   "topics": [
@@ -15,13 +15,29 @@
     "testing"
   ],
   "license": null,
-  "stars": 2213,
-  "forks": 354,
-  "open_issues": 19,
+  "stars": 1223,
+  "forks": 189,
+  "open_issues": 6,
   "created_at": "2026-09-04T15:09:22Z",
-  "pushed_at": "2026-11-25T10:41:36Z",
+  "pushed_at": "2026-10-20T20:27:06Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/324957424?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W47",
+  "ko": {
+    "one_liner": "아이폰이 알려주는 위치를 원하는 곳으로 바꾸고 경로를 따라 움직이게 하는 위치 시뮬레이션 앱",
+    "summary": "Roam Control은 아이폰이 앱들에 알려주는 위치를 정하고, 시험하고, 움직이게 하는 아이폰 앱이다. 위치 기반 앱 개발과 품질 검사(QA), 본인 기기에서의 테스트 용도로 소개되며, 애플 지도 화면에서 고정 위치를 정하거나 걷기·자동차·자전거 경로를 따라 이동하는 것을 흉내 낼 수 있다. LocalDevVPN 호환 세션과 기기 페어링이 필요하다. 2026년 11월 앱스토어에 출시되었다가 애플의 재검토로 내려갔고, 현재는 GitHub 릴리스의 IPA 파일을 직접 설치(사이드로딩)하는 방식으로만 배포된다. 소스 코드는 공개되지 않은 독점(proprietary) 소프트웨어다.",
+    "features": [
+      "장소 검색, 좌표 입력, 지도 선택으로 고정 위치를 정한다",
+      "애플 지도의 걷기·자동차·자전거 경로나 직접 그린 경로를 따라 이동을 흉내 낸다",
+      "조이스틱으로 경로 없이 위치를 자유롭게 움직인다",
+      "GPX 경로 가져오기·내보내기와 즐겨찾기, 최근 기록을 지원한다",
+      "테스트가 끝나면 실제 위치로 되돌린다"
+    ],
+    "use_cases": "위치 기반 앱을 만드는 개발자나 QA 담당자가 실제로 이동하지 않고 여러 위치와 이동 경로를 시험할 때 쓸 수 있다. iOS 27 이상이 필요하다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "c7d6ac630d35fa28818149690a2144789f4ed97e",
+    "readme_truncated": false
+  }
 }

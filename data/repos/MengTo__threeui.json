@@ -21,5 +21,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/1065452?v=4",
-  "last_seen": "2026-W46"
+  "last_seen": "2026-W46",
+  "ko": {
+    "one_liner": "Three.js와 셰이더로 만든 인터랙티브 3D UI 컴포넌트를 모은 ThreeUI의 오픈소스 커뮤니티판 카탈로그",
+    "summary": "ThreeUI Community는 웹용 3D·셰이더 UI 컴포넌트 모음 ThreeUI에서 로그인 없이 쓸 수 있는 오픈소스판이다. 본 프로젝트와 같은 화면 구성, 검색, 테마, 실시간 미리보기, 옵션 조절, 소스 코드 탭을 그대로 갖추고, 유료(Pro)와 베타 컴포넌트만 뺐다. 50개의 상위 컴포넌트와 무료 변형을 합쳐 164개 항목을 제공하며, 웹사이트로 둘러보거나 npm 패키지 @designcodeio/threeui로 React 프로젝트에 가져다 쓸 수 있다. 웹GL(WebGL), Three.js, React를 바탕으로 하며 애플리케이션과 커뮤니티 컴포넌트 코드는 MIT 라이선스다.",
+    "features": [
+      "커뮤니티 컴포넌트 50개와 무료 변형을 실시간으로 움직이는 미리보기와 함께 둘러볼 수 있다.",
+      "컴포넌트마다 옵션 조절, 변형 선택, 소스 코드 보기 탭을 제공한다.",
+      "npm 패키지로 설치해 React 앱에서 컴포넌트와 공용 스타일을 바로 불러 쓸 수 있다.",
+      "로컬에서 npm run dev로 카탈로그 사이트를 그대로 실행할 수 있다."
+    ],
+    "use_cases": "랜딩 페이지나 웹사이트에 3D 배경, 셰이더 효과 같은 눈에 띄는 시각 요소를 넣고 싶은 프론트엔드 개발자나 디자이너에게 맞다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "31830bb42cbe8a665371b910a0c22180b6374a88",
+    "readme_truncated": false
+  }
 }

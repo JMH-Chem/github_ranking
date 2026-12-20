@@ -26,5 +26,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/129896036?v=4",
-  "last_seen": "2026-W49"
+  "last_seen": "2026-W49",
+  "ko": {
+    "one_liner": "브라우저·데스크톱·모바일·주피터에서 공간 데이터를 보고 분석하는 가벼운 클라우드 네이티브 GIS",
+    "summary": "GeoLibre는 지리 공간 데이터를 시각화하고 탐색·분석하는 무료 오픈소스 지리정보시스템(GIS)이다. 웹 브라우저, 윈도우·macOS·리눅스 데스크톱, 안드로이드·iOS, 주피터 노트북에서 같은 작업 공간을 쓸 수 있고, 데이터는 기본적으로 내 기기에서 처리된다. COG, GeoParquet, PMTiles, STAC 같은 클라우드 네이티브 형식을 내려받지 않고 바로 읽으며, 지형·수문·라이다(LiDAR)·원격 탐사·벡터 분석 도구 1,000개 이상을 웹어셈블리(WebAssembly)로 브라우저 안에서 실행한다. MapLibre, Mapbox, CesiumJS, ArcGIS 네 가지 지도 엔진을 바꿔 가며 볼 수 있다. Tauri v2, React, TypeScript, MapLibre GL JS, DuckDB-WASM, deck.gl로 만들었고 MIT 라이선스다.",
+    "features": [
+      "설치 없이 웹에서 열 수 있고 데스크톱, 모바일 앱, Python·R 패키지로도 쓸 수 있다.",
+      "1,000개 이상의 공간 분석 도구를 서버 없이 브라우저에서 실행한다.",
+      "클라우드 네이티브 공간 데이터 형식을 원래 위치에서 바로 읽는다.",
+      "MapLibre, Mapbox, CesiumJS, ArcGIS 지도 엔진을 전환하거나 화면을 나눠 함께 본다.",
+      "지도 전체를 공개된 형식의 프로젝트 파일로 저장해 공유하고 버전 관리할 수 있다."
+    ],
+    "use_cases": "소프트웨어 설치 없이 공간 데이터를 살펴보려는 연구자와 학생, 수업 참가자 모두가 몇 분 안에 같은 도구를 써야 하는 강사, Python이나 R 코드와 연결된 대화형 GIS가 필요한 데이터 과학자에게 맞다.",
+    "category": "data",
+    "generated_at": "2026-12-20",
+    "readme_sha": "5b0d9fb61302f9a5596e0b423fb55971e7dfd7d7",
+    "readme_truncated": false
+  }
 }

@@ -31,5 +31,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
-  "last_seen": "2026-W46"
+  "last_seen": "2026-W46",
+  "ko": {
+    "one_liner": "AI로 코드의 보안 취약점을 찾고 검증하고 고치는 오픈AI의 명령줄 도구와 SDK",
+    "summary": "Codex Security는 소스 코드의 보안 취약점을 찾아내고, 실제 문제인지 검증하고, 고치는 과정을 돕는 오픈소스 애플리케이션 보안 도구이다. Codex 안에서 플러그인으로 쓰거나, 터미널에서 cs scan 명령으로 저장소를 검사하거나, @openai/codex-security TypeScript SDK와 GitHub Actions로 자동화된 보안 점검 흐름을 만들 수 있다. 검사 결과는 마크다운 보고서로 저장되며, 특정 경로만 검사하거나 변경분(diff)만 검사하거나 깊은 검사 모드를 고를 수 있다. 추론 제공자로 OpenAI, 아마존 베드록(Amazon Bedrock), OpenRouter, Fireworks AI를 지원하고, Node.js와 Python이 필요하다.",
+    "features": [
+      "터미널에서 저장소 전체나 일부 경로, 변경분만 골라 보안 검사를 한다",
+      "검사 결과와 근거, 검사 범위를 마크다운 보고서로 저장한다",
+      "TypeScript SDK로 자체 도구나 CI에 보안 검사를 넣을 수 있다",
+      "GitHub Actions 예제로 매주 자동 검사를 돌린다",
+      "다른 스캐너의 결과를 가져오고 CVE와 패키지 검증을 지원한다"
+    ],
+    "use_cases": "개발팀이나 보안 담당자가 코드 변경이나 정기 점검 때 AI로 취약점을 찾아 근거와 함께 확인하고 수정까지 이어 가고 싶을 때 쓸 수 있다.",
+    "category": "security",
+    "generated_at": "2026-12-20",
+    "readme_sha": "89602b130836fd3a519ae38329dd86c636fa9888",
+    "readme_truncated": false
+  }
 }

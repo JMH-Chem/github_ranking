@@ -26,5 +26,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/57733614?v=4",
-  "last_seen": "2026-W47"
+  "last_seen": "2026-W47",
+  "ko": {
+    "one_liner": "클라우드플레어 워커스를 코드 수정 없이 AWS, GCP, Azure나 자체 서버에서 실행하는 도구",
+    "summary": "OpenOrange는 기존 클라우드플레어 워커스(Cloudflare Workers)와 듀러블 오브젝트(Durable Objects) 프로젝트를 코드 수정 없이 AWS, 구글 클라우드, 애저(Azure) 또는 직접 운영하는 서버에서 실행하게 해 주는 도구다. Node.js 위에 워커스 API를 구현하고 각 클라우드플레어 서비스를 Rivet 위에 대응시키며, 듀러블 오브젝트마다 자체 SQLite 데이터베이스를 가진 Rivet 액터로 돌리고 데이터는 S3에 저장한다. `wrangler dev` 대신 `orange dev`를 쓰는 식으로 같은 개발 경험을 유지하고, `orange migrate`로 서비스를 멈추지 않고 데이터를 옮길 수 있다. 클라우드플레어의 메모리·CPU 시간 제한 대신 내 하드웨어 한도까지 쓸 수 있으며 Apache-2.0 라이선스다.",
+    "features": [
+      "기존 워커스 프로젝트와 Wrangler 설정을 바꾸지 않고 다른 클라우드나 자체 서버에서 실행한다",
+      "`orange migrate`로 듀러블 오브젝트 데이터를 서비스 중단 없이 클라우드플레어 밖으로 옮긴다",
+      "KV, D1, Queues, Cron Triggers 등은 그대로 지원하고, R2·Workers AI·이메일 등은 외부 서비스로 연결한다",
+      "`orange deploy`로 도커 이미지를 만들어 Rivet 클러스터에 배포한다",
+      "Rivet Cloud, 내 클라우드 계정(BYOC), 완전 셀프호스팅 중에서 실행 방식을 고를 수 있다"
+    ],
+    "use_cases": "클라우드플레어 워커스로 서비스를 운영하다가 비용이나 메모리·실행 시간 제한 때문에 다른 클라우드나 자체 서버로 옮기고 싶은 개발팀에게 맞다.",
+    "category": "infra",
+    "generated_at": "2026-12-20",
+    "readme_sha": "2c1335bc642646c48695334114c2603d59d82c5c",
+    "readme_truncated": false
+  }
 }

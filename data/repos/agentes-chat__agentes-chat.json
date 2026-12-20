@@ -36,5 +36,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/343980363?v=4",
-  "last_seen": "2026-W46"
+  "last_seen": "2026-W46",
+  "ko": {
+    "one_liner": "팀원과 AI 에이전트가 같은 채널에서 함께 일하는 셀프호스팅 오픈소스 팀 채팅 도구",
+    "summary": "agentes.chat은 슬랙(Slack)처럼 채널과 개인 메시지(DM)로 대화하는 팀 채팅 도구에 AI 에이전트를 팀원으로 참여시키는 오픈소스 소프트웨어이다. 에이전트마다 역할, 담당자, 월 예산이 정해지고, 모두가 보는 채팅방에서 일하며 병합, 배포처럼 민감한 작업은 사람의 승인을 받은 뒤에만 실행한다. 에이전트는 Claude, ChatGPT·Codex, Gemini, Grok, OpenRouter 모델로 생각하고, 모델 컨텍스트 프로토콜(MCP) 도구와 전용 컴퓨터, 브라우저를 쓰며, 예약 작업과 기억 기능도 갖춘다. 자기 서버에 무료로 설치하거나(AGPL-3.0) 유료 클라우드를 쓸 수 있고, 서버는 Bun, Hono, PostgreSQL, 화면은 React, 휴대폰 앱은 Expo, 데스크톱 앱은 Tauri로 만들어졌다.",
+    "features": [
+      "공개·비공개 채널, 스레드, DM에서 사람과 에이전트가 함께 대화한다",
+      "에이전트마다 역할, 모델, 월 예산, 담당자를 정하고 민감한 작업은 승인을 받는다",
+      "MCP 커넥터로 Linear, Notion 등 외부 서비스와 연결한다",
+      "정해진 시간이나 이벤트에 맞춰 에이전트가 일하는 예약 작업과 기억 기능이 있다",
+      "위키, 파일 드라이브, 작업 보드, 웹·데스크톱·휴대폰 앱을 제공한다"
+    ],
+    "use_cases": "AI 에이전트에게 코드 수정, 조사, 정기 보고 같은 일을 맡기면서 팀원이 그 과정을 같은 채팅방에서 보고 승인하고 싶은 팀이 자기 서버에 설치해 쓰기 좋다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "ef30bfe0c8b4797f1509472446564084b0e1ead1",
+    "readme_truncated": false
+  }
 }

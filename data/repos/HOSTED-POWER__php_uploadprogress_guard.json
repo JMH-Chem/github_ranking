@@ -23,5 +23,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/5538957?v=4",
-  "last_seen": "2026-W43"
+  "last_seen": "2026-W43",
+  "ko": {
+    "one_liner": "패치하지 않은 PHP를 php2shell 등 여러 취약점에서 막아 주는 PHP 확장 모듈",
+    "summary": "hp_uploadprogress_guard는 PHP를 다시 빌드하거나 업그레이드하지 않고도 알려진 취약점을 막아 주는 작은 PHP 확장 모듈이다. 처음에는 원격 코드 실행이 가능한 php2shell 취약점(CVE-2026-109618, CVE-2026-109619)에 대응해 공식 수정 사항을 구성 요소별로 그대로 옮겨 만들었고, 지금은 FastCGI 요청 밀반입, 세션 파일 덮어쓰기, unserialize() 해제 후 사용 등 CVE 9개와 메모리 안전성 버그 2개를 막는다. 엔진에 이미 공식 수정이 들어 있으면 이를 감지해 해당 보호 기능이 스스로 물러나며, 애플리케이션 동작은 바뀌지 않는다고 밝힌다. PHP 5.4부터 8.5까지 리눅스(x86_64, arm64)와 윈도우용 빌드를 제공하고 Sury, Remi, cPanel EA4, DirectAdmin, 공식 도커 이미지를 지원한다. 호스팅 업체 호스티드 파워(Hosted Power)가 자사 서버용으로 만들어 공개했으며, 가능하면 PHP 업그레이드가 진짜 해결책이라고 강조한다.",
+    "features": [
+      "php2shell 공격 경로의 각 단계를 공식 수정과 같은 방식으로 막는다.",
+      "FastCGI 요청 밀반입, 시간대 캐시·세션 관련 해제 후 사용 등 추가 취약점을 막는다.",
+      "아직 PHP 정식 릴리스에 들어가지 않은 unserialize() 해제 후 사용 버그를 막는다.",
+      "공식 수정이 들어간 PHP를 기호(symbol)로 감지해 중복 보호를 끈다.",
+      "PHP 5.4~8.5용 리눅스·윈도우 빌드와 체크섬을 제공한다."
+    ],
+    "use_cases": "지원이 끝난 구버전 PHP를 쓰거나 공유 호스팅, 제어판 환경 때문에 당장 PHP를 업그레이드할 수 없는 서버 관리자가 급한 보안 조치로 쓰기 좋다.",
+    "category": "security",
+    "generated_at": "2026-12-20",
+    "readme_sha": "7ce19f82d25963278fcde9e6fe9e18579532aff4",
+    "readme_truncated": true
+  }
 }

@@ -27,5 +27,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/5633654?v=4",
-  "last_seen": "2026-W47"
+  "last_seen": "2026-W47",
+  "ko": {
+    "one_liner": "깃 저장소를 내 서버에 바로 배포하는 오픈소스 셀프호스팅 배포 플랫폼",
+    "summary": "Hack Club Orchard는 리눅스 서버를 개인 호스팅 플랫폼으로 바꿔 주는 오픈소스 셀프호스팅 PaaS(Platform as a Service)다. GitHub, GitLab, Gitea 등의 저장소를 연결하면 앱을 빌드해 HTTPS 뒤에서 실행하고, 시점 복원이 되는 Postgres 데이터베이스, 로그, 지표, 롤백을 제공한다. 내부적으로 쿠버네티스(Kubernetes)를 쓰지만 명령 하나로 서버 한 대를 k3s 클러스터로 만들어 주므로 직접 다룰 필요가 없고, 운영 환경에서는 Helm 차트로 여러 노드에 설치할 수 있다. 대시보드, CLI, MCP 서버를 통한 AI 에이전트로 조작할 수 있으며 AGPL-3.0 라이선스다.",
+    "features": [
+      "Git 저장소, 컨테이너 이미지, 로컬 폴더에서 배포하고 푸시할 때마다 자동으로 배포한다",
+      "앱마다 HTTPS 주소를 주고, 직접 소유한 도메인이나 Tailscale 네트워크에 연결할 수 있다",
+      "S3 호환 저장소 백업과 시점 복원을 지원하는 관리형 Postgres를 제공한다",
+      "앱별 로그·지표 확인, 이전 버전으로 롤백, 90개 이상의 앱 템플릿을 제공한다",
+      "조직, 역할, SSO, 감사 로그 같은 팀 기능과 AI 에이전트용 MCP 서버를 갖췄다"
+    ],
+    "use_cases": "홈랩, 사이드 프로젝트, 소규모 팀이 클라우드 PaaS 대신 자기 서버에 앱과 데이터베이스를 쉽게 올리고 싶을 때 쓰기 좋다.",
+    "category": "infra",
+    "generated_at": "2026-12-20",
+    "readme_sha": "292240afe02d7136da0ef9b2c3fb8d45b94449f4",
+    "readme_truncated": false
+  }
 }

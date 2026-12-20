@@ -15,5 +15,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/359682649?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W48",
+  "ko": {
+    "one_liner": "GTA VI를 PC에서 돌리려는 커뮤니티 이식·에뮬레이션 시도의 진행 상황을 추적하는 웹사이트",
+    "summary": "PortWatch VI는 유출된 Xbox Series용 GTA VI 빌드를 PC에서 실행하려는 커뮤니티의 재컴파일·에뮬레이션·이식 시도를 한곳에 모아 보여주는 정적 웹사이트다. 깃허브 페이지(GitHub Pages)로 배포되며, '스카우트(scout)' 스크립트가 깃허브 액션(GitHub Actions)에서 3시간마다 돌아 추적 중인 저장소의 스타·커밋·삭제 여부를 갱신하고 새 후보 저장소를 찾는다. 모든 프로젝트는 실행 파일 구동, 첫 화면, 메인 메뉴, 인게임, 30 FPS, 안정 단계로 이루어진 같은 점수표로 평가되고, 다운로드 미끼나 복제 저장소는 걸러낸다. API 키를 설정하면 Claude가 README 변경을 읽고 점수를 다시 매기며 짧은 뉴스 기사도 쓴다. 유출된 게임 파일, 키, 실행 파일은 올리거나 링크하지 않는다고 밝힌다.",
+    "features": [
+      "가장 앞선 프로젝트를 보여주는 진행 막대와 프로젝트별 순위 카드를 제공한다",
+      "추적 중인 저장소의 활동, 삭제·DMCA 차단 여부, README 변경을 3시간마다 자동으로 확인한다",
+      "GitHub·GitLab 검색과 해커뉴스, 블루스카이 같은 커뮤니티에서 새 후보 저장소를 찾아낸다",
+      "다운로드 미끼와 복제 저장소를 걸러내고 가짜 다운로드 경고를 보여준다",
+      "API 키가 있으면 Claude가 README를 검토해 점수를 매기고 뉴스 기사를 작성한다"
+    ],
+    "use_cases": "GTA VI의 PC 구동 시도가 어디까지 왔는지 한눈에 보고 싶은 게이머나, 깃허브 프로젝트 동향을 자동으로 모아 보여주는 추적 사이트를 만들고 싶은 사람에게 맞다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "a06dacd5610f050e2a913bf141d55f14051283b3",
+    "readme_truncated": false
+  }
 }

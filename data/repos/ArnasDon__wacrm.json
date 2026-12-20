@@ -32,5 +32,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/61235555?v=4",
-  "last_seen": "2026-W49"
+  "last_seen": "2026-W49",
+  "ko": {
+    "one_liner": "직접 서버에 올려 쓰는 왓츠앱 전용 오픈소스 고객관리(CRM) 템플릿",
+    "summary": "wacrm은 공식 왓츠앱 비즈니스 API(WhatsApp Business API)를 바탕으로 한 고객관리(CRM) 웹 앱 템플릿으로, 저장소를 포크해 자기 브랜드로 바꾸고 직접 호스팅해서 쓴다. 여러 상담원이 한 번호의 대화를 나눠 맡는 공유 받은편지함, 연락처·태그 관리, 칸반 방식의 영업 파이프라인, 승인된 템플릿을 이용한 단체 메시지 발송, 코드 없이 만드는 자동화 기능을 제공한다. 사용자가 가진 OpenAI나 Anthropic 키로 AI 답장 초안과 자동 응답 봇을 쓸 수 있고, 자체 지식 베이스에서 답을 찾게 할 수도 있다. 공개 REST API와 모델 컨텍스트 프로토콜(MCP) 서버를 제공해 다른 도구나 AI 비서와 연동할 수 있다. Next.js, React, Supabase, Tailwind로 만들었고 MIT 라이선스다.",
+    "features": [
+      "여러 상담원이 한 왓츠앱 번호의 대화를 배정·상태·메모와 함께 나눠 처리한다.",
+      "연락처, 태그, 사용자 정의 필드, CSV 가져오기와 칸반 영업 파이프라인을 제공한다.",
+      "단체 메시지 발송과 전달·읽음 추적, 코드 없는 시각적 자동화 빌더가 있다.",
+      "자기 OpenAI·Anthropic 키로 AI 답장 초안, 자동 응답, 지식 베이스 검색을 쓴다.",
+      "공개 REST API와 MCP 서버, 역할 기반 팀 계정을 지원한다."
+    ],
+    "use_cases": "왓츠앱으로 고객 상담이나 영업을 하는 작은 팀이 사용자 수 기반 요금을 내는 호스팅 CRM 대신 데이터를 자기 Supabase 프로젝트에 두고 직접 운영하고 싶을 때 맞다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "48d8be755617af797778da310a88493398f6e62b",
+    "readme_truncated": false
+  }
 }

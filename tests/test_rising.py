@@ -86,6 +86,14 @@ def test_shortlist_caps_per_category_and_owner(data_dir, monkeypatch):
     assert [c["repo"] for c in picked] == ["o0/r", "o1/r", "b/1"]
 
 
+def test_finalize_without_any_summaries_uses_guesses(data_dir):
+    cands = [{**cand("a/one", guess_category="web"), "score": 9.0},
+             {**cand("b/two", guess_category="data"), "score": 5.0}]
+    store.write_json(store.snapshot_path("2026-W43"), {"week": "2026-W43", "candidates": cands})
+    picks = {c["key"]: [r["repo"] for r in c["repos"]] for c in rising.finalize("2026-W43")["categories"]}
+    assert picks["web"] == ["a/one"] and picks["data"] == ["b/two"]
+
+
 def test_finalize_uses_claude_category_and_prefers_summarized(data_dir, monkeypatch):
     monkeypatch.setattr(config, "RISING_PER_CATEGORY", 1)
     cands = [
@@ -94,15 +102,25 @@ def test_finalize_uses_claude_category_and_prefers_summarized(data_dir, monkeypa
         {**cand("moved/to-data", guess_category="web"), "score": 4.0},
     ]
     store.write_json(store.snapshot_path("2026-W43"), {"week": "2026-W43", "candidates": cands})
-    store.save_repo({"repo": "next/summarized", "ko": {"category": "web"}})
-    store.save_repo({"repo": "moved/to-data", "ko": {"category": "data"}})
+    store.save_repo({"repo": "next/summarized", "ko": {"category": "web", "readme_sha": "a"}})
+    store.save_repo({"repo": "moved/to-data", "ko": {"category": "data", "readme_sha": "b"}})
 
     doc = rising.finalize("2026-W43")
     picks = {c["key"]: [r["repo"] for r in c["repos"]] for c in doc["categories"]}
     assert picks["web"] == ["next/summarized"]
     assert picks["data"] == ["moved/to-data"]
-    assert store.load_repo("next/summarized")["ko"] == {"category": "web"}
+    assert store.load_repo("next/summarized")["ko"] == {"category": "web", "readme_sha": "a"}
     assert store.rising_path("2026-W43").exists()
+
+
+def test_finalize_skips_repos_without_readme(data_dir):
+    cands = [{**cand("no/readme", guess_category="web"), "score": 9.0},
+             {**cand("has/readme", guess_category="web"), "score": 5.0}]
+    store.write_json(store.snapshot_path("2026-W43"), {"week": "2026-W43", "candidates": cands})
+    store.save_repo({"repo": "no/readme", "ko": {"category": "web", "readme_sha": None}})
+    store.save_repo({"repo": "has/readme", "ko": {"category": "web", "readme_sha": "abc"}})
+    picks = {c["key"]: [r["repo"] for r in c["repos"]] for c in rising.finalize("2026-W43")["categories"]}
+    assert picks["web"] == ["has/readme"]
 
 
 def test_finalize_one_repo_per_owner(data_dir):

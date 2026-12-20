@@ -25,5 +25,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/42763205?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W48",
+  "ko": {
+    "one_liner": "Google Antigravity 데스크톱 앱의 화면 테마와 작업 흐름을 바꿔 주는 비공식 확장 플러그인",
+    "summary": "Obsidian Prism은 Google Antigravity 데스크톱 클라이언트에 테마, 대화 화면 개선, 사용량 표시 같은 기능을 더하는 오픈소스 플러그인이다. Google과 관계없는 독립 프로젝트라고 밝히고 있다. 어두운·밝은 테마 팔레트와 별도 테마 팩을 고를 수 있는 갤러리, 도구 실행 과정을 깔끔하게 묶어 보여 주는 대화 화면, 남은 사용량과 실제 응답한 모델 이름을 보여 주는 표시창을 제공한다. 에이전트의 생각 과정(chain-of-thought)을 사용자 언어로 번역해 보여 주는 기능도 있으며, 기능별 모듈을 끄면 해당 모듈은 아예 불러오지 않는다. JavaScript로 작성되었고 GPL-3.0 라이선스이며, 윈도우·macOS·리눅스용 설치 프로그램과 Node CLI 설치 방식을 제공한다.",
+    "features": [
+      "기본 팔레트 4종과 별도 서명된 Borealis 테마 팩을 미리 보고 한 번에 바꿀 수 있는 테마 갤러리를 제공한다.",
+      "도구 실행 단계를 타임라인으로 묶고, 코드 차이(diff)와 긴 코드 블록을 차분하게 보여 준다.",
+      "5시간·주간 사용량, 캐시 적중률, 실제로 응답한 모델 이름을 화면에 표시한다.",
+      "생각 과정과 세션 제목을 기계 번역이나 OpenAI 호환 API로 사용자 언어로 번역한다.",
+      "배경 화면, 픽셀 캐릭터, 내장 브라우저와 대용량 파일 뷰어 같은 선택형 모듈을 켜고 끌 수 있다."
+    ],
+    "use_cases": "Google Antigravity를 자주 쓰면서 화면 테마를 바꾸거나 사용량과 에이전트 진행 과정을 더 보기 쉽게 만들고 싶은 사용자가 쓸 수 있다. 공식 확장이 아니므로 README의 면책 조항과 지원 버전 범위를 확인한 뒤 설치하는 것이 좋다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "5555363b7b1109cbb2de0055df64afbe95832959",
+    "readme_truncated": true
+  }
 }

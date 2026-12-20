@@ -18,13 +18,29 @@
     "webassembly"
   ],
   "license": "MIT",
-  "stars": 580,
-  "forks": 49,
-  "open_issues": 6,
+  "stars": 562,
+  "forks": 47,
+  "open_issues": 2,
   "created_at": "2026-10-25T05:09:24Z",
   "pushed_at": "2026-11-04T05:09:50Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/331110110?v=4",
-  "last_seen": "2026-W47"
+  "last_seen": "2026-W46",
+  "ko": {
+    "one_liner": "화질을 자동으로 맞추며 PNG와 JPEG 이미지 용량을 줄이는 명령줄·브라우저 도구",
+    "summary": "slimdeer는 PNG와 JPEG 이미지의 용량을 줄이거나 WebP, AVIF 형식으로 바꿔 주는 오픈소스 도구이다. 화질 슬라이더를 직접 조정하는 대신, 이미지마다 사람 눈 기준 화질 점수(SSIMULACRA2)가 목표치를 넘는 가장 작은 파일을 찾아 저장한다. PNG는 2색부터 256색까지 팔레트 크기와 디더링 여부를 바꿔 가며 시도하고, JPEG는 mozjpeg로 다시 인코딩한다. README의 자체 측정에서는 같은 화질에서 중간값 기준 TinyPNG보다 PNG가 8~12% 작게 나왔다고 밝힌다. Rust로 작성됐고 명령줄(macOS, Linux)과 웹어셈블리(WebAssembly) 기반 브라우저 버전이 같은 코드로 같은 결과를 내며, 브라우저 버전은 이미지를 업로드하지 않고 기기 안에서 처리한다.",
+    "features": [
+      "이미지마다 화질 목표를 자동으로 정해 가장 작은 파일을 찾는다",
+      "PNG, JPEG를 줄이거나 WebP, AVIF로 변환한다",
+      "움직이는 PNG(APNG)도 애니메이션을 유지한 채 압축한다",
+      "폴더 전체를 한 번에 처리하고 결과를 JSON으로 출력할 수 있다",
+      "브라우저 버전은 업로드 없이 내 기기에서 압축한다"
+    ],
+    "use_cases": "웹사이트나 앱에 넣을 아이콘, 스크린샷, 사진의 용량을 화질을 일일이 조정하지 않고 줄이고 싶은 개발자와 디자이너에게 맞다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "0b840c6a52547225f3f7453145b441ad56c5417b",
+    "readme_truncated": false
+  }
 }

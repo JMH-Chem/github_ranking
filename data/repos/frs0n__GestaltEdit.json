@@ -15,5 +15,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/222780129?v=4",
-  "last_seen": "2026-W47"
+  "last_seen": "2026-W47",
+  "ko": {
+    "one_liner": "아이폰·아이패드에서 직접 MobileGestalt 설정을 편집하는 iOS 27용 앱",
+    "summary": "GestaltEdit는 iOS 기기의 기능 정보를 담은 설정 파일(`com.apple.MobileGestalt.plist`)을 아이폰·아이패드 안에서 바로 편집하는 앱이다. 미리 만든 설정(프리셋)으로 Siri AI, 다이내믹 아일랜드, 화면, 아이패드 기능 등을 바꿀 수 있고, 개별 키를 검색해 직접 고칠 수도 있다. 변경 전후 내용을 기록하는 자동 백업과 복원 기능을 갖췄다. iOS/iPadOS 27 이상, 개발자 모드, iLoader 같은 서명 도구가 필요하며, Swift로 작성되었고 GPL-3.0 이상 라이선스다.",
+    "features": [
+      "Siri AI, 다이내믹 아일랜드, 화면, 아이패드 기능 등을 프리셋으로 설정한다",
+      "MobileGestalt 키를 검색하고 직접 고치는 필드 편집기를 제공한다",
+      "변경 전후 차이를 기록하는 자동 백업과 복원을 지원한다",
+      "아이폰과 페어링된 애플 워치를 연결 대상으로 고를 수 있다"
+    ],
+    "use_cases": "iOS 27 기기의 숨은 기능 설정을 직접 바꿔 보고 싶은 고급 사용자가 쓸 수 있다. 설치하려면 IPA 파일을 직접 서명해 설치(사이드로딩)해야 한다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "1dbab9aea5d3691e2cebda5b74c12c92a3c916a6",
+    "readme_truncated": false
+  }
 }

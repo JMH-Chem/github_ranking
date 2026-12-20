@@ -7,13 +7,29 @@
   "language": "TypeScript",
   "topics": [],
   "license": "MIT",
-  "stars": 31728,
-  "forks": 1997,
-  "open_issues": 278,
+  "stars": 31360,
+  "forks": 1978,
+  "open_issues": 269,
   "created_at": "2025-12-08T14:22:57Z",
   "pushed_at": "2026-11-20T21:34:04Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/347?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W47",
+  "ko": {
+    "one_liner": "내 컴퓨터의 노트와 문서를 키워드와 자연어로 찾아 주는 로컬 검색 엔진 명령줄 도구",
+    "summary": "QMD(Query Markup Documents)는 마크다운 노트, 회의록, 문서, 지식 베이스를 색인해 검색할 수 있게 해 주는 명령줄 검색 엔진이다. 키워드 검색(BM25), 의미 기반 벡터 검색, 대규모 언어 모델(LLM)을 이용한 결과 재정렬을 한데 묶어, 정확한 단어를 기억하지 못해도 원하는 문서를 찾게 한다. 모든 과정은 node-llama-cpp와 GGUF 모델로 내 컴퓨터 안에서 실행된다. 폴더별로 설명(context)을 붙여 검색 결과와 함께 돌려주는 기능이 있어 AI 에이전트가 문서를 고를 때 도움이 되며, JSON 출력과 모델 컨텍스트 프로토콜(MCP) 서버, Node.js·Bun용 SDK를 제공한다.",
+    "features": [
+      "빠른 키워드 검색, 의미 검색, 둘을 합친 뒤 LLM으로 재정렬하는 고품질 검색을 명령어별로 고를 수 있다.",
+      "폴더를 '컬렉션'으로 등록하고 각 경로에 설명을 붙여 검색 결과에 함께 보여 준다.",
+      "MCP 서버로 Claude Desktop, Claude Code 같은 에이전트가 검색과 문서 조회를 직접 호출할 수 있다.",
+      "HTTP 모드로 실행하면 모델을 계속 메모리에 올려 두고 여러 클라이언트가 함께 쓸 수 있다.",
+      "Node.js·Bun 앱에서 라이브러리로 불러 검색, 문서 조회, 색인을 코드로 다룰 수 있다."
+    ],
+    "use_cases": "개인 노트나 업무 문서가 많아 필요한 내용을 빠르게 찾고 싶은 사람, 그리고 AI 에이전트가 로컬 문서를 참고하게 하려는 개발자가 쓸 수 있다. 문서를 외부 서버로 보내지 않고 내 컴퓨터에서만 검색하고 싶을 때 알맞다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "e9e68df9e57b6958cb7cdcb61122fbfc23bc3836",
+    "readme_truncated": true
+  }
 }

@@ -16,13 +16,29 @@
     "vibe-coding"
   ],
   "license": "MIT",
-  "stars": 10381,
-  "forks": 1146,
-  "open_issues": 16,
+  "stars": 9983,
+  "forks": 1102,
+  "open_issues": 15,
   "created_at": "2026-09-02T04:36:34Z",
   "pushed_at": "2026-11-01T10:57:54Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/187016380?v=4",
-  "last_seen": "2026-W46"
+  "last_seen": "2026-W44",
+  "ko": {
+    "one_liner": "브라우저에서 Material 3 Expressive 앱 화면을 스케치하고 AI 코딩 도구용 프롬프트로 바꿔 주는 디자인 도구",
+    "summary": "M3E Canvas는 구글의 Material 3 Expressive 디자인 부품으로 앱 화면을 스케치하는 무료 오픈소스 웹 도구다. 계정이나 서버, 설치 없이 브라우저에서만 동작하며, 버튼·탭·카드·시트 같은 부품을 휴대폰이나 데스크톱 화면에 끌어다 놓고 화면끼리 연결해 미리보기로 흐름을 눌러 볼 수 있다. 완성한 디자인은 Claude Code, Codex, Gemini CLI, Cursor 같은 AI 코딩 도구에 붙여 넣을 수 있는 짧고 정확한 프롬프트로 바뀐다. 모델 컨텍스트 프로토콜(MCP) 서버를 연결하면 에이전트가 직접 화면을 디자인하고 그 링크를 바탕으로 앱을 만들 수도 있다. Next.js 정적 사이트로 만들었고 MIT 라이선스다.",
+    "features": [
+      "실제 Material 3 Expressive 부품을 4dp 격자에 맞춰 배치하고 텍스트·스타일·크기·탭 동작을 설정한다.",
+      "화면 사이의 탭·스와이프 이동과 전환 효과를 지정하고 미리보기로 흐름을 직접 눌러 본다.",
+      "색상 팔레트, 모서리 모양, 글꼴, 움직임 등 테마를 한곳에서 정하고 라이트·다크 모드를 지원한다.",
+      "디자인 전체나 화면 하나를 한국어·영어·일본어·중국어 프롬프트로 만들어 복사하거나 PNG로 저장한다.",
+      "MCP 서버로 AI 에이전트가 화면을 설계하게 하거나, 본인 API 키로 문장에서 디자인 초안을 만들 수 있다."
+    ],
+    "use_cases": "AI 코딩 도구로 앱을 만들 때 원하는 화면 구성과 흐름을 말보다 정확하게 전달하고 싶은 개발자나 기획자에게 맞다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "7f4b2525d8aa5784befbfe34d7b3899d0a0da0c3",
+    "readme_truncated": false
+  }
 }

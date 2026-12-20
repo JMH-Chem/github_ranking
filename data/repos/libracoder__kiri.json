@@ -2,7 +2,7 @@
   "repo": "libracoder/kiri",
   "first_seen": "2026-W46",
   "url": "https://github.com/libracoder/kiri",
-  "description": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
+  "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers ",
   "homepage": "https://runkiri.com",
   "language": "Rust",
   "topics": [
@@ -15,13 +15,29 @@
     "windows"
   ],
   "license": "Apache-2.0",
-  "stars": 7112,
-  "forks": 320,
-  "open_issues": 124,
+  "stars": 18516,
+  "forks": 926,
+  "open_issues": 78,
   "created_at": "2026-11-02T16:11:30Z",
-  "pushed_at": "2026-11-16T04:47:52Z",
+  "pushed_at": "2026-12-20T11:23:56Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/32944039?v=4",
-  "last_seen": "2026-W46"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "도커 데스크톱 대신 쓸 수 있는 가볍고 빠른 macOS·윈도우·리눅스용 컨테이너 실행 도구",
+    "summary": "Kiri는 도커 데스크톱(Docker Desktop)을 대신하도록 Rust로 만든 가벼운 컨테이너 런타임이다. 작은 리눅스 가상 머신 하나(리눅스에서는 커널에서 바로)로 컨테이너를 돌리면서 도커 엔진 API를 그대로 제공하므로, 기존 docker 명령, 컴포즈(Compose), buildx를 바꾸지 않고 쓸 수 있다. 쓰지 않으면 60초 뒤 가상 머신이 잠들어 자원을 아끼고, README의 측정에서는 macOS에서 도커 데스크톱보다 컨테이너 시작이 훨씬 빠르다고 밝힌다. 명령 하나로 띄우는 단일 노드 쿠버네티스, 리눅스 가상 환경, 컨테이너별 로컬 도메인과 HTTPS, 로컬 포트를 인터넷에 공개하는 공유 기능(Ngrok 대안)도 제공한다. Apache-2.0 라이선스이다.",
+    "features": [
+      "docker CLI, 컴포즈, buildx와 호환되는 도커 엔진 API를 제공한다",
+      "쓰지 않을 때 가상 머신을 재우고 남는 메모리를 돌려준다",
+      "명령 하나로 단일 노드 쿠버네티스 클러스터와 리눅스 머신을 만든다",
+      "컨테이너마다 로컬 도메인과 HTTPS를 붙이고 포트를 인터넷에 공유한다",
+      "OrbStack이나 도커 데스크톱의 이미지와 볼륨을 가져온다"
+    ],
+    "use_cases": "노트북에서 도커 데스크톱이 무겁거나 느리다고 느끼는 개발자가 기존 docker 명령과 설정을 그대로 쓰면서 더 가벼운 환경으로 옮기고 싶을 때 맞다.",
+    "category": "infra",
+    "generated_at": "2026-12-20",
+    "readme_sha": "be40cdf9ccb5a97047506f5f9386db868e32020e",
+    "readme_truncated": false
+  }
 }

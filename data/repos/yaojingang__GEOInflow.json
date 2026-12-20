@@ -22,5 +22,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/266242792?v=4",
-  "last_seen": "2026-W44"
+  "last_seen": "2026-W44",
+  "ko": {
+    "one_liner": "웹사이트 방문자와 AI 크롤러의 접근을 함께 분석하는 생성형 엔진 최적화(GEO)용 셀프호스팅 분석 도구",
+    "summary": "GEOInflow는 생성형 엔진 최적화(Generative Engine Optimization, GEO)를 위해 웹사이트 방문 통계와 AI 크롤러 분석을 한데 모은 셀프호스팅 도구다. 방문자 데이터, AI 검색에서 넘어온 유입, 서버 크롤링 로그, 사이트맵 같은 콘텐츠 목록을 하나로 엮어, 어떤 AI 크롤러가 어떤 페이지를 요청하는지, 중요한 페이지 중 크롤링되지 않은 곳은 어디인지, 요청이 어디서 실패하는지를 보여 준다. User-Agent 문자열만으로 출처를 확정하지 않고 공식 IP 대역이나 DNS 같은 증거를 따로 기록하며, 크롤링 로그가 곧 학습 포함이나 답변 인용을 뜻하지는 않는다고 구분한다. 猎看科技와 北京日报社智源GEO가 공동으로 공개했고, TypeScript와 PostgreSQL로 만들었으며 MIT 라이선스다.",
+    "features": [
+      "OpenAI, Anthropic, Perplexity, Google, ByteDance, Baidu 등의 AI 크롤러를 식별하고 학습·검색·사용자 요청 같은 목적별로 나눈다.",
+      "콘텐츠 목록(sitemap, CSV, JSON)과 로그를 비교해 크롤링되지 않은 중요한 페이지를 찾아낸다.",
+      "HTTP 상태, 지연 시간, 캐시, 오류를 따로 보여 주고 robots·Nginx 설정 내보내기를 지원한다.",
+      "페이지뷰, 방문자, 이벤트, 전환, 퍼널, 히트맵, 리텐션 등 일반 웹 분석 기능을 갖췄다.",
+      "Docker Compose나 배포 스크립트로 PostgreSQL·Redis와 함께 직접 서버에 설치하며, AI 분석 기능은 기본으로 꺼져 있다."
+    ],
+    "use_cases": "기업 사이트, 언론사, 개발 문서 사이트를 운영하면서 AI 검색 서비스와 크롤러가 자기 콘텐츠를 어떻게 가져가고 실제 방문으로 이어지는지 확인하고 싶은 팀에게 맞다.",
+    "category": "data",
+    "generated_at": "2026-12-20",
+    "readme_sha": "7897ad7afa2299a4cb3da2b5068abbbdac9c91b9",
+    "readme_truncated": false
+  }
 }

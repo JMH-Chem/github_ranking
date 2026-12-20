@@ -2,13 +2,18 @@
   "repo": "mdpsec/bug-bounty-hunting-prompts",
   "first_seen": "2026-W43",
   "url": "https://github.com/mdpsec/bug-bounty-hunting-prompts",
-  "description": "Reusable prompts for a structured, evidence-first bug bounty hunting workflow",
+  "description": "Reusable prompts and installable agent skills (Claude Code, Codex) for a structured, evidence-first bug bounty hunting workflow",
   "homepage": "https://mdpsec.com",
-  "language": null,
+  "language": "Shell",
   "topics": [
+    "agent-skills",
+    "ai-agents",
     "application-security",
     "bug-bounty",
     "bug-bounty-hunting",
+    "claude-code",
+    "claude-code-plugin",
+    "codex",
     "cybersecurity",
     "llm-prompts",
     "open-source",
@@ -20,13 +25,28 @@
     "web-security"
   ],
   "license": "MIT",
-  "stars": 766,
-  "forks": 156,
+  "stars": 1011,
+  "forks": 212,
   "open_issues": 0,
   "created_at": "2026-09-30T05:43:35Z",
-  "pushed_at": "2026-10-03T06:57:03Z",
+  "pushed_at": "2026-12-07T07:36:34Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/330721921?v=4",
-  "last_seen": "2026-W43"
+  "last_seen": "2026-W49",
+  "ko": {
+    "one_liner": "AI 에이전트로 버그 바운티 작업을 단계별로 진행하게 해 주는 재사용 프롬프트 모음",
+    "summary": "Bug Bounty Hunting Prompts는 웹 서비스 버그 바운티(bug bounty) 작업을 증거 중심으로 체계화하기 위한 프롬프트 파일 모음이다. 개인이 쓰던 작업 흐름에서 프롬프트만 떼어 공개한 것으로, 정찰, 계정 접근, 넓은 범위 점검, 치명적 취약점 탐색, 분류, 검증, 중복 확인까지 10여 단계로 나뉜다. 각 단계는 클로드 코드(Claude Code)나 Codex에서 쓸 수 있는 에이전트 스킬로도 묶여 있어 플러그인으로 설치할 수 있다. 원래 쓰던 보조 도구, 브라우저, 프록시, 인증 정보 등은 포함하지 않아 그대로는 실행되지 않으며, ADAPTATION.md를 보고 자기 환경에 맞게 고쳐 써야 한다. 허가된 대상에만 쓰고 결과를 자동으로 제출하지 말라고 안내한다.",
+    "features": [
+      "정찰부터 중복 확인까지 단계별 프롬프트 파일을 제공한다.",
+      "각 단계를 클로드 코드·Codex용 에이전트 스킬과 플러그인으로 묶었다.",
+      "보고서 초안을 제출할 가치가 있는지 판단하는 bb-triage-gate 스킬을 따로 쓸 수 있다.",
+      "자기 환경에 맞게 바꿔야 할 변수와 연동 지점을 ADAPTATION.md에 정리했다."
+    ],
+    "use_cases": "AI 에이전트를 활용해 자기만의 버그 바운티 작업 흐름을 만들고 싶은 보안 연구자가 참고 자료로 쓰기 좋다. 허가된 범위의 대상에만 써야 한다.",
+    "category": "security",
+    "generated_at": "2026-12-20",
+    "readme_sha": "40d88d069dda404757c9575a80964cf6d5574558",
+    "readme_truncated": false
+  }
 }

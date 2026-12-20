@@ -15,5 +15,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/221804798?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W48",
+  "ko": {
+    "one_liner": "macOS 커널 XNU를 리눅스 커널 모듈로 올려 macOS 프로그램을 리눅스와 함께 돌리는 프로젝트",
+    "summary": "xnulinux는 macOS의 오픈소스 커널인 XNU를 애플이 공개한 소스로 빌드해, 수정하지 않은 arm64 리눅스 커널 안에서 적재형 커널 모듈(`xnu.ko`)로 실행하는 프로젝트다. 하이퍼바이저 없이 macOS 프로세스가 같은 CPU 위에서 리눅스 프로세스와 나란히 돌아가며, 메모리·타이머·파일·네트워크·GPU는 작은 중계 모듈(`fki.ko`)을 통해 리눅스가 빌려준다. README에 따르면 일반 우분투 커널에서 macOS 27 시스템 디스크를 데스크톱까지 부팅해 Finder, Safari, Chrome 등을 실행할 수 있고, 애플 실리콘 Mac 안의 arm64 리눅스 가상머신과 NVIDIA DGX Spark 실물 장비에서 동작이 확인되었다. 애플 바이너리는 저장소에 포함되지 않아 사용자가 직접 만든 macOS 설치본이 필요하다.",
+    "features": [
+      "XNU 커널을 리눅스 커널 모듈로 적재해 macOS 사용자 공간을 리눅스와 동시에 실행한다",
+      "외부 커널 인터페이스(FKI)로 리눅스의 메모리·파일·네트워크를 XNU에 제공한다",
+      "가상 디스크, 화면, 키보드·마우스, 이더넷을 위한 커널 확장(kext)을 제공한다",
+      "GPU 브리지로 macOS의 Metal 그래픽을 Vulkan을 거쳐 호스트 GPU에서 그리며, 없으면 CPU로 그린다",
+      "systemd 서비스로 부팅 시 자동 시작하고 커널 패닉 뒤에는 다시 시작한다"
+    ],
+    "use_cases": "arm64 리눅스 장비에서 가상머신 없이 macOS 앱을 실행해 보려는 시스템 개발자나 운영체제·가상화 구조를 연구하는 사람에게 맞다. 16GB 이상 메모리를 갖춘 arm64 리눅스 호스트와 Xcode가 설치된 Mac이 필요하다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "3aa18672e5b7d8b4b11ea9d8e95ff5a870bc96c1",
+    "readme_truncated": false
+  }
 }

@@ -17,13 +17,29 @@
     "terminal"
   ],
   "license": "Apache-2.0",
-  "stars": 2378,
-  "forks": 218,
-  "open_issues": 181,
+  "stars": 2307,
+  "forks": 202,
+  "open_issues": 160,
   "created_at": "2026-09-20T05:22:39Z",
-  "pushed_at": "2026-11-23T06:24:46Z",
+  "pushed_at": "2026-11-16T06:15:59Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/351814903?v=4",
-  "last_seen": "2026-W47"
+  "last_seen": "2026-W46",
+  "ko": {
+    "one_liner": "여러 코딩 에이전트를 나란히 실행하고 결과를 검토하는 네이티브 데스크톱 앱",
+    "summary": "Sheprd는 Claude Code, Codex 같은 코딩 에이전트를 내 컴퓨터나 원격 컴퓨터에서 나란히 돌리는 네이티브 데스크톱 앱이다. 에이전트마다 별도의 깃 워크트리(Git worktree)를 주고, 누가 답을 기다리는지 보여주며, 앱을 벗어나지 않고 변경 내용을 검토해 메모를 보낼 수 있다. 로컬 Herdr 데몬을 통해 터미널 세션, 작업 공간, 에이전트 활동을 보여주고, 휴대폰·태블릿 앱으로 같은 채팅과 터미널을 이어서 볼 수 있다. 러스트(Rust)와 GPUI로 만들어졌으며 macOS, 리눅스, 윈도우를 지원하고 Apache-2.0 라이선스다.",
+    "features": [
+      "워크트리를 따로 만들어 여러 에이전트가 서로 다른 작업을 동시에 하게 한다",
+      "에이전트의 도구 호출을 지켜보고, 대화 중간에 방향을 바꾸거나 다른 에이전트로 전환한다",
+      "변경 사항의 줄마다 메모를 달아 한꺼번에 에이전트에게 보내고, 체크포인트로 되돌린다",
+      "휴대폰·태블릿과 페어링해 에이전트 작업을 원격으로 확인하고 커밋까지 할 수 있다",
+      "SSH 호스트, 가상 Mac, 자동화, Luau 모드, MCP 연동을 지원한다"
+    ],
+    "use_cases": "여러 AI 코딩 에이전트에게 동시에 일을 맡기고 진행 상황과 변경 내용을 한곳에서 관리하려는 개발자에게 맞다. 계정을 연결하지 않고 데모 모드로 먼저 써 볼 수 있다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "8778bab4186e9f2134c7353c5c2fe3dea4e6ec66",
+    "readme_truncated": false
+  }
 }

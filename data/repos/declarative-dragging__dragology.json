@@ -13,13 +13,27 @@
     "typescript"
   ],
   "license": "MIT",
-  "stars": 867,
-  "forks": 34,
+  "stars": 822,
+  "forks": 33,
   "open_issues": 4,
   "created_at": "2026-10-29T01:58:11Z",
-  "pushed_at": "2026-11-25T19:01:39Z",
+  "pushed_at": "2026-11-19T10:18:27Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/272422100?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W47",
+  "ko": {
+    "one_liner": "웹의 SVG 요소를 선언적으로 끌어 옮기게 하는 드래그 앤 드롭 라이브러리",
+    "summary": "Dragology는 새로운 방식의 드래그 앤 드롭(끌어서 놓기) 인터페이스를 만들기 위한 TypeScript 라이브러리로, 웹의 SVG 요소를 대상으로 한다. '모델 중심(model-driven)'이면서 '조합 가능한(composable)' 드래그라는 개념을 바탕으로 하며, 그 아이디어는 Declarative Dragging 홈페이지의 영상과 PDF에 설명되어 있다. 아직 정식 문서는 없고, 저장소 안의 Vite 예제와 여러 데모, LLM이 작성한 안내 문서(AGENTS.md)를 참고 자료로 제공한다. npm으로 설치할 수 있다.",
+    "features": [
+      "모델 중심·조합 가능한 드래그 개념으로 SVG 드래그 인터페이스를 만든다",
+      "npm 패키지로 설치해 Vite 프로젝트 등에서 쓸 수 있다",
+      "온라인에서 직접 조작해 볼 수 있는 데모와 그 소스 코드를 제공한다"
+    ],
+    "use_cases": "다이어그램 편집기나 인터랙티브 시각화처럼 SVG 요소를 끌어 옮기는 독특한 웹 화면을 만들려는 프론트엔드 개발자나 연구자에게 맞다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "c4e22a948a0af0f6a836bfd3c22936693a54f03e",
+    "readme_truncated": false
+  }
 }

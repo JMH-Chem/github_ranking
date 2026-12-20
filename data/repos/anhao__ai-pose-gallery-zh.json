@@ -24,5 +24,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/9844218?v=4",
-  "last_seen": "2026-W44"
+  "last_seen": "2026-W44",
+  "ko": {
+    "one_liner": "AI 그림용 포즈·의상·인물 참고 이미지 도감을 중국어로 옮기고 이미지 생성 작업대를 더한 웹 앱 겸 ComfyUI 플러그인",
+    "summary": "일본 제작자 ギア(@giaaibusi)가 공개한 AI 그림 참고 이미지 사이트(포즈, 의상, 인물)를 한곳에 모아 중국어로 번역한 프로젝트다. 원래 일본어로 세 사이트에 흩어져 있던 6,162건의 자료와 약 1만 2천 장의 이미지를 로컬에 보관해 오프라인으로도 둘러볼 수 있게 했다. 인물·의상·포즈를 골라 조합하면 프롬프트를 자동으로 만들어 주고, Google Gemini, OpenAI GPT Image, 알리바바 Qwen, ByteDance Doubao, 로컬 ComfyUI에 바로 이미지 생성을 요청할 수 있다. React 19, TypeScript, Tailwind CSS로 만들었고 Cloudflare에 배포할 수 있으며, 저장소 자체를 ComfyUI 사용자 정의 노드로도 쓸 수 있다. 일부 18세 이상 자료가 포함되어 있으며 기본값인 안전 모드(SFW)에서는 숨겨진다.",
+    "features": [
+      "포즈(흰색 기본 모델과 깊이 맵), 의상, 인물 참고 이미지를 분류·시점·키워드로 검색하고 내려받을 수 있다.",
+      "인물·의상·포즈를 골라 참고 이미지 콜라주와 화풍별 프롬프트를 자동으로 만든다.",
+      "Gemini, GPT Image, Qwen, Doubao, 로컬 ComfyUI 등 5가지 이미지 생성 서비스에 직접 요청하고 결과를 브라우저(IndexedDB)에 저장한다.",
+      "ComfyUI의 custom_nodes 폴더에 복제하면 포즈·의상·인물·조합 노드 4개와 이미지 선택 창을 쓸 수 있다.",
+      "AI 에이전트가 참고 이미지를 검색할 수 있도록 SKILL.md 형식의 스킬 9개를 제공한다."
+    ],
+    "use_cases": "AI 이미지 생성으로 캐릭터를 그릴 때 포즈·의상·헤어스타일 참고 자료가 필요한 일러스트레이터나 창작자에게 맞다. ComfyUI 작업 흐름에 참고 이미지를 바로 넣고 싶을 때도 쓸 수 있다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "5ec7d6117871d0a4b8fd35224da65e278835fffe",
+    "readme_truncated": false
+  }
 }

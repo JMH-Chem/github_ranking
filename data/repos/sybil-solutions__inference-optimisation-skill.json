@@ -22,5 +22,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/284200730?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W48",
+  "ko": {
+    "one_liner": "로컬 LLM 서버의 응답 속도를 AI 에이전트가 단계적으로 끌어올리도록 안내하는 스킬",
+    "summary": "inference-optimisation은 내 컴퓨터에서 돌리는 대규모 언어 모델(LLM) 서버의 속도를 AI 에이전트가 조금씩 개선해 나가도록 절차를 담은 에이전트 스킬이다. 토큰 생성 속도(decode), 추측 디코딩(speculative decoding), 입력 처리 속도(prefill), KV 캐시 크기, 시작 시간과 첫 토큰까지의 시간(TTFT)을 다룬다. 먼저 하드웨어로 낼 수 있는 이론상 최대 속도를 계산하고, 한 번에 하나씩만 바꿔 대조 실험과 번갈아 측정하며, 실패를 포함한 모든 결과를 기록하고, 긴 문맥에서도 안정적인지 확인한 뒤에만 결과를 채택한다. 클로드 코드(Claude Code)처럼 SKILL.md 형식을 읽는 에이전트에서 쓸 수 있고, 표준 라이브러리만 쓰는 파이썬(Python)과 bash 측정 스크립트가 함께 들어 있다.",
+    "features": [
+      "메모리 대역폭과 연산량을 바탕으로 이론상 최대 속도를 계산하는 스크립트(ceiling.py)를 제공한다.",
+      "OpenAI 호환 서버의 시작 시간, 첫 토큰 시간, 생성·입력 처리 속도, 긴 문맥 검색, 최대 메모리를 측정한다(bench.py).",
+      "대조군과 후보 설정을 번갈아 실행하는 실행 대기열(queue.sh)로 측정 잡음을 줄인다.",
+      "vLLM, SGLang, llama.cpp, ExLlama와 인텔·엔비디아·애플·AMD 하드웨어에서 알려진 함정을 정리해 둔다.",
+      "모든 측정 결과를 ledger.jsonl에 기록하고 개선이 확인된 설정만 받아들인다."
+    ],
+    "use_cases": "자기 GPU나 노트북에서 LLM을 직접 서빙하면서 정해진 메모리 한도 안에서 응답 속도를 최대한 높이고 싶은 개발자나 연구자에게 맞다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "6bee1ade28f1cecb98458019fb4c8b790938d77b",
+    "readme_truncated": false
+  }
 }

@@ -31,5 +31,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/123323526?v=4",
-  "last_seen": "2026-W44"
+  "last_seen": "2026-W44",
+  "ko": {
+    "one_liner": "JSON으로 일정을 표현하고 AI로 만들고 고칠 수 있는 의존성 없는 인터랙티브 간트 차트 엔진이자 웹 앱",
+    "summary": "Jantt는 프로젝트 일정을 간트 차트로 그리고 관리하는 오픈소스 엔진이자 웹 앱이다. 가입 없이 브라우저에서 바로 막대를 끌어 일정을 옮기고 작업 사이의 선후 관계를 연결할 수 있으며, 내장된 AI 도우미에 일반 문장으로 계획을 설명하면 일정이 만들어진다. AI가 제안한 변경은 스키마로 검증한 뒤 추가·수정·삭제 내역을 미리 보여 주고 적용하며, 사용자의 API 키는 브라우저에만 저장되고 Ollama로 로컬 모델을 쓸 수도 있다. 모든 계획은 공식 JSON 스키마를 따르는 JSON 파일로 저장되고, 주공정(CPM) 분석, 획득가치관리(EVM), 몬테카를로 위험 시뮬레이션, Microsoft Project·Primavera P6 파일 가져오기·내보내기도 지원한다. TypeScript로 만들었고 MIT 라이선스다.",
+    "features": [
+      "간트 타임라인, 대용량용 캔버스, 칸반 보드, 체크리스트, 대시보드, 메모 등 6가지 화면이 서로 동기화된다.",
+      "OpenAI, Claude, Gemini, DeepSeek, Ollama 등 10개 AI 제공업체로 일정 생성·수정을 하고 변경 내역을 미리 확인한다.",
+      "근무일 달력과 공휴일을 반영해 주공정, 여유 시간, 자원 평준화를 계산한다.",
+      "GitHub 로그인으로 실시간 공동 편집 방을 만들고, 압축된 읽기 전용 공유 링크를 만들 수 있다.",
+      "React, Vue, Svelte, 웹 컴포넌트, Python용 패키지와 CLI, AI 에이전트용 MCP 서버를 제공한다."
+    ],
+    "use_cases": "학위 논문, 이사, 제품 출시처럼 일정이 있는 계획을 무료로 시각화하고 싶은 개인과 소규모 팀에게 맞다. 웹 앱이나 AI 에이전트에 간트 차트 기능을 넣고 싶은 개발자도 쓸 수 있다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "103b4e8894587476857122901b04957547a2f38f",
+    "readme_truncated": true
+  }
 }

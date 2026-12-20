@@ -23,13 +23,29 @@
     "workspace-manager"
   ],
   "license": "GPL-3.0",
-  "stars": 1835,
-  "forks": 120,
-  "open_issues": 110,
+  "stars": 1343,
+  "forks": 96,
+  "open_issues": 100,
   "created_at": "2026-09-10T10:50:03Z",
-  "pushed_at": "2026-11-21T15:56:27Z",
+  "pushed_at": "2026-10-25T20:10:58Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/60412273?v=4",
-  "last_seen": "2026-W47"
+  "last_seen": "2026-W43",
+  "ko": {
+    "one_liner": "GPU 가속을 쓰는 통합 개발 환경(IDE) 겸 터미널 멀티플렉서",
+    "summary": "Rune은 GPU 가속을 쓰는 통합 개발 환경(IDE)이자 터미널 멀티플렉서로, 사람이 직접 하는 프로그래밍과 에이전트가 하는 자동 프로그래밍 모두에 쓰도록 만들어졌다. 화면을 자유롭게 나누는 멀티플렉서 방식 UI로 9개의 작업 공간 슬롯과 제한 없는 터미널·탭·창을 다룰 수 있고, 내장 에이전트와 외부 에이전트용 IDE 수준 스킬을 제공한다. 모든 Rune 인스턴스는 headscale 기반의 종단 간 암호화 네트워크로 연결되어 다른 컴퓨터의 작업 공간에 접속할 수 있다. Go로 작성되었고 리눅스에서는 OpenGL, macOS에서는 Metal을 쓰는 네이티브 앱(Electron 미사용)이며 GPL-3.0 이상 라이선스다.",
+    "features": [
+      "여러 프로그래밍 언어의 코드 분석 기능(언어 인텔리전스)을 기본으로 제공한다",
+      "9개 작업 공간 슬롯과 무제한 터미널·탭·창을 자유롭게 배치한다",
+      "종단 간 암호화 네트워크로 노트북과 작업용 컴퓨터를 서로 연결한다",
+      "공식 패키지나 Git 저장소의 커뮤니티 확장을 설치할 수 있다",
+      "도커로 헤드리스 모드를 띄워 여러 개발 기기에 작업 공간을 제공한다"
+    ],
+    "use_cases": "터미널 중심으로 일하면서 여러 기기와 코딩 에이전트를 오가며 개발하는 프로그래머가 쓰기 좋다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "d8044308f8f4d3d8dccfe454478ab05eb839350c",
+    "readme_truncated": false
+  }
 }

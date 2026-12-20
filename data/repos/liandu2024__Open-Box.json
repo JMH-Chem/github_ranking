@@ -7,13 +7,29 @@
   "language": "Shell",
   "topics": [],
   "license": null,
-  "stars": 2954,
-  "forks": 546,
-  "open_issues": 271,
+  "stars": 2865,
+  "forks": 533,
+  "open_issues": 269,
   "created_at": "2026-08-16T08:36:42Z",
-  "pushed_at": "2026-11-30T06:28:36Z",
+  "pushed_at": "2026-11-23T04:56:02Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/155928686?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W47",
+  "ko": {
+    "one_liner": "라우터와 서버에 설치해 웹 화면으로 설정하는 통합 투명 프록시와 전용 클라이언트 앱",
+    "summary": "Open-Box는 라우터나 리눅스 서버에 설치하는 통합 투명 프록시(transparent proxy) 프로그램과, 휴대폰·컴퓨터용 클라이언트 앱으로 이루어져 있다. 설치 파일에 Go로 만든 웹 관리 화면, sing-box와 mihomo 두 가지 프록시 엔진, GeoSite·GeoIP 데이터가 함께 들어 있어, 설정 파일을 직접 쓰지 않고 브라우저에서 구독, 노드, 트래픽 분류 규칙, DNS, 방화벽을 설정할 수 있다. OpenWrt(iStoreOS 등 포함), Debian·Ubuntu, Docker를 지원하며 최소 256MB 메모리가 필요하다. 클라이언트 앱은 안드로이드, macOS, 윈도우, 리눅스용이 있고 집의 라우터와 짝을 지어 밖에서도 같은 규칙으로 트래픽을 나눈다. README에 따르면 자체 프로그램은 오픈소스가 아닌 비공개 독점 소프트웨어이며, 포함된 제3자 오픈소스 구성 요소만 원래 라이선스를 따른다.",
+    "features": [
+      "sing-box와 mihomo 두 엔진을 내장하고, 웹 화면에서 사전 점검 후 한 번에 전환할 수 있다.",
+      "지연 시간·흔들림·가용률·다운로드 속도로 노드에 점수를 매기고, 자동 선택·장애 조치·부하 분산 그룹을 구성한다.",
+      "도메인·IP·규칙 집합 기준으로 목적지별 트래픽 경로를 나누고, 실제 경로와 규칙상 경로를 비교해 볼 수 있다.",
+      "DNS 처리 방식, FakeIP, DoT·DoH 상위 DNS, 도메인별 DNS 지정 등을 한곳에서 설정한다.",
+      "라우터 설정을 휴대폰·컴퓨터 앱으로 가져와 외부 네트워크에서도 같은 분류 규칙을 적용한다."
+    ],
+    "use_cases": "OpenWrt 라우터나 리눅스 서버에서 프록시 트래픽 분류를 설정 파일 없이 웹 화면으로 관리하고 싶은 사용자가 쓸 수 있다. 다만 핵심 프로그램이 비공개 소스이므로 이 점을 감안하고 사용해야 한다.",
+    "category": "infra",
+    "generated_at": "2026-12-20",
+    "readme_sha": "a5a39921e1d9461998167f03d5ea40760925516e",
+    "readme_truncated": true
+  }
 }

@@ -36,5 +36,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/88717125?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W48",
+  "ko": {
+    "one_liner": "코드와 AI 에이전트 설정에서 보안 취약점과 유출된 비밀 키를 찾아 주는 명령줄 보안 점검 도구",
+    "summary": "safe-anything은 명령 한 줄로 프로젝트 폴더를 검사해 보안 문제를 찾아 주는 Rust 기반 도구다. SQL 주입(SQL injection), 교차 사이트 스크립팅(XSS) 같은 코드 취약점, 코드에 남은 API 키·비밀번호, 모바일·클라우드 설정 실수, 취약한 의존성 버전, 그리고 AI 코딩 에이전트의 위험한 설정까지 함께 점검한다. 각 발견 사항마다 해당 줄, 이유, 고치는 방법을 보여 주며, 모든 규칙에 CWE 번호와 OWASP 분류가 붙어 있다. 설정이나 계정 없이 쓸 수 있고, 의존성 검사 때만 패키지 이름과 버전을 OSV.dev로 보낸다. 모델 컨텍스트 프로토콜(MCP) 서버, Claude Code 플러그인, GitHub Action으로도 제공되며 MIT 라이선스다.",
+    "features": [
+      "JS/TS, 파이썬, Go, 자바, PHP 등 여러 언어 코드에서 SQL 주입, XSS, eval, 약한 암호화 같은 문제를 찾는다.",
+      "AWS·GitHub·OpenAI 등 여러 서비스의 키와 .env 파일 실수를 찾아내고, 출력에서는 값을 가린다.",
+      "Docker, 쿠버네티스, Terraform, GitHub Actions, 안드로이드·iOS 설정의 위험한 옵션을 점검한다.",
+      "여러 형식의 잠금 파일(lockfile)을 읽어 의존성 버전을 OSV.dev 취약점 정보와 대조한다.",
+      "Claude Code·Codex·Cursor 등 에이전트 설정의 권한 우회, 고정되지 않은 MCP 서버, 프롬프트 주입 문구를 찾는다."
+    ],
+    "use_cases": "커밋 전이나 CI 단계에서 코드와 설정의 보안 문제를 자동으로 걸러 내고 싶은 개발자와 팀이 쓸 수 있다. 다른 사람이 만든 에이전트 스킬이나 MCP 서버를 설치하기 전에 점검하는 용도로도 쓸 수 있다.",
+    "category": "security",
+    "generated_at": "2026-12-20",
+    "readme_sha": "4e31cb38bb8651eb0880bb52eb759d7039c21939",
+    "readme_truncated": false
+  }
 }

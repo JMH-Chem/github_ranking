@@ -24,5 +24,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/291897001?v=4",
-  "last_seen": "2026-W49"
+  "last_seen": "2026-W49",
+  "ko": {
+    "one_liner": "아파치 아이스버그 테이블을 실시간으로 조회하는 스파크 커넥트 호환 SQL 서버",
+    "summary": "Lakeserve는 아파치 아이스버그(Apache Iceberg) 테이블을 대상으로 하는 SQL 서버로, 러스트(Rust)로 작성되었다. 서버 없이 명령줄에서 파일을 바로 조회하거나, 노트북에서 명령 하나로 로컬 데이터베이스로 띄우거나, 카탈로그와 객체 저장소 앞에 코디네이터와 워커를 둔 클러스터로 운영할 수 있다. 클라이언트는 아파치 스파크 커넥트(Spark Connect)로 접속하므로 PySpark 같은 스파크 클라이언트를 그대로 쓸 수 있고, HTTP나 PostgreSQL 방식으로도 SQL을 보낼 수 있다. 만든 테이블은 Spark, Trino, DuckDB도 읽을 수 있는 표준 Parquet 기반 아이스버그 테이블이다. 아파치 데이터퓨전(DataFusion)을 바탕으로 하고 Sail에서 갈라져 나왔으며 Apache-2.0 라이선스다.",
+    "features": [
+      "lakeserve local 명령으로 서버 없이 Parquet, CSV, JSON 파일과 URL, 표준 입력을 SQL로 조회한다.",
+      "lakeserve start로 로컬 아이스버그 데이터베이스와 웹 UI, HTTP API를 띄운다.",
+      "스파크 커넥트 호환으로 기존 PySpark 코드가 수정 없이 접속한다.",
+      "AWS Glue, Iceberg REST, 로컬 카탈로그와 S3·로컬 디스크 저장소를 지원한다.",
+      "코디네이터·워커 구성과 워커별 NVMe 블록 캐시로 클러스터 배포를 할 수 있다."
+    ],
+    "use_cases": "아이스버그 기반 데이터 레이크하우스를 쓰는 데이터 엔지니어가 스파크 클라이언트를 그대로 둔 채 가볍게 SQL 분석을 하거나, 로컬 파일을 바로 조회하고 싶을 때 맞다. 구조적 스트리밍과 사용자 정의 함수(UDF)는 아직 지원하지 않는다.",
+    "category": "data",
+    "generated_at": "2026-12-20",
+    "readme_sha": "204f0755ec12022d6126489bdb4c0571ff6df654",
+    "readme_truncated": false
+  }
 }

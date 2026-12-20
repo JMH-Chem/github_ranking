@@ -15,5 +15,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
-  "last_seen": "2026-W47"
+  "last_seen": "2026-W47",
+  "ko": {
+    "one_liner": "딥시크(DeepSeek) API로 브라우저에서 바로 대화하는 정적 채팅 데모 웹 앱",
+    "summary": "chat-demo는 딥시크(DeepSeek) API를 사용하는 채팅 화면을 정적 웹사이트로 만든 데모이다. 별도의 서버(백엔드) 없이 브라우저가 설정된 API 서비스에 직접 연결하므로, 온라인에서 바로 쓰거나 압축 파일을 받아 index.html을 열기만 하면 된다. 여러 대화 관리, 답변 실시간 출력(스트리밍), 깊은 사고, 검색, 링크 읽기, 첨부 파일, 음성 입력과 읽어 주기 기능을 갖췄다. API 키와 대화 기록은 브라우저 안(localStorage, IndexedDB)에만 저장된다. TypeScript로 작성됐고 기본적으로 앤트로픽(Anthropic) 호환 메시지 API 방식으로 deepseek-flash 모델을 호출한다.",
+    "features": [
+      "여러 대화를 만들고 제목 자동 생성, 이름 변경, 삭제, 답변 다시 생성을 지원한다",
+      "실시간 답변, 깊은 사고, 검색, 링크 읽기, 출처 표시 기능이 있다",
+      "파일 첨부, 음성 입력, 답변 읽어 주기를 지원한다",
+      "마크다운, 코드 강조, 수식(KaTeX), 다이어그램(Mermaid)을 표시한다",
+      "대화 기록을 ZIP 파일로 내보내고 가져올 수 있다"
+    ],
+    "use_cases": "딥시크 API 키를 가진 사람이 서버를 세우지 않고 브라우저에서 바로 채팅을 해 보거나, 자체 채팅 화면을 만들 때 참고 예제로 쓰기 좋다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "3b5cb97ba1b0efd0aa93cbc5dc773ff1e25c6b4f",
+    "readme_truncated": false
+  }
 }

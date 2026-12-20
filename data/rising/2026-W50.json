@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "generated_at": "2026-12-20T15:04:54+00:00",
+  "generated_at": "2026-12-20T16:06:34+00:00",
   "categories": [
     {
       "key": "ai-llm",
@@ -43,13 +43,13 @@
           "reason": "최근 7일 ★ 약 +1,905 (추정) · 공개 19일 차"
         },
         {
-          "repo": "microsoft/FreeHand",
-          "score": 6.162,
-          "stars_week": 3017,
+          "repo": "clipy-recorder/clipy",
+          "score": 5.8707,
+          "stars_week": 1173,
           "stars_week_estimated": true,
-          "stars": 11637,
-          "age_days": 27,
-          "reason": "최근 7일 ★ 약 +3,017 (추정) · 공개 27일 차"
+          "stars": 3519,
+          "age_days": 21,
+          "reason": "최근 7일 ★ 약 +1,173 (추정) · 공개 21일 차"
         }
       ]
     },
@@ -85,6 +85,15 @@
           "reason": "최근 7일 ★ 약 +1,690 (추정) · 공개 19일 차"
         },
         {
+          "repo": "xikhar/papercraft",
+          "score": 5.8481,
+          "stars_week": 1409,
+          "stars_week_estimated": true,
+          "stars": 4630,
+          "age_days": 23,
+          "reason": "최근 7일 ★ 약 +1,409 (추정) · 공개 23일 차"
+        },
+        {
           "repo": "adramelech/MyXterm",
           "score": 4.2345,
           "stars_week": 112,
@@ -92,15 +101,6 @@
           "stars": 272,
           "age_days": 17,
           "reason": "최근 7일 ★ 약 +112 (추정) · 공개 17일 차"
-        },
-        {
-          "repo": "githubnext/projections",
-          "score": 4.2332,
-          "stars_week": 287,
-          "stars_week_estimated": true,
-          "stars": 1230,
-          "age_days": 30,
-          "reason": "최근 7일 ★ 약 +287 (추정) · 공개 30일 차"
         }
       ]
     },
@@ -109,22 +109,13 @@
       "name": "웹·프론트엔드",
       "repos": [
         {
-          "repo": "lucasmarkes/hairline",
-          "score": 3.2373,
-          "stars_week": 465,
-          "stars_week_estimated": true,
-          "stars": 4917,
-          "age_days": 74,
-          "reason": "최근 7일 ★ 약 +465 (추정) · 공개 74일 차"
-        },
-        {
-          "repo": "deeplethe/solid-glass",
-          "score": 2.9572,
-          "stars_week": 242,
-          "stars_week_estimated": true,
-          "stars": 2178,
-          "age_days": 63,
-          "reason": "최근 7일 ★ 약 +242 (추정) · 공개 63일 차"
+          "repo": "abhinavxd/libredesk",
+          "score": 3.3072,
+          "stars_week": 1296,
+          "stars_week_estimated": false,
+          "stars": 4667,
+          "age_days": 946,
+          "reason": "이번 주 ★ +1,296 · 전체 스타의 28%가 이번 주 유입 · 2024년 시작"
         },
         {
           "repo": "Caho1/open-claude-ui",
@@ -152,6 +143,15 @@
           "stars": 1371,
           "age_days": 68,
           "reason": "최근 7일 ★ 약 +141 (추정) · 공개 68일 차"
+        },
+        {
+          "repo": "kuratlielia/uiarc",
+          "score": 2.5446,
+          "stars_week": 131,
+          "stars_week_estimated": true,
+          "stars": 1519,
+          "age_days": 81,
+          "reason": "최근 7일 ★ 약 +131 (추정) · 공개 81일 차"
         }
       ]
     },
@@ -159,15 +159,6 @@
       "key": "infra",
       "name": "백엔드·인프라·DevOps",
       "repos": [
-        {
-          "repo": "sudiptacmd/homedroid",
-          "score": 7.5906,
-          "stars_week": 1946,
-          "stars_week_estimated": false,
-          "stars": 3450,
-          "age_days": 75,
-          "reason": "이번 주 ★ +1,946 · 전체 스타의 56%가 이번 주 유입 · 공개 75일 차"
-        },
         {
           "repo": "bookorbit/bookorbit",
           "score": 3.3347,
@@ -225,6 +216,15 @@
           "reason": "최근 7일 ★ 약 +252 (추정) · 공개 9일 차"
         },
         {
+          "repo": "GeorgeXie2333/usque-app",
+          "score": 5.2489,
+          "stars_week": 815,
+          "stars_week_estimated": false,
+          "stars": 1523,
+          "age_days": 137,
+          "reason": "이번 주 ★ +815 · 전체 스타의 54%가 이번 주 유입 · 공개 137일 차"
+        },
+        {
           "repo": "MehaanM/Operation-Phantom32",
           "score": 3.4792,
           "stars_week": 100,
@@ -232,15 +232,6 @@
           "stars": 415,
           "age_days": 29,
           "reason": "최근 7일 ★ 약 +100 (추정) · 공개 29일 차"
-        },
-        {
-          "repo": "open-web-security/open-suite",
-          "score": 3.1843,
-          "stars_week": 333,
-          "stars_week_estimated": true,
-          "stars": 2664,
-          "age_days": 56,
-          "reason": "최근 7일 ★ 약 +333 (추정) · 공개 56일 차"
         }
       ]
     },

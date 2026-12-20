@@ -15,5 +15,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/97800728?v=4",
-  "last_seen": "2026-W44"
+  "last_seen": "2026-W44",
+  "ko": {
+    "one_liner": "AI가 대충 만든 티가 나는 화면을 디자이너가 다듬은 인터페이스로 고쳐 주는 코딩 에이전트용 스킬",
+    "summary": "unslop은 Claude Code, Codex, Google Antigravity에서 쓰는 스킬로, '바이브 코딩'으로 만들어져 AI 냄새가 나는 사용자 인터페이스(UI)를 고유한 개성이 있는 디자인으로 바꾼다. 먼저 보라색 그라데이션, 빛나는 효과, 이모지 라벨, 과장된 문구, 들쭉날쭉한 여백 같은 흔적을 찾아내고, 제품에 맞는 디자인 방향을 정한 뒤 디자이너가 검수하듯 단계별로 화면을 고친다. Next.js, React, Vue, Svelte, Tailwind, 일반 HTML·CSS 등 어떤 기술로 만든 화면에도 쓸 수 있고, 링크만 있는 실제 사이트도 다룰 수 있다. 라이선스는 CC BY 4.0이다.",
+    "features": [
+      "화면에서 AI가 만든 티가 나는 요소를 찾아 위치와 함께 목록으로 보여 준다.",
+      "제품에 맞춰 성격, 강조 색, 대표 디테일 같은 디자인 방향을 먼저 제안한다.",
+      "여백, 색, 아이콘, 문구, 글꼴, 레이아웃, 움직임 순서로 단계별 수정을 한다.",
+      "필요하면 fal, Replicate, OpenAI 이미지 같은 서비스로 이미지를 만들되, 유료 생성 전에는 먼저 묻는다.",
+      "Playwright와 ffmpeg로 화면이 바뀌는 과정을 담은 10초 미만 영상을 만든다."
+    ],
+    "use_cases": "AI 코딩 도구로 대시보드나 랜딩 페이지를 만들었는데 디자인이 어색하고 흔해 보여 다듬고 싶은 개발자나 1인 제작자에게 맞다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "7af55c9c539bf48e4b89f1cbf1ec7c28aa058c26",
+    "readme_truncated": false
+  }
 }

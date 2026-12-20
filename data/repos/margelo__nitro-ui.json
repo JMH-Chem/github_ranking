@@ -1,0 +1,44 @@
+{
+  "repo": "margelo/nitro-ui",
+  "first_seen": "2026-W50",
+  "url": "https://github.com/margelo/nitro-ui",
+  "description": "Build native iOS and Android apps with React and TypeScript.",
+  "homepage": "https://nitro-ui.com",
+  "language": "TypeScript",
+  "topics": [
+    "android",
+    "ios",
+    "mobile",
+    "native",
+    "nitro",
+    "react",
+    "ui",
+    "web"
+  ],
+  "license": "MIT",
+  "stars": 1832,
+  "forks": 76,
+  "open_issues": 570,
+  "created_at": "2026-09-16T18:33:39Z",
+  "pushed_at": "2026-12-14T13:46:00Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/91980534?v=4",
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "React와 TypeScript로 네이티브 iOS·안드로이드 앱을 만드는 프레임워크",
+    "summary": "NitroUI는 React와 TypeScript로 코드를 짜서 iOS와 안드로이드용 네이티브 앱을 만드는 도구다. 화면을 웹뷰가 아닌 실제 UIKit과 안드로이드 뷰로 메인 스레드에서 동기적으로 그린다. Nitro가 TypeScript 명세에서 만들어 주는 타입 바인딩으로 Swift와 Kotlin 코드를 호출할 수 있다. 레이아웃 엔진은 기본으로 Lynx Starlight를 쓰고 Yoga를 고를 수도 있으며, 핵심 패키지는 Static Hermes 단위로 미리 컴파일한다. Margelo가 만들었고 MIT 라이선스다.",
+    "features": [
+      "React 컴포넌트를 실제 UIKit·안드로이드 네이티브 뷰로 그린다.",
+      "TypeScript 명세에서 만든 타입 바인딩으로 Swift와 Kotlin을 호출한다.",
+      "Lynx Starlight 또는 Yoga 레이아웃 엔진을 쓴다.",
+      "create-nitro-ui 명령으로 새 프로젝트를 바로 만들 수 있다.",
+      "React Native나 Expo에서 옮겨 올 때 쓰는 코딩 에이전트용 마이그레이션 스킬을 제공한다."
+    ],
+    "use_cases": "React에 익숙한 개발자가 iOS와 안드로이드 네이티브 앱을 만들고 싶을 때, 또는 React Native·Expo 앱을 다른 방식으로 옮겨 보고 싶을 때 쓸 수 있다. iOS 빌드에는 애플 실리콘 맥과 Xcode가 필요하다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "e657a848733b6958579aed6e3d92875472240739",
+    "readme_truncated": false
+  }
+}

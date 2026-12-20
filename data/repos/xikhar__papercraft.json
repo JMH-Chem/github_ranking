@@ -1,0 +1,35 @@
+{
+  "repo": "xikhar/papercraft",
+  "first_seen": "2026-W51",
+  "url": "https://github.com/xikhar/papercraft",
+  "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+  "homepage": null,
+  "language": "JavaScript",
+  "topics": [],
+  "license": "MIT",
+  "stars": 4630,
+  "forks": 448,
+  "open_issues": 9,
+  "created_at": "2026-11-21T00:29:56Z",
+  "pushed_at": "2026-11-28T00:04:30Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/215908419?v=4",
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "팝업북 종이 공예 스타일로 게임·웹 페이지·애니메이션을 만들게 돕는 AI 에이전트 스킬",
+    "summary": "papercraft는 코딩 에이전트가 게임, 인터랙티브 장면, 웹 페이지, 애니메이션, 영상을 '팝업북 종이 공예' 스타일로 만들도록 가르치는 에이전트 스킬(Agent Skills)이다. 인쇄된 두꺼운 종이 조각이 접힌 선을 따라 일어서고, 부드러운 그림자와 틸트시프트 렌즈 효과로 종이 모형을 찍은 사진처럼 보이게 하는 방법과 수치를 담고 있다. three.js 3D 템플릿과 Canvas 2D 템플릿, 종이 재질·경첩·움직임·종이 소리·음악을 만드는 자바스크립트 라이브러리, 영상 렌더링과 검토용 파이썬 스크립트가 들어 있다. 같은 장면을 16:9 영상, 세로 릴스, 정사각형 게시물, 4K 등 여러 화면 비율로 뽑을 수 있다. MIT 라이선스다.",
+    "features": [
+      "Claude Code, Codex, Cursor 등 에이전트 스킬을 지원하는 도구에 설치해 말로 종이 공예 장면을 요청한다.",
+      "경첩, 접힌 상자, 겹친 판 등 종이 구조 유형과 three.js·Canvas 2D 템플릿을 제공한다.",
+      "종이 소리 효과와 피아노풍 음악을 코드로 만들어 낸다.",
+      "capture.py로 정지 이미지와 소리가 있는 MP4 영상을 여러 규격으로 렌더링한다.",
+      "오프라인으로 볼 수 있는 예제 갤러리와 영상 검토 스크립트를 포함한다."
+    ],
+    "use_cases": "AI 코딩 에이전트로 팝업북 같은 느낌의 랜딩 페이지, 작은 3D 디오라마 게임, 짧은 소셜 미디어용 애니메이션을 만들고 싶은 개발자나 디자이너에게 맞다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "fbbd9f46ec6eec29f9fcdefe6cbee727e1ce4849",
+    "readme_truncated": false
+  }
+}

@@ -15,5 +15,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
-  "last_seen": "2026-W44"
+  "last_seen": "2026-W44",
+  "ko": {
+    "one_liner": "GitHub 저장소 하나를 맡아 요청받은 작업을 스스로 처리하는 DeepSeek Harness용 코딩 에이전트 연구 시제품",
+    "summary": "dsh-superagent는 GitHub 저장소 하나를 담당하는 능동형 코딩 에이전트로, DeepSeek Harness(DSH)용 번들로 제공된다. GitHub와 선택적으로 Feishu(메신저)를 지켜보다가 허용된 사람이 일을 요청하면 작업 항목을 만들고, 자기만의 에이전트 세션과 폴더에서 일한 뒤 원래 대화에 풀 리퀘스트 등으로 답한다. 사람의 주의를 최대한 덜 빼앗는 것을 원칙으로 삼아, 요청이 있거나 팀이 정한 규칙이 허용할 때만 움직이고 사람이 확인해야 할 일은 웹 패널에 모아 보여 준다. README는 이것이 공식 제품이 아닌 참고용 연구 코드이며 버그가 있을 수 있다고 밝힌다. TypeScript로 작성되었고 MIT 라이선스다.",
+    "features": [
+      "GitHub와 Feishu(선택)에서 들어온 요청을 받아 작업 항목으로 만든다.",
+      "작업마다 별도의 에이전트 세션과 작업 폴더에서 처리하고 풀 리퀘스트 등으로 결과를 돌려준다.",
+      "요청받았거나 팀이 정한 규칙이 허용할 때만 행동하도록 권한을 관리한다.",
+      "사람의 확인이 필요한 일을 웹 패널에 모아 보여 준다."
+    ],
+    "use_cases": "팀 저장소에서 이슈 처리나 코드 수정 같은 일을 에이전트에게 맡기는 방식을 연구하거나 실험해 보고 싶은 개발팀에게 맞다. 실제 운영에 쓰기 전에 직접 검토하고 손봐야 한다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "39e1c4af122f11dd72ac0d2b34b79d6f8ae259ea",
+    "readme_truncated": false
+  }
 }

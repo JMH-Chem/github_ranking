@@ -25,5 +25,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/154368590?v=4",
-  "last_seen": "2026-W43"
+  "last_seen": "2026-W43",
+  "ko": {
+    "one_liner": "마이크로소프트 패브릭(Microsoft Fabric)을 내 스파크 서버로 확장하거나 단독으로 쓰는 오픈소스 레이크하우스 플랫폼",
+    "summary": "Open Lakehouse Compute Fabric(OLCF)은 노트북, SQL, 파이프라인, 대시보드를 갖춘 오픈소스 레이크하우스(lakehouse) 플랫폼이다. 노트북 한 대부터 여러 사내 서버, 클라우드 가상 머신, 쿠버네티스까지 묶어 아파치 스파크(Apache Spark) 클러스터를 구성하고, 마이크로소프트 패브릭(Microsoft Fabric) 노트북에서 olcf.run_remote()를 호출하면 무거운 계산을 자기 하드웨어의 스파크에서 실행해 OneLake에 직접 읽고 쓴다. 'OLCF Intelligence' 모듈은 어떤 데이터가 있고 어디서 왔으며 무엇이 의존하는지를 코드 실행 없이 분석해 계보(lineage), 용어집, 거버넌스 정보로 보여 준다. AI 에이전트가 카탈로그를 둘러보고 읽기 전용 SQL을 실행할 수 있는 모델 컨텍스트 프로토콜(MCP) 엔드포인트도 있다. 파이썬(Python) 패키지로 배포되며 마이크로소프트와 관계가 없고, 현재 0.1.0 베타 단계로 신뢰할 수 있는 환경에서 평가용으로 쓰라고 밝힌다.",
+    "features": [
+      "웹 콘솔, REST API, CLI, 파이썬 SDK로 작업 공간, 레이크하우스, SQL, 노트북, 파이프라인을 관리한다.",
+      "여러 대의 머신을 등록해 스파크 클러스터를 만들고 서명된 스파크 런타임을 나란히 설치한다.",
+      "패브릭 노트북을 자기 스파크에서 실행하고 결과와 로그를 패브릭으로 돌려준다.",
+      "SQL, 파이스파크(PySpark), 파워 BI 등을 분석해 테이블·컬럼 단위 데이터 계보를 신뢰도와 함께 보여 준다.",
+      "AI 에이전트용 MCP 엔드포인트를 읽기 전용 기본값과 호출별 권한 검사로 제공한다."
+    ],
+    "use_cases": "마이크로소프트 패브릭의 무거운 계산을 자기 서버에서 돌리거나, 패브릭 없이 사내 장비로 레이크하우스와 데이터 계보 관리를 시험해 보고 싶은 데이터 엔지니어에게 맞다.",
+    "category": "data",
+    "generated_at": "2026-12-20",
+    "readme_sha": "dac7cbd97ecdee6a5f34529feb746d362f7a73a3",
+    "readme_truncated": true
+  }
 }

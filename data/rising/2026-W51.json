@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "generated_at": "2026-12-20T15:40:05+00:00",
+  "generated_at": "2026-12-20T16:06:34+00:00",
   "categories": [
     {
       "key": "ai-llm",
@@ -34,22 +34,22 @@
           "reason": "최근 7일 ★ 약 +4,827 (추정) · 공개 9일 차"
         },
         {
-          "repo": "clipy-recorder/clipy",
-          "score": 5.4051,
-          "stars_week": 1127,
+          "repo": "codeWithNitish01/OpenUltron",
+          "score": 5.3561,
+          "stars_week": 697,
           "stars_week_estimated": true,
-          "stars": 4347,
-          "age_days": 27,
-          "reason": "최근 7일 ★ 약 +1,127 (추정) · 공개 27일 차"
+          "stars": 2191,
+          "age_days": 22,
+          "reason": "최근 7일 ★ 약 +697 (추정) · 공개 22일 차"
         },
         {
-          "repo": "heygen-com/hyperframes",
-          "score": 4.711,
-          "stars_week": 11687,
-          "stars_week_estimated": false,
-          "stars": 110861,
-          "age_days": 285,
-          "reason": "이번 주 ★ +11,687 · 2026년 시작"
+          "repo": "ccch1mneyyy/dsh-Go",
+          "score": 4.9485,
+          "stars_week": 8355,
+          "stars_week_estimated": true,
+          "stars": 66840,
+          "age_days": 56,
+          "reason": "최근 7일 ★ 약 +8,355 (추정) · 공개 56일 차"
         }
       ]
     },
@@ -159,6 +159,15 @@
       "key": "infra",
       "name": "백엔드·인프라·DevOps",
       "repos": [
+        {
+          "repo": "libracoder/kiri",
+          "score": 4.4726,
+          "stars_week": 2758,
+          "stars_week_estimated": true,
+          "stars": 18516,
+          "age_days": 47,
+          "reason": "최근 7일 ★ 약 +2,758 (추정) · 공개 47일 차"
+        },
         {
           "repo": "HolyArrs/HolyArrs",
           "score": 3.7856,

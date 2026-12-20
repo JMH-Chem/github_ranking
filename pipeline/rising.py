@@ -255,12 +255,17 @@ def finalize(week: str) -> dict:
     if snap is None:
         raise SystemExit(f"no snapshot for {week}")
 
-    # Summarized repos first (they show a Korean description), then by score.
+    # Once any candidate has a Korean summary, recommend only summarized repos
+    # (a category may end up short); before summaries exist, rank everyone.
     rows = []
     for c in eligible(snap["candidates"], week):
         ko = (store.load_repo(c["repo"]) or {}).get("ko")
+        if ko and not ko.get("readme_sha"):
+            continue  # no README: nothing to vouch for it, and a common sign of a lure repo
         rows.append((bool(ko), c["score"], ko["category"] if ko else c["guess_category"], c))
-    rows.sort(key=lambda t: (t[0], t[1]), reverse=True)
+    if any(has_ko for has_ko, *_ in rows):
+        rows = [r for r in rows if r[0]]
+    rows.sort(key=lambda t: t[1], reverse=True)
 
     by_cat: dict[str, list[dict]] = {k: [] for k in config.CATEGORY_KEYS}
     owners = set()

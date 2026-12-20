@@ -34,5 +34,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/218007078?v=4",
-  "last_seen": "2026-W43"
+  "last_seen": "2026-W43",
+  "ko": {
+    "one_liner": "여러 소셜 미디어 플랫폼의 게시·조회 작업을 한 가지 방식으로 처리하는 TypeScript SDK",
+    "summary": "Social SDK는 앱에 소셜 기능을 붙이려는 1인 창업자와 작은 팀을 위한 오픈소스 TypeScript 개발 도구 모음(SDK)이다. X, Threads, Bluesky, YouTube, TikTok, Instagram, LinkedIn, Facebook 페이지, Pinterest에 글을 올리고, 지원되는 범위에서 분석 데이터와 댓글을 읽어 오는 작업을 타입이 지정된 하나의 인터페이스로 처리한다. 각 플랫폼에 직접 연결하는 어댑터를 쓰거나 Zernio, Post for Me, PostFast, Postiz, Buffer 같은 관리형 백엔드를 거칠 수 있으며, 어느 쪽이든 같은 코드 형태로 쓴다. 서버 쪽 코드에서 Node.js 22.12 이상이나 Bun으로 실행하며 MIT 라이선스다.",
+    "features": [
+      "9개 소셜 플랫폼용 직접 연결 어댑터와 5개 관리형 백엔드 어댑터를 제공한다.",
+      "플랫폼마다 지원하는 기능을 타입이 지정된 기능 목록(capability manifest)으로 확인할 수 있다.",
+      "게시 대상마다 완료, 처리 중, 불확실, 실패 상태를 따로 돌려줘 결과를 분명하게 알 수 있다.",
+      "실제 플랫폼을 호출하지 않는 모의(mock) 백엔드로 인증 정보 없이 로컬 개발과 테스트를 할 수 있다.",
+      "소셜 플랫폼에 접속하지 않고 어댑터 목록, 기능 확인, 진단, 요청 검증을 하는 CLI를 제공한다."
+    ],
+    "use_cases": "자신의 서비스에서 여러 소셜 미디어에 글을 올리거나 분석 데이터를 가져오는 기능을 만들려는 개발자에게 맞다. 플랫폼별 API를 하나씩 따로 다루기 부담스러운 작은 팀이 쓰기 좋다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "e6e8471e3d55274f11c1fc3b8352883b4c4b7699",
+    "readme_truncated": false
+  }
 }

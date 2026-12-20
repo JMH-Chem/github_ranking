@@ -24,5 +24,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/58467105?v=4",
-  "last_seen": "2026-W47"
+  "last_seen": "2026-W47",
+  "ko": {
+    "one_liner": "리눅스에서 와이파이 네트워크의 보안을 점검하는 그래픽 화면 기반 도구",
+    "summary": "Airgorah는 와이파이(WiFi) 네트워크의 보안을 점검하는 리눅스용 프로그램이다. 주변 와이파이 신호를 수집하고, 공유기(액세스 포인트)에 연결된 기기를 찾고, 강제 연결 해제(deauthentication) 공격, 인증 과정 데이터(핸드셰이크, PMKID) 수집, 비밀번호 해독 시도까지 그래픽 화면에서 할 수 있다. 자신이 소유한 네트워크의 취약점을 시험하는 용도로 만들어졌으며, 남의 네트워크를 공격하는 것은 대부분의 나라에서 불법이라고 README가 밝힌다. Rust와 GTK4로 작성됐고, 모니터 모드와 패킷 주입을 지원하는 무선 랜카드가 필요하다.",
+    "features": [
+      "주변 와이파이 트래픽을 수집하고 연결된 기기를 찾는다",
+      "연결 해제(deauthentication) 공격을 수행할 수 있다",
+      "핸드셰이크와 PMKID를 수집해 비밀번호 해독을 시도한다",
+      "그래픽 화면은 일반 사용자 권한으로 돌고, 필요한 작업만 polkit으로 권한을 얻는다"
+    ],
+    "use_cases": "자기 집이나 회사의 와이파이가 얼마나 안전한지 직접 시험해 보려는 보안 담당자나 학습자가 리눅스에서 쓸 수 있다.",
+    "category": "security",
+    "generated_at": "2026-12-20",
+    "readme_sha": "67ed58ab731bc5e2f73b84039773d78adb1accd7",
+    "readme_truncated": false
+  }
 }

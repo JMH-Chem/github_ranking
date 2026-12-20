@@ -23,5 +23,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/89396036?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W48",
+  "ko": {
+    "one_liner": "SSH로 접속한 리눅스 서버를 데스크톱 운영체제처럼 다루게 해 주는 서버 관리 앱",
+    "summary": "Davish는 리눅스 서버를 운영체제의 바탕화면처럼 보여 주는 데스크톱용 SSH 클라이언트다. 터미널, 파일, systemd 서비스, Docker, 로그, cron, nginx, 포트, 디스크, 로그인 보안, SSH 키, 패키지, git 관리를 한 화면의 여러 창으로 제공한다. 서버에는 SSH 서버와 SFTP만 있으면 되고 따로 설치하는 프로그램이나 열어야 할 새 포트가 없다. 서비스 중지나 파일 삭제처럼 되돌리기 어려운 작업은 실행 전에 정확한 명령을 보여 주며, 비밀번호는 운영체제 키체인에만 저장한다. Go와 Wails, Svelte로 만들어졌고 macOS·윈도우·리눅스를 지원하며 GPL-3.0 라이선스다.",
+    "features": [
+      "터미널, 파일 탐색기형 SFTP, 코드 편집기, 실시간 로그와 시스템 모니터를 창 형태로 제공한다.",
+      "systemd 서비스, Docker 컨테이너, cron, nginx, 데이터베이스, Ollama 모델을 화면에서 관리한다.",
+      "위험한 작업은 실행할 명령을 먼저 보여 주고, 실행한 모든 명령을 기록해 셸 스크립트로 내보낸다.",
+      "여러 서버를 작업 공간으로 나눠 오가고, 서버 사이에 파일을 끌어다 복사할 수 있다.",
+      "~/.ssh/config와 Ansible 인벤토리를 불러오고, 배스천(점프) 서버를 거쳐 접속할 수 있다."
+    ],
+    "use_cases": "여러 대의 리눅스 서버를 관리하지만 매번 터미널 명령을 입력하기보다 그래픽 화면으로 상태를 확인하고 작업하고 싶은 개발자나 운영자가 쓸 수 있다. 서버에 웹 관리 패널을 따로 설치하고 싶지 않을 때 알맞다.",
+    "category": "infra",
+    "generated_at": "2026-12-20",
+    "readme_sha": "3d4c8e8ecbd1c2b92ed798c79ddffb809e430081",
+    "readme_truncated": false
+  }
 }

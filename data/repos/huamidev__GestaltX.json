@@ -15,5 +15,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/354314991?v=4",
-  "last_seen": "2026-W46"
+  "last_seen": "2026-W46",
+  "ko": {
+    "one_liner": "iOS 27 기기의 MobileGestalt 설정값을 바꾸고 백업하는 아이폰·아이패드용 편집 앱",
+    "summary": "GestaltX는 아이폰과 아이패드의 기기 기능 정보를 담은 MobileGestalt 설정 파일을 읽고 고치는 앱이다. 다이내믹 아일랜드, 상시 표시형 디스플레이(AOD), 충전 한도 같은 기능 플래그와 지역 코드를 미리 만든 설정(프리셋)으로 바꿀 수 있고, 지역 코드를 바꿔 애플 인텔리전스(Apple Intelligence) 활성화를 시도하는 옵션도 있다. 쓰기 전에 자동으로 백업하고 원래 값을 기록해 두어 프리셋별로 되돌릴 수 있다. iOS·iPadOS 27.0부터 27.3 베타 1까지 지원하며 worse_query라는 취약점 기반 도구에 의존하고, Swift로 작성됐다. README는 보안 연구와 교육 목적으로 본인 소유 기기에만 쓰라고 안내하며, 실제 효과는 기기와 OS에 따라 다르다고 밝힌다.",
+    "features": [
+      "디스플레이, 기기, 아이패드, 인텔리전스 관련 기능 플래그를 프리셋으로 바꾼다",
+      "지역 코드와 판매 지역을 따로 설정할 수 있다",
+      "CacheExtra 항목을 직접 검색, 추가, 수정, 삭제하는 편집기를 제공한다",
+      "쓰기 전 자동 백업과 원래 값 기록으로 변경을 되돌릴 수 있다",
+      "이전 하드웨어 위장으로 망가진 Face ID와 받아쓰기 복구를 돕는다"
+    ],
+    "use_cases": "iOS 27 기기의 숨은 기능 설정을 직접 실험해 보려는 사용자가 본인 기기에서 백업을 해 둔 뒤 쓸 수 있다. 시스템이 불안정해질 수 있어 주의가 필요하다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "d8f58267893c4d726144f38f4927fa4bdd02542d",
+    "readme_truncated": false
+  }
 }

@@ -28,13 +28,29 @@
     "zugferd"
   ],
   "license": "AGPL-3.0",
-  "stars": 860,
-  "forks": 111,
-  "open_issues": 308,
+  "stars": 788,
+  "forks": 95,
+  "open_issues": 261,
   "created_at": "2026-10-02T00:15:12Z",
-  "pushed_at": "2026-11-30T08:04:50Z",
+  "pushed_at": "2026-11-23T07:26:34Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/357039251?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W47",
+  "ko": {
+    "one_liner": "독일 프리랜서와 소규모 기업을 위한 셀프호스팅 오픈소스 회계 웹 앱",
+    "summary": "Haben은 독일의 프리랜서, 자영업자, 소규모 사업자, 소규모 유한회사(GmbH, UG)를 위한 오픈소스 회계 소프트웨어로, 자기 서버에 직접 설치해 쓴다. 전자 세금계산서(ZUGFeRD, XRechnung) 발행, 영수증 관리, 은행 거래 대조, 간이 손익계산(EÜR)이나 대차대조표 작성, 독일 국세청 전자신고 시스템(ELSTER)으로의 세금 신고까지 한곳에서 처리한다. 독일 전자 장부 규정(GoBD)에 맞춰 기록 확정, 변경 기록(감사 로그), 취소 전표를 통한 정정만 허용하는 구조로 만들어졌고, 세무사용 DATEV 내보내기를 지원한다. Lexware Office, sevDesk 같은 구독형 클라우드 회계 서비스의 대안을 표방하며 기존 서비스에서 데이터를 옮겨오는 기능도 있다. TypeScript와 PostgreSQL 기반이고 도커(Docker) 이미지로 배포되며, 아직 베타 단계이고 앱과 문서는 독일어로 되어 있다.",
+    "features": [
+      "전자 세금계산서(ZUGFeRD, XRechnung) 발행, 견적서, 독촉장 관리를 지원한다",
+      "은행 계좌를 자동으로 불러오거나 파일로 가져와 거래를 대조한다",
+      "부가세 예정신고와 연간 세금 신고서를 ELSTER로 제출한다",
+      "복식부기(SKR03/SKR04), 급여 계산, DATEV 내보내기를 제공한다",
+      "Lexware Office, sevDesk 등 다른 회계 서비스에서 데이터를 옮겨온다"
+    ],
+    "use_cases": "독일에서 사업을 하는 프리랜서나 소규모 회사가 구독형 클라우드 서비스 없이 자기 서버에서 장부와 세금 신고를 직접 관리하고 싶을 때 쓸 수 있다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "ae6fd98946941f2b571fb7837e97411b8e13732f",
+    "readme_truncated": true
+  }
 }

@@ -1,0 +1,46 @@
+{
+  "repo": "horizon-rust/horizon",
+  "first_seen": "2026-W51",
+  "url": "https://github.com/horizon-rust/horizon",
+  "description": "Minecraft 26.3 rewritten in Rust.",
+  "homepage": "https://playhorizon.dev",
+  "language": "Rust",
+  "topics": [
+    "game-engine",
+    "gamedev",
+    "linux",
+    "minecraft",
+    "minecraft-java",
+    "reimplementation",
+    "rust",
+    "voxel",
+    "vulkan",
+    "wgpu"
+  ],
+  "license": null,
+  "stars": 15413,
+  "forks": 2596,
+  "open_issues": 844,
+  "created_at": "2026-10-03T17:08:48Z",
+  "pushed_at": "2026-12-20T15:15:08Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/349008135?v=4",
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "마인크래프트 자바 에디션을 러스트로 처음부터 다시 만든 게임 클라이언트와 서버",
+    "summary": "Horizon은 마인크래프트 자바 에디션(Minecraft: Java Edition)을 러스트(Rust) 언어로 처음부터 다시 구현한 프로젝트다. 서바이벌, 크리에이티브, 하드코어 모드와 기존 세계 저장 파일을 그대로 쓸 수 있고, 일반 자바 서버와 Horizon 서버, LAN에서 멀티플레이를 할 수 있다. 마인크래프트 파일을 함께 배포하지 않기 때문에 직접 구매한 자바 에디션이 있어야 하며, 설치된 게임에서 필요한 파일을 만들어 쓴다. 자체 모드 시스템과 셰이더 팩, 최대 1,024청크 시야, HDR, 컨트롤러 지원을 제공하고 별도의 전용 서버 소프트웨어도 포함한다. 윈도우, macOS, 리눅스에서 동작하며 LGPL 3.0 이상 라이선스이고 마인크래프트 공식 제품이 아니다.",
+    "features": [
+      "기존 마인크래프트 세계 저장 파일을 그대로 열어 바닐라 방식으로 플레이한다.",
+      "일반 서버, Horizon 서버, LAN, 초대 코드로 멀티플레이를 지원한다.",
+      "자체 모드 시스템으로 줌, 미니맵 같은 모드와 셰이더 팩을 쓸 수 있다.",
+      "먼 시야 거리, HDR, 컨트롤러, 그래픽 프리셋, 동적 조명 같은 추가 기능이 있다.",
+      "러스트로 만든 전용 서버 소프트웨어를 함께 제공한다."
+    ],
+    "use_cases": "마인크래프트 자바 에디션을 이미 가진 사용자가 다른 구현으로 게임을 해 보거나 서버를 운영하고 싶을 때 쓸 수 있다. 공식 배포처는 playhorizon.dev와 이 저장소의 릴리스뿐이라고 안내한다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "139b99e1a9b5b11201ecab806bcb348cb822667e",
+    "readme_truncated": false
+  }
+}

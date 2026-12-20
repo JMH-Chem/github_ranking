@@ -15,5 +15,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/364642596?v=4",
-  "last_seen": "2026-W49"
+  "last_seen": "2026-W49",
+  "ko": {
+    "one_liner": "엔비디아 GPU용 독점 커널 드라이버를 대체하려는 러스트 기반 오픈소스 리눅스 드라이버",
+    "summary": "nvdriver(nvidia_rs.ko)는 엔비디아(NVIDIA) GPU를 위한 리눅스 커널 드라이버로, 엔비디아 코드를 참고하지 않고 새로 작성한(클린룸) 러스트(Rust) 구현이다. 목표는 엔비디아의 독점 커널 드라이버를 그대로 대체해 하드웨어 지원, CUDA 연산, Vulkan·OpenGL 3D 그래픽, Wayland·X11 화면 출력까지 제공하는 것이다. 엔비디아의 사용자 공간 라이브러리(libcuda, nvidia-smi, NVENC/NVDEC 등)와 PyTorch, llama.cpp를 수정 없이 쓸 수 있으며, Maxwell부터 Blackwell, Rubin까지 한 코드베이스로 지원한다고 밝힌다. 독점 드라이버의 소프트웨어 제한으로 설명하는 NVENC 동시 세션 수 제한 등을 풀고, 메모리 클럭 조정과 GPU별 자동 튜닝 도구도 제공한다. README에는 Tesla V100, RTX 4060 등에서 독점 드라이버와 비교한 측정 결과가 실려 있다.",
+    "features": [
+      "수정하지 않은 엔비디아 사용자 공간 라이브러리, CUDA, PyTorch, llama.cpp와 함께 동작한다.",
+      "Maxwell부터 Blackwell, Rubin까지 여러 세대 GPU와 x86_64·ARM64를 지원한다.",
+      "NVENC 동시 세션 제한 해제, P2P, ECC 전환 등 독점 드라이버의 소프트웨어 제한을 푼다.",
+      "nvidia-smi와 리눅스 hwmon으로 온도, 전력, 클럭 같은 센서 정보를 제공한다.",
+      "nvdriver-tune 도구로 GPU마다 클럭을 자동 보정하고, 일부 카드에서 Wayland 데스크톱 출력도 지원한다."
+    ],
+    "use_cases": "리눅스에서 엔비디아 GPU로 AI 학습·추론이나 영상 인코딩을 하면서 독점 드라이버의 제한 없이 오픈소스 드라이버를 시험해 보고 싶은 개발자나 연구자에게 맞다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "ac1a0bae45f8cfe92d05994e57317857a45c5e39",
+    "readme_truncated": true
+  }
 }

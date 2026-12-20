@@ -21,5 +21,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/311157577?v=4",
-  "last_seen": "2026-W46"
+  "last_seen": "2026-W46",
+  "ko": {
+    "one_liner": "자체 엔비디아 GPU 서버 위에서 쿠버네티스 클러스터를 만들어 운영하는 관리 플랫폼",
+    "summary": "NVKE(NVIDIA Kubernetes Engine)는 자체 보유한 엔비디아(NVIDIA) GPU 장비 위에서 관리형 쿠버네티스(Kubernetes) 서비스를 운영할 수 있게 해 주는 관리 플레인(management plane)이다. 플랫폼 팀이 NVKE를 설치하면 고객마다 컨트롤 플레인, etcd, 노드 풀을 따로 가진 독립된 워크로드 클러스터를 만들고, 노드 풀 확장·삭제, 쿠버네티스 업그레이드, 노드 교체 같은 생애 주기를 관리할 수 있다. 노드는 TPM과 SPIFFE/SPIRE로 신원을 증명한 뒤에 클러스터에 합류한다. Go로 작성됐고 Apache 2.0 라이선스이며, 현재 미리보기(preview) 단계라 운영 환경 사용은 권장하지 않는다고 밝힌다. 실제 설치에는 NVIDIA Infra Controller(NICo)가 필요하지만, GPU 없이 시험해 볼 수 있는 로컬 빠른 시작 방법도 있다.",
+    "features": [
+      "고객마다 독립된 쿠버네티스 워크로드 클러스터를 만든다",
+      "노드 풀 생성·확장·삭제, 쿠버네티스 업그레이드, 노드 교체를 관리한다",
+      "TPM과 SPIFFE/SPIRE로 노드 신원을 확인한 뒤 합류시킨다",
+      "클러스터별 etcd 데이터 암호화를 지원한다",
+      "GPU 장비 없이 가상 머신으로 시험해 보는 로컬 빠른 시작을 제공한다"
+    ],
+    "use_cases": "자체 GPU 서버를 가진 기업이나 클라우드 사업자의 플랫폼 팀이 사내외 고객에게 쿠버네티스 클러스터를 서비스 형태로 제공하려 할 때 평가해 볼 수 있다.",
+    "category": "infra",
+    "generated_at": "2026-12-20",
+    "readme_sha": "68f7d1ee8efd1deb4ffb89ca9a0299268fe95628",
+    "readme_truncated": false
+  }
 }

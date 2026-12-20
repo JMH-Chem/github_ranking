@@ -1,0 +1,53 @@
+{
+  "repo": "codeWithNitish01/OpenUltron",
+  "first_seen": "2026-W51",
+  "url": "https://github.com/codeWithNitish01/OpenUltron",
+  "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
+  "homepage": null,
+  "language": "Python",
+  "topics": [
+    "ai-assistant",
+    "jarvis",
+    "llm",
+    "local-first",
+    "nemotron",
+    "ollama",
+    "openjarvis",
+    "openrouter",
+    "privacy",
+    "python",
+    "react",
+    "speech-recognition",
+    "ultron",
+    "voice-assistant",
+    "wake-word",
+    "whisper",
+    "windows"
+  ],
+  "license": "Apache-2.0",
+  "stars": 2191,
+  "forks": 351,
+  "open_issues": 34,
+  "created_at": "2026-11-28T06:10:41Z",
+  "pushed_at": "2026-12-20T11:12:41Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/268613056?v=4",
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "윈도우 PC에서 음성으로 대화하고 화면 조작까지 맡길 수 있는 무료 AI 비서",
+    "summary": "OpenUltron은 \"Ultron\"이라고 부르면 깨어나 음성으로 대답하는 윈도우용 AI 음성 비서다. 날씨, 일정, 알림, 지메일 읽기·초안 작성, 웹 검색 같은 일을 음성으로 처리하고, '파일럿 모드(Pilot)'에서는 화면의 버튼 이름을 읽어 AI가 직접 마우스를 움직여 앱이나 웹사이트를 조작한다. 목소리 인식(Voice ID)으로 등록한 사용자의 목소리에만 반응하고, 삭제·전송·구매·설치 전에는 확인을 받으며 비밀번호나 카드 번호는 입력하지 않는다. 기본 두뇌로 엔비디아 네모트론(NVIDIA Nemotron)과 오픈라우터(OpenRouter)의 무료 모델을 쓰고, 인터넷이 없으면 내 PC의 올라마(Ollama) 로컬 모델로 넘어간다. 스탠퍼드의 OpenJarvis를 바탕으로 Python과 React로 만들었고 Apache 2.0 라이선스다.",
+    "features": [
+      "오프라인 호출어 인식과 오프라인 음성 인식(STT)으로 손을 쓰지 않고 말로 명령한다.",
+      "파일럿 모드에서 AI가 윈도우 앱과 웹사이트의 버튼을 찾아 대신 클릭하고 입력한다.",
+      "목소리 인식으로 TV 소리나 다른 사람의 목소리에는 반응하지 않는다.",
+      "무료 클라우드 모델을 기본으로 쓰고, Gemini·OpenAI·Claude 등 다른 서비스 키나 로컬 Ollama 모델로 바꿀 수 있다.",
+      "날씨, 알림, 구글 캘린더, 지메일, 화면 설명, 텔레그램 연동 같은 도구를 갖추고 있다."
+    ],
+    "use_cases": "윈도우 10/11 PC를 말로 다루고 싶거나, 유료 구독 없이 음성 비서와 컴퓨터 조작 AI를 써 보고 싶은 사람에게 맞다. 파일럿 모드는 실제 버튼을 누르므로 처음 몇 번은 지켜보며 쓰는 것이 좋다고 안내한다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "c4b5b3d4fe7c26c12289e1f8aaf72d874c7b2260",
+    "readme_truncated": true
+  }
+}

@@ -36,5 +36,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/88974174?v=4",
-  "last_seen": "2026-W47"
+  "last_seen": "2026-W47",
+  "ko": {
+    "one_liner": "윈도우용 위챗 4.x 대화 기록을 읽어 백업하고 내보내는 데스크톱 도구",
+    "summary": "Moect는 컴퓨터에서 위챗(WeChat) 대화 기록을 읽고 정리해 내보내는 데스크톱 도구다. 친구·단체 대화, 모멘트(朋友圈), 이모티콘, 위챗 즐겨찾기를 프로필 사진, 이미지, 동영상, 음성, 파일과 함께 내 컴퓨터에 보관할 수 있고, 내보낸 HTML은 인터넷 없이 읽고 검색하며 기간별로 걸러 볼 수 있다. HTML, JSON, CSV, Markdown, Excel, SQLite 등 여러 형식과 일괄 작업, ZIP·AES-256 암호화 압축을 지원한다. 대화 데이터 해석은 모두 내 컴퓨터에서 이뤄지며, Python과 React/TypeScript로 만들어졌고 GPL-3.0 라이선스다. 윈도우판 외에 Mac 미리보기판과 리눅스판도 있다.",
+    "features": [
+      "친구·단체 대화를 하나씩 또는 한꺼번에 내보내고, 이미 내보낸 기록에 새 메시지를 덧붙일 수 있다",
+      "HTML, JSON, JSONL, TXT, CSV, Markdown, Excel, SQLite 형식으로 내보낸다",
+      "인용 답장과 묶어서 전달된 메시지를 펼쳐 볼 수 있는 오프라인 HTML 기록을 만든다",
+      "모멘트, 즐겨찾기, 이모티콘을 따로 골라 보관할 수 있다",
+      "로컬 MCP 서버로 AI 에이전트가 대화를 찾아 읽을 수 있다"
+    ],
+    "use_cases": "윈도우 PC에서 위챗을 쓰면서 중요한 대화와 사진·파일을 오프라인으로 백업하거나, 다른 형식으로 정리·분석하고 싶은 사람에게 맞다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "53376e22fede54018de8a98a9686c5f52fa085ee",
+    "readme_truncated": false
+  }
 }

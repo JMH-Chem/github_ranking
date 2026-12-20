@@ -15,5 +15,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/117326624?v=4",
-  "last_seen": "2026-W43"
+  "last_seen": "2026-W43",
+  "ko": {
+    "one_liner": "OpenCode Zen 모델을 OpenAI·Anthropic 형식 API로 쓰게 해 주는 Go 게이트웨이",
+    "summary": "opencode2api는 OpenCode Zen과 Zen Go 서비스의 모델을 OpenAI Chat Completions, OpenAI Responses, Anthropic Messages 형식으로 호출할 수 있게 중간에서 바꿔 주는 게이트웨이다. 클라이언트가 보낸 요청을 받아 사용 가능한 상위 서비스를 고르고, 원래 프로토콜이 다르면 요청과 응답을 서로 변환한다. 여러 API 키와 프록시를 묶어 자동으로 경로를 고르고, 실패하면 재시도하거나 잠시 쉬게 하는 설정을 제공한다. 고(Go)로 작성한 실행 파일 하나에 관리용 웹 화면(WebUI)이 들어 있어 Node.js나 데이터베이스가 필요 없고, 도커(Docker) 이미지도 제공한다. 임베딩, 파일 업로드, 이미지 생성은 지원하지 않으며 대화 기록도 저장하지 않는다.",
+    "features": [
+      "OpenAI Chat Completions·Responses와 Anthropic Messages 형식 요청을 받아 상위 형식으로 변환한다.",
+      "Zen·Go API 키 묶음과 HTTP·SOCKS5 프록시 묶음을 관리하고 자동으로 경로를 고른다.",
+      "모델 목록, 가격, 컨텍스트 길이 정보를 주기적으로 가져와 /v1/models로 보여 준다.",
+      "모델 별칭, 무료 모델만 쓰기, 추론 강도 같은 모델별 설정을 지원한다.",
+      "실행 파일에 관리용 웹 화면이 들어 있고 도커 컴포즈로 배포할 수 있다."
+    ],
+    "use_cases": "OpenCode Zen 키를 가진 개발자가 OpenAI나 Anthropic 형식만 지원하는 도구·SDK에서 그 모델을 쓰고 싶을 때 로컬 게이트웨이로 띄워 쓰면 된다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "4201052354eff886601055cafa7a008bbdbe1352",
+    "readme_truncated": true
+  }
 }

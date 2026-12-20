@@ -1,0 +1,48 @@
+{
+  "repo": "henriquesebastiao/downtify",
+  "first_seen": "2026-W49",
+  "url": "https://github.com/henriquesebastiao/downtify",
+  "description": "Download and listen to your music, playlists, and podcasts, along with album art and metadata",
+  "homepage": "https://downtify.henriquesebastiao.com",
+  "language": "Python",
+  "topics": [
+    "downloader",
+    "mp3",
+    "music",
+    "music-downloader",
+    "music-player",
+    "playlists",
+    "podcast",
+    "podcast-downloader",
+    "podcast-player",
+    "self-hosted",
+    "spotify",
+    "spotify-downloader"
+  ],
+  "license": "AGPL-3.0",
+  "stars": 1295,
+  "forks": 144,
+  "open_issues": 18,
+  "created_at": "2025-02-05T11:31:59Z",
+  "pushed_at": "2026-12-06T22:14:33Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/85202803?v=4",
+  "last_seen": "2026-W49",
+  "ko": {
+    "one_liner": "음악 링크를 붙여 넣으면 곡을 내려받아 정리하고 재생까지 해 주는 직접 설치형 음악 앱",
+    "summary": "Downtify는 직접 서버에 설치해 쓰는 음악 다운로더이자 플레이어다. 스포티파이(Spotify), 유튜브 뮤직(YouTube Music), 디저(Deezer), 사운드클라우드(SoundCloud) 링크를 붙여 넣거나 곡 이름을 검색하면, 공개된 정보로 곡을 확인한 뒤 길이가 가장 잘 맞는 유튜브 뮤직 음원을 찾아 내려받는다. 스포티파이 계정이나 API 키가 필요 없고, 음원은 스포티파이에서 받지 않는다고 설명한다. 내려받은 파일에는 앨범 표지, 아티스트, 가사 같은 정보(태그)가 붙고, 브라우저와 안드로이드·iOS 앱에서 바로 들을 수 있다. 파이썬(Python)으로 작성되었고 yt-dlp, ffmpeg, mutagen을 사용하며 도커(Docker) 이미지 하나로 실행된다.",
+    "features": [
+      "링크나 검색어로 곡·앨범·플레이리스트를 MP3, FLAC, M4A, OGG, Opus 형식으로 내려받는다.",
+      "앨범 표지, 아티스트, 연도, 트랙 번호, 시간 맞춤 가사를 파일에 넣어 정리한다.",
+      "가사 동기화, 노래방 모드, 재생 대기열이 있는 웹 플레이어와 모바일 앱을 제공한다.",
+      "지켜보는 플레이리스트와 아티스트에 새 곡이 나오면 정한 일정에 따라 자동으로 내려받는다.",
+      "젤리핀(Jellyfin), 나비드롬(Navidrome), 플렉스(Plex)가 읽을 수 있는 폴더 구조와 M3U 재생 목록, Subsonic API를 지원한다."
+    ],
+    "use_cases": "집 서버나 NAS에 개인 음악 라이브러리를 꾸리고, 플레이리스트를 파일로 정리해 브라우저나 휴대폰, 미디어 서버에서 듣고 싶은 사람이 쓸 수 있다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "77c0a7f03b156ca28b4779c480371035d6233ea2",
+    "readme_truncated": true
+  }
+}

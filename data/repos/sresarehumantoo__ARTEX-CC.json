@@ -31,5 +31,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/88474954?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W48",
+  "ko": {
+    "one_liner": "Claude Code가 침투 테스트를 수행하도록 도구와 기록 기능을 제공하는 MCP 기반 보안 점검 플랫폼",
+    "summary": "ARTEX-CC는 Claude Code를 이용해 침투 테스트(펜테스트)를 진행할 수 있게 해 주는 플랫폼이다. 원본 프로젝트 ARTEX의 펜테스트 모델을 모델 컨텍스트 프로토콜(MCP) 도구 묶음으로 제공해, 별도의 LLM API 키 없이 기존 Claude 구독으로 쓸 수 있다고 설명한다. 무엇을 어떤 순서로 시험할지는 Claude Code가 정하고, ARTEX는 대상 자산 기록, 탐색 그래프 관리, 발견한 취약점과 자격 증명 저장, 점검 범위 기록, 내장 프록시를 통한 HTTP 트래픽 수집, 보고서 생성을 맡는다. 탐색 그래프 덕분에 긴 작업을 중단했다가 다음 날 이어서 할 수 있다. Go로 작성되었고 PostgreSQL을 사용하며, 허가받은 시스템에만 쓰라고 명시하고 있고 AGPL-3.0 라이선스다.",
+    "features": [
+      "자산 등록, 탐색 그래프, 취약점·자격 증명 기록, 보고서 생성 등을 MCP 도구로 제공한다.",
+      "내장 기록 프록시로 HTTP 트래픽을 수집하고, 요청을 검색하거나 바꿔서 다시 보낼 수 있다.",
+      "어떤 대상에서 어떤 유형을 점검했는지 범위(coverage)를 기록해 빠진 부분을 확인하게 한다.",
+      "웹 대시보드에서 탐색 그래프, 발견 사항과 관련 트래픽, 점검 범위, 보고서를 실시간으로 본다.",
+      "Homebrew, Docker, 사전 빌드 바이너리로 설치할 수 있고 Cursor, Cline 등 다른 MCP 클라이언트에서도 쓸 수 있다."
+    ],
+    "use_cases": "허가받은 시스템을 대상으로 침투 테스트, 레드팀 훈련, CTF 문제 풀이, 보안 실습을 하는 보안 담당자가 Claude Code와 함께 점검 과정을 체계적으로 기록하고 보고서까지 만들 때 쓸 수 있다.",
+    "category": "security",
+    "generated_at": "2026-12-20",
+    "readme_sha": "de8c7015dd3f7f62873eb00f50254de51952821b",
+    "readme_truncated": false
+  }
 }

@@ -1,0 +1,42 @@
+{
+  "repo": "jez500/pricebuddy",
+  "first_seen": "2026-W49",
+  "url": "https://github.com/jez500/pricebuddy",
+  "description": "A self hostable app that tracks prices and sends you notifications when prices match your preferences",
+  "homepage": "https://pricebuddy.jez.me",
+  "language": "PHP",
+  "topics": [
+    "open-source",
+    "price-comparison",
+    "price-monitoring",
+    "price-tracker",
+    "self-hosted",
+    "shopping"
+  ],
+  "license": "GPL-3.0",
+  "stars": 1798,
+  "forks": 130,
+  "open_issues": 87,
+  "created_at": "2025-02-09T23:49:51Z",
+  "pushed_at": "2026-12-03T11:47:42Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/782823?v=4",
+  "last_seen": "2026-W49",
+  "ko": {
+    "one_liner": "원하는 상품 가격을 추적하다가 조건이 맞으면 알려 주는 직접 설치형 가격 추적 앱",
+    "summary": "PriceBuddy는 직접 서버에 설치해 쓰는 오픈소스 가격 추적 웹 앱이다. 상품 페이지 주소를 넣으면 정해진 주기로 가격과 재고 상태를 확인하고, 목표 가격이나 할인율에 도달하면 알림을 보낸다. 특정 쇼핑몰 전용 연동이 없어도 일반 상품 페이지에서 정보를 읽어 오도록 만들어졌고, 읽기 어려운 페이지는 사용자가 연결한 AI 서비스(OpenAI, Anthropic, Gemini, Ollama)로 보완할 수 있다. 라라벨(Laravel)과 필라멘트(Filament)로 만든 PHP 앱이며 도커(Docker)로 설치한다.",
+    "features": [
+      "여러 쇼핑몰의 같은 상품을 함께 추적하고 가격 기록을 남겨 최고가·최저가와 추세를 보여 준다.",
+      "재고 있음, 예약 주문, 품절, 단종 같은 판매 상태도 추적한다.",
+      "단위당 가격과 세금·배송비를 반영한 실제 결제 가격으로 비교한다.",
+      "이메일, 텔레그램(Telegram), 디스코드(Discord), ntfy 등 여러 경로로 알림을 보낸다.",
+      "브라우저 확장, 명령줄 도구(CLI), 홈 어시스턴트(Home Assistant) 연동을 함께 제공한다."
+    ],
+    "use_cases": "사고 싶은 물건의 가격 변화를 여러 쇼핑몰에서 지켜보다가 진짜 할인일 때 사고 싶은 사람, 그리고 그 데이터를 자기 서버에 보관하고 싶은 사람에게 맞다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "e0eabb1342c9d0665ef34a57f083d05f116b5d6e",
+    "readme_truncated": false
+  }
+}

@@ -15,5 +15,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/120629904?v=4",
-  "last_seen": "2026-W49"
+  "last_seen": "2026-W49",
+  "ko": {
+    "one_liner": "iPhone·iPad 안에 가상 외부 장치를 만들어 위치를 바꿔 보여 주는 위치 시뮬레이션 앱",
+    "summary": "Reloc은 iPhone과 iPad에서 직접 실행되는 위치 시뮬레이션 앱이다. 시스템의 CoreAccessories 기능으로 기기 안에 가상 외부 장치(액세서리)를 만들고, iAP2 연결과 MFi-v3 인증을 거친 뒤 NMEA-0183 형식의 GPS 데이터를 보내 시스템이 이를 외부 GPS 장치의 좌표로 받아들이게 한다. 컴퓨터, 페어링 파일, VPN이나 프록시 없이 휴대폰 한 대로 동작하며 셀룰러 네트워크에서도 쓸 수 있다고 설명한다. Swift와 Objective-C로 만들었고 iOS·iPadOS 16.0 이상을 지원하며, AGPL-3.0 라이선스로 공개되어 있다. README에 따르면 재판매와 악용 문제로 현재는 업데이트와 유지보수가 중단된 상태다.",
+    "features": [
+      "지도에서 지점을 고르거나 좌표(WGS-84/GCJ-02)를 직접 입력해 위치를 고정할 수 있다.",
+      "도로를 따라 경로를 만들거나 손으로 그린 경로, GPX 파일을 불러와 걷기·달리기·자전거·자동차 속도로 이동을 흉내 낸다.",
+      "화면 위 가상 조이스틱으로 방향과 속도를 바꾸며 자유롭게 이동할 수 있다.",
+      "Apple 단축어(App Intents)와 reloc:// URL 스킴으로 위치 시작·중지를 자동화할 수 있다.",
+      "즐겨찾기와 경로를 JSON으로 백업·복원하고, CoreLocation 실측 화면과 프로토콜 로그를 제공한다."
+    ],
+    "use_cases": "위치 기반 iOS 앱을 개발하거나 시험하는 개발자가 실제로 이동하지 않고 여러 위치와 이동 경로를 재현해 볼 때 쓸 수 있다. 다만 프로젝트는 유지보수가 중단되었고, 개발·디버깅 용도로만 쓰라고 밝히고 있다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "7f5373c911fddb9b94e2661a52a6ec6d24736383",
+    "readme_truncated": false
+  }
 }

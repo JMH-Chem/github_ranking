@@ -17,13 +17,29 @@
     "ui-library"
   ],
   "license": "MIT",
-  "stars": 1401,
-  "forks": 70,
-  "open_issues": 19,
+  "stars": 1287,
+  "forks": 60,
+  "open_issues": 10,
   "created_at": "2026-09-24T11:29:16Z",
   "pushed_at": "2026-11-01T14:16:10Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/82137127?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W46",
+  "ko": {
+    "one_liner": "부드러운 움직임이 들어간 React UI 컴포넌트를 복사하거나 shadcn CLI로 설치해 쓰는 오픈소스 라이브러리",
+    "summary": "Arc Library는 애니메이션이 기본으로 들어간 React 컴포넌트와 화면 블록 모음이다. 패키지를 설치해 의존하는 방식이 아니라, 각 컴포넌트의 소스 파일을 내 프로젝트에 그대로 가져와 직접 고쳐 쓰는 방식이다. 스타일은 CSS 모듈과 소수의 디자인 토큰으로, 애니메이션은 Motion 라이브러리로 처리하며, 모든 컴포넌트가 키보드 조작과 '움직임 줄이기' 설정을 지원한다. shadcn CLI로 설치하거나 파일을 직접 복사할 수 있고, Next.js와 Vite에서 Tailwind 없이도 동작한다. 이 저장소에는 무료 공개분인 컴포넌트 121개와 블록 22개가 들어 있으며, 일부 항목은 유료 Arc Pro에만 포함된다.",
+    "features": [
+      "버튼, 입력창, 선택 상자, 슬라이더, 날짜 선택기, 차트 등 컴포넌트 121개와 블록 22개를 제공한다.",
+      "shadcn CLI 명령 한 줄로 설치하거나, 필요한 파일을 직접 복사해 쓸 수 있다.",
+      "디자인 토큰 하나를 바꾸면 모든 컴포넌트의 색과 모양이 밝은·어두운 테마 모두에서 함께 바뀐다.",
+      "모든 애니메이션이 운영체제의 움직임 줄이기(prefers-reduced-motion) 설정을 따른다.",
+      "uiarc.dev에서 각 컴포넌트를 실시간으로 미리 보고 설치 방법을 확인할 수 있다."
+    ],
+    "use_cases": "React 19와 Next.js 또는 Vite로 웹 앱을 만들면서, 움직임이 자연스러운 UI 부품을 빠르게 가져다 쓰고 코드도 직접 고치고 싶은 프런트엔드 개발자가 쓸 수 있다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "9c0decdd8676dbbbd89e88f21edd7c05d28f696e",
+    "readme_truncated": true
+  }
 }

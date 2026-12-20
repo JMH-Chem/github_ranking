@@ -27,13 +27,29 @@
     "web-security"
   ],
   "license": "AGPL-3.0",
-  "stars": 2235,
-  "forks": 226,
-  "open_issues": 6,
+  "stars": 686,
+  "forks": 24,
+  "open_issues": 0,
   "created_at": "2026-10-19T03:29:08Z",
-  "pushed_at": "2026-12-07T06:56:43Z",
+  "pushed_at": "2026-11-29T19:19:42Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/71678663?v=4",
-  "last_seen": "2026-W49"
+  "last_seen": "2026-W48",
+  "ko": {
+    "one_liner": "웹 애플리케이션 보안을 점검하는 무료 오픈소스 가로채기 프록시 도구",
+    "summary": "Open Suite는 웹 애플리케이션의 보안을 테스트하는 데스크톱 프로그램으로, 버프 스위트(Burp Suite)를 대신할 무료 오픈소스 도구를 표방한다. 브라우저와 웹 앱 사이에 가로채기 프록시(intercepting proxy)로 끼어들어 모든 요청을 잡아 보고, 고치고, 다시 보낼 수 있다. 이어서 OWASP ZAP 엔진으로 사이트를 크롤링하고 감사해 취약점을 찾는다. Repeater, Intruder, Collaborator, Sequencer, Decoder 등 여러 도구가 하나의 범위(scope) 설정을 함께 따르며, 자바(Java)로 만들어졌고 AGPL-3.0 라이선스로 배포된다.",
+    "features": [
+      "HTTP/1.1, HTTP/2, 웹소켓 요청과 응답을 실시간으로 가로채 수정하고 전달한다",
+      "ZAP 엔진으로 크롤링과 취약점 감사를 하고, 로그인이 풀리면 다시 로그인해 검사를 이어간다",
+      "Repeater, Intruder, Collaborator 같은 수동·자동 공격 테스트 도구를 제공한다",
+      "내장 브라우저의 추적기로 DOM 기반 XSS가 생기는 지점을 보여준다",
+      "모델 컨텍스트 프로토콜(MCP)로 컴퓨터의 AI 도구가 Open Suite를 쓰도록 연결할 수 있다"
+    ],
+    "use_cases": "침투 테스터, 버그 바운티 참가자, 애플리케이션 보안 엔지니어, 학생이 웹 앱의 취약점을 점검할 때 쓸 수 있다. 리눅스, macOS, 윈도우용 실행 파일이 제공된다.",
+    "category": "security",
+    "generated_at": "2026-12-20",
+    "readme_sha": "e5b9361481bfb356b5b7286d4a17eea793f2aa88",
+    "readme_truncated": false
+  }
 }

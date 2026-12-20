@@ -14,3 +14,17 @@ Andifzj2004/rl-ai-bot
 Vishnu2462006/escapefromtarkov-eyes-ledaren
 adityakusumawijaya/efootball-fps-limit-and-vsync-patcher
 Jeff-Inow/sea-of-thieves-lejaven
+
+# 2026-12-21: 지난 주차 추천을 다시 검토하며 찾은 레포 (README가 없는 레포는 rising.py 규칙으로 따로 빠진다)
+# 선택적으로 넣는 Steam 로그인 쿠키(전체 세션)를 요구하는 서명 없는 실행 파일 배포. 계정 탈취 도구로 의심
+AssassinCreator/steam-stash-value-report-card
+# 같은 날 만들어진 세 레포가 같은 서명 없는 바이너리를 내려받게 안내함
+open-web-security/open-suite
+scottsturrock/open-suite
+opentrap/opentrap
+# 유출된 GTA VI 빌드를 PC에서 실행하는 도구 (불법 복제 관련)
+4lwayz/portwatch-vi
+# huamidev/GestaltX의 미러. README가 원 개발자를 huamidev로 밝히고 다운로드도 그쪽을 가리킴
+huami1314/GestaltX
+# 유명 프로젝트(meysamhadeli/booking-microservices)를 이름만 바꿔 다시 올린 것으로 보이는 레포
+evangelosvlachos96-dotcom/booking-microservices

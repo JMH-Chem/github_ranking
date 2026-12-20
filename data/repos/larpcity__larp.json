@@ -15,5 +15,19 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/365798485?v=4",
-  "last_seen": "2026-W49"
+  "last_seen": "2026-W49",
+  "ko": {
+    "one_liner": "Xbox Series 게임을 윈도우 D3D12에서 돌리기 위한 호환 계층이라고 소개된 저장소",
+    "summary": "larp는 저장소 설명에 따르면 Xbox Series용 소프트웨어를 윈도우의 Direct3D 12(D3D12) 위에서 실행하기 위한 호환 계층(compatibility layer)의 소스 코드다. 설명에는 'CNF Build', GPL-3.0 이상 라이선스, 특정 커밋(1c2a608)의 소스라는 점과 게임 파일·코드·에셋은 포함하지 않는다는 문구가 적혀 있다. 주 언어는 셰이더 언어인 HLSL로 표시된다. README가 없어 사용법, 지원 범위, 빌드 방법 같은 자세한 정보는 알 수 없다.",
+    "features": [
+      "Xbox Series용 소프트웨어를 윈도우 D3D12에서 실행하는 것을 목표로 한다고 설명한다.",
+      "GPL-3.0 이상 라이선스의 소스 코드라고 밝힌다.",
+      "게임 파일, 코드, 에셋은 들어 있지 않다고 밝힌다."
+    ],
+    "use_cases": "콘솔 게임 호환 계층이나 그래픽 API 변환 기술에 관심 있는 개발자가 참고할 수 있다. README가 없으므로 실제 내용과 출처는 코드를 직접 확인해야 한다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": null,
+    "readme_truncated": false
+  }
 }

@@ -15,5 +15,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
-  "last_seen": "2026-W43"
+  "last_seen": "2026-W43",
+  "ko": {
+    "one_liner": "딥시크(DeepSeek) 모델을 대규모로 돌리기 위한 추론 프레임워크",
+    "summary": "DeepInfer는 딥시크(DeepSeek)가 실제 대규모 서비스에 쓰는 추론 프레임워크를 오픈소스로 공개한 것이다. 이번 공개판은 오프라인 추론에 필요한 핵심 기능을 담고 있으며, 현재 DeepSeek-V4.1-Flash 모델을 지원한다. 최적화된 커널, 여러 장치에 작업을 나누는 병렬 처리, 초안 토큰으로 생성 속도를 높이는 기능, 배치 구성과 상관없이 같은 결과를 내는 추론, JSON 스키마 등에 맞춘 구조화 출력을 제공한다. 엔비디아(NVIDIA) SM100 GPU와 화웨이 어센드(Ascend) 950 NPU에서 동작하며, KV 캐시 시스템이나 복제본 간 부하 분산처럼 완전한 서비스에 필요한 일부 요소는 포함되지 않았다. 처음에는 vLLM을 바탕으로 만들어졌고 Apache 2.0 라이선스로 배포된다.",
+    "features": [
+      "FlashMLA, DeepGEMM, DeepEP 등 최적화된 커널을 사용한다.",
+      "어텐션 데이터 병렬, 전문가 혼합(MoE) 전문가 병렬 등 여러 병렬 처리 방식을 지원한다.",
+      "초안 토큰과 신뢰도 기반 검증 일정으로 디코딩 속도를 높인다.",
+      "배치 구성이 달라도 결과가 같은 추론과 결정적 샘플링을 제공한다.",
+      "정규식, JSON 스키마, EBNF 문법에 맞춰 출력을 제한할 수 있다."
+    ],
+    "use_cases": "엔비디아 SM100 GPU나 화웨이 어센드 950 NPU를 갖춘 환경에서 딥시크 모델을 대규모로 추론하거나 서빙 구조를 연구하려는 엔지니어에게 맞다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "db90b8a532f8d87b7dd356f772e35d42cd2745fa",
+    "readme_truncated": false
+  }
 }
