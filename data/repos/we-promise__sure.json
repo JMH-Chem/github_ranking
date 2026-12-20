@@ -15,5 +15,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/222344567?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W48",
+  "ko": {
+    "one_liner": "직접 서버에 설치해 무료로 쓸 수 있는 오픈소스 개인 재무 관리 앱",
+    "summary": "Sure는 개인의 돈 관리와 자산 관리를 돕는 오픈소스 개인 재무 앱이다. 개발이 중단되고 보관 처리된 Maybe Finance 프로젝트를 커뮤니티가 이어받아 관리하는 포크(fork)로, 원래 팀이 사업을 접으면서 공개한 코드를 계속 살려 두려는 목적으로 만들어졌다. Docker로 자기 서버에 설치(셀프호스팅)할 수 있고, 웹 브라우저, macOS 데스크톱 앱, 모바일 앱, API 클라이언트, LLM 에이전트에서 접근할 수 있다. Ruby로 작성되었고 PostgreSQL과 Redis를 사용하며, AGPLv3 라이선스로 배포된다.",
+    "features": [
+      "Docker로 자기 서버에 설치해 쓰는 셀프호스팅 방식의 개인 재무 관리 기능을 제공한다.",
+      "웹 브라우저, macOS 데스크톱 앱, 모바일 앱, API, LLM 에이전트 등 여러 방식으로 접속할 수 있다.",
+      "Render에 원클릭으로 배포할 수 있으며, AI 기능 없이·OpenAI 연동·외부 AI 연동 중에서 고를 수 있다.",
+      "개발용 데모 데이터를 불러와 기능을 미리 살펴볼 수 있다."
+    ],
+    "use_cases": "가계부와 자산 현황을 관리하고 싶지만 금융 데이터를 외부 서비스에 맡기기 싫은 사람이 직접 서버에 설치해 쓰기에 맞다. 오픈소스 재무 앱 개발에 참여하고 싶은 Ruby 개발자도 기여할 수 있다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "036b908a2e6d10ed336ac8a901f29612fed0b3a2",
+    "readme_truncated": false
+  }
 }

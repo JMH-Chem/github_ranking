@@ -36,5 +36,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/53142663?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "아이디어나 코드베이스를 AI 에이전트가 대화형 다이어그램과 한 페이지 설명서로 만들어 주는 에이전트 스킬",
+    "summary": "Archify는 Claude Code, Codex, Cursor 같은 AI 코딩 에이전트에 설치해 쓰는 다이어그램 생성 스킬이다. 아이디어나 문서, 저장소를 설명하면 검증을 거친 단독 HTML 파일로 대화형 다이어그램을 만들어 주며, 노드를 눌러 세부 내용을 보거나 경로를 따라가 볼 수 있다. 질문에 대한 답을 결론부터 정리한 한 페이지짜리 설명서(Explainer)로 만들 수도 있고, 저장소를 분석해 의존성 순환이나 결합도가 높은 모듈 같은 구조 문제를 보여 주는 '아키텍처 진단' 기능도 들어 있다. 결과물은 설치 없이 브라우저에서 열 수 있으며, JavaScript로 작성된 오픈소스 프로젝트다.",
+    "features": [
+      "설명이나 저장소 내용을 바탕으로 10가지 유형의 대화형 HTML 다이어그램을 만든다.",
+      "질문에 대한 답을 표, 단계, 차트, 다이어그램이 들어간 한 페이지 설명서로 정리한다.",
+      "JS/TS, Python, Java, Go, Rust 등 8개 언어 저장소의 의존성 순환과 복잡도 문제를 진단한다.",
+      "풀 리퀘스트의 변경 부분을 다이어그램에 표시하고, GitHub Action으로 CI에서 구조 변화를 점검한다.",
+      "다이어그램을 스토리 영상, PowerPoint, Excalidraw, PNG 등으로 내보낼 수 있다."
+    ],
+    "use_cases": "처음 보는 코드베이스의 구조를 빠르게 파악하거나, 시스템 설계와 PR 변경 내용을 팀원에게 그림으로 설명하고 싶은 개발자에게 알맞다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "21b58de0c344598a8c4ea3ed3b9ae37f64d0d860",
+    "readme_truncated": true
+  }
 }

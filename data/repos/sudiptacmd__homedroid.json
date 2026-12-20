@@ -28,5 +28,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/56980003?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "루팅 없이 오래된 안드로이드 폰을 홈 서버로 바꿔 주는 앱",
+    "summary": "Homedroid는 서랍 속 오래된 안드로이드 휴대폰을 셀프호스팅(self-hosting) 홈 서버로 바꾸는 Kotlin 앱이다. APK 하나를 설치하고 서버를 켠 뒤 웹 대시보드를 열면 되며, 루팅이나 Termux가 필요 없다. 24시간 켜 둔 PC 없이도 파일 서버(NAS), 사진 백업, 미디어 서버, 웹 호스팅, 로컬 AI, 홈 자동화 같은 서비스를 휴대폰에서 돌릴 수 있다. 내부적으로 Alpine Linux 환경을 사용하며, Jellyfin, Immich, Home Assistant, qBittorrent, Vaultwarden 등 여러 서버 프로그램을 모듈로 골라 설치한다. 집 밖에서는 Tailscale이나 Cloudflare Tunnel로 접속할 수 있다.",
+    "features": [
+      "웹 대시보드에서 기기 상태, 모듈, 파일, 터미널, 설정, 업데이트를 관리한다.",
+      "SSH·SFTP 접속과 Caddy 웹 호스팅을 기본으로 제공한다.",
+      "Jellyfin(휴대폰 하드웨어 인코딩), Immich, Home Assistant, Syncthing, n8n 등 다양한 서버 앱을 모듈로 설치한다.",
+      "llama.cpp 기반 로컬 AI와 OpenAI 호환 API를 휴대폰에서 실행한다.",
+      "Tailscale과 Cloudflare Tunnel로 공유기 포트 포워딩 없이 원격 접속한다."
+    ],
+    "use_cases": "안 쓰는 안드로이드 폰으로 PC를 계속 켜 두지 않고 개인 파일 서버, 미디어 서버, 사진 백업을 운영하고 싶은 사람이나, 사무실 네트워크용 간단한 내부 웹 앱을 돌리려는 소규모 팀에 맞다.",
+    "category": "infra",
+    "generated_at": "2026-12-20",
+    "readme_sha": "3004b370c07379f277b5ff340ae2c0ca9ee263dc",
+    "readme_truncated": true
+  }
 }

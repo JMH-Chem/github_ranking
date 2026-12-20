@@ -23,5 +23,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/351274672?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "터미널, 스크립트, AI 에이전트에서 Xbox 게임을 빌드·출시·운영하는 명령줄 도구",
+    "summary": "XBOX CLI는 Xbox 게임 개발사가 터미널이나 스크립트, AI 에이전트에서 게임 출시와 운영 작업을 하도록 돕는 명령줄 도구다. 파트너 센터(Partner Center)에 로그인해 게임 목록 확인, Xbox 샌드박스와 테스트 계정 관리, 플레이테스트 검토·게시, Xbox 서비스 설정 내려받기·검증·게시 같은 일을 명령어로 처리한다. 게임 백엔드 서비스 PlayFab의 타이틀 데이터, 멀티플레이 서버, 관리 API도 다룰 수 있다. 에이전트가 사용법을 익히도록 xbox --skill 명령으로 스킬 문서를 출력하는 기능이 있다. 현재 기술 미리보기 단계라 명령과 출력이 바뀔 수 있으며, 윈도우는 WinGet, macOS·리눅스는 Homebrew로 설치한다.",
+    "features": [
+      "파트너 센터 판매자와 게임 목록, 스토어 ID와 Xbox 타이틀 ID를 조회한다.",
+      "Xbox 샌드박스, 테스트 계정 묶음, 플레이테스트를 만들고 관리한다.",
+      "Xbox 서비스 설정을 내려받고 검증해 게시한다.",
+      "PlayFab 타이틀 데이터와 멀티플레이 서버를 관리하고 관리용 API를 직접 호출한다.",
+      "AI 에이전트용 사용 안내(스킬)를 내장해 에이전트가 CLI를 쓸 수 있게 한다."
+    ],
+    "use_cases": "Xbox용 게임을 개발·출시하는 팀이 반복되는 출시·테스트 설정 작업을 스크립트나 CI, AI 에이전트로 자동화하고 싶을 때 쓸 만하다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "6fa6b23e87558efb0ddb1a5190dc63c0cf3638f6",
+    "readme_truncated": false
+  }
 }

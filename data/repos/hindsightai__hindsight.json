@@ -20,5 +20,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/255575677?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "AI 에이전트가 대화와 경험을 기억하고 시간이 지나며 배워 가도록 돕는 오픈소스 장기 기억 시스템",
+    "summary": "Hindsight는 AI 에이전트에 장기 기억을 붙여 주는 오픈소스 메모리 시스템이다. 단순히 지난 대화를 다시 찾아 주는 데 그치지 않고, 저장한 사실을 정리해 '관찰'과 '멘탈 모델' 같은 형태로 다듬어 에이전트가 시간이 지나며 배워 가도록 하는 것을 목표로 한다. 정보를 저장하는 retain, 찾아오는 recall, 기존 기억을 깊이 분석하는 reflect 세 가지 동작이 핵심이며, recall은 의미 검색·키워드·그래프·시간 범위 검색을 함께 돌린다. 도커, pip, 쿠버네티스로 직접 설치하거나 클라우드로 쓸 수 있고, Python으로 작성되었으며 MIT 라이선스다.",
+    "features": [
+      "retain·recall·reflect 세 가지 동작으로 기억을 저장하고, 찾고, 분석한다.",
+      "세상에 대한 사실, 에이전트 자신의 경험, 관찰, 멘탈 모델로 기억을 나눠 관리한다.",
+      "기존 LLM 클라이언트를 감싸는 두 줄짜리 래퍼로 기억 기능을 자동으로 붙일 수 있다.",
+      "Claude Code, Codex, LangGraph, n8n 등 60개 이상의 도구와 연동하고 MCP 서버를 기본 제공한다.",
+      "사용자·에이전트·프로젝트별로 분리된 기억 저장소(뱅크)와 비밀 정보 가림 기능을 제공한다."
+    ],
+    "use_cases": "고객 지원 봇, 개인 비서, 코딩 에이전트처럼 여러 세션에 걸쳐 사용자와 프로젝트 정보를 기억해야 하는 AI 서비스를 만드는 개발자에게 알맞다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "698e2be0065d012e8d69d788cbdb439fafd2fc77",
+    "readme_truncated": true
+  }
 }

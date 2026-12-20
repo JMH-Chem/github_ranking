@@ -19,5 +19,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/8596759?v=4",
-  "last_seen": "2026-W46"
+  "last_seen": "2026-W46",
+  "ko": {
+    "one_liner": "관절로 이어진 물체와 접촉을 빠르고 정확하게 계산하는 범용 물리 시뮬레이터",
+    "summary": "MuJoCo(Multi-Joint dynamics with Contact)는 관절로 연결된 구조물이 주변 환경과 부딪히며 움직이는 모습을 계산하는 범용 물리 엔진으로, Google DeepMind가 관리한다. 로봇공학, 생체역학, 그래픽스와 애니메이션, 머신러닝처럼 빠르고 정확한 시뮬레이션이 필요한 연구와 개발을 돕는 것이 목적이다. 내장 XML 컴파일러가 모델을 미리 저수준 데이터 구조로 바꿔 두어 실행 속도를 높이고, 데스크톱 창과 웹 브라우저에서 시뮬레이션을 직접 보며 조작할 수 있다. C 언어 API를 기본으로 Python 바인딩, JavaScript·웹어셈블리(WebAssembly) 지원, Unity 게임 엔진용 플러그인을 제공하며, 소스 코드는 Apache 2.0 라이선스다.",
+    "features": [
+      "관절 구조물과 접촉을 다루는 물리 계산과 다양한 물리량 계산용 유틸리티 함수를 제공한다.",
+      "MuJoCo Studio 앱과 simulate 뷰어로 데스크톱이나 브라우저에서 모델을 보고 조작할 수 있다.",
+      "pip install mujoco로 설치하는 Python 바인딩과 C#·Unity, JavaScript 바인딩을 제공한다.",
+      "Linux, Windows, macOS용 미리 빌드된 실행 파일을 매달 배포한다.",
+      "MuJoCo Playground, MJX 등 관련 도구와 함께 로봇 강화학습과 시뮬레이션-실물 전환 작업에 쓰인다."
+    ],
+    "use_cases": "로봇 제어, 강화학습, 생체역학 연구처럼 물리적으로 움직이는 대상을 컴퓨터 안에서 시험해야 하는 연구자와 개발자에게 맞다. 설치 없이 웹사이트에서 먼저 체험해 볼 수도 있다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "b7db970abdee94aa60d4f9c171b6f982e100ea48",
+    "readme_truncated": false
+  }
 }

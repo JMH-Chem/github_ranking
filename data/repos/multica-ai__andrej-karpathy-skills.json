@@ -15,5 +15,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/254743058?v=4",
-  "last_seen": "2026-W44"
+  "last_seen": "2026-W44",
+  "ko": {
+    "one_liner": "안드레이 카파시의 관찰을 바탕으로 Claude Code의 코딩 습관을 바로잡는 CLAUDE.md 지침 파일",
+    "summary": "이 저장소는 Claude Code의 동작을 개선하기 위한 CLAUDE.md 파일 하나를 제공한다. 안드레이 카파시(Andrej Karpathy)가 지적한 LLM 코딩의 문제점, 즉 확인 없이 잘못된 가정을 밀고 나가고, 코드를 지나치게 복잡하게 만들고, 작업과 상관없는 코드나 주석을 건드리는 습관을 줄이는 것이 목적이다. 이를 위해 '코딩 전에 생각하기', '단순함 우선', '필요한 곳만 정확히 고치기', '목표 중심 실행'이라는 네 가지 원칙을 담았다. Claude Code 플러그인으로 설치하거나 프로젝트의 CLAUDE.md에 내용을 붙여 넣어 쓰며, Cursor용 규칙 파일도 함께 들어 있다. MIT 라이선스다.",
+    "features": [
+      "불확실하면 가정을 밝히고 질문하도록 하는 '코딩 전에 생각하기' 원칙을 담았다.",
+      "요청하지 않은 기능이나 불필요한 추상화를 막는 '단순함 우선' 원칙을 담았다.",
+      "요청과 관련된 줄만 바꾸고 주변 코드를 함부로 고치지 않게 하는 원칙을 담았다.",
+      "작업을 테스트 같은 검증 가능한 목표로 바꿔 반복 확인하게 하는 원칙을 담았다.",
+      "Claude Code 플러그인, CLAUDE.md 파일, Cursor 규칙 파일 형태로 쓸 수 있다."
+    ],
+    "use_cases": "Claude Code나 Cursor를 쓰면서 AI가 코드를 과하게 바꾸거나 복잡하게 만드는 문제를 줄이고 싶은 개발자에게 맞다. 프로젝트별 규칙과 합쳐 기본 지침으로 쓰기 좋다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "7cf07a786532bebe01c65179c8e2c3a98cc0a09b",
+    "readme_truncated": false
+  }
 }

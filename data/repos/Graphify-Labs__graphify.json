@@ -36,5 +36,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/297659074?v=4",
-  "last_seen": "2026-W43"
+  "last_seen": "2026-W43",
+  "ko": {
+    "one_liner": "코드베이스와 문서를 질문할 수 있는 지식 그래프로 바꿔 주는 코딩 에이전트용 도구",
+    "summary": "Graphify는 코드, 문서, SQL 스키마, 설정 파일, PDF 등 프로젝트 전체를 지식 그래프로 바꿔, 파일을 일일이 검색하는 대신 그래프에 질문할 수 있게 해 주는 도구다. AI 코딩 도우미에서 /graphify를 입력하면 동작하며, 코드는 tree-sitter 구문 트리(AST) 분석으로 LLM 없이 내 컴퓨터 안에서 처리하고, 문서·이미지·영상은 설정한 모델로 의미 분석을 한다. 임베딩이나 벡터 저장소를 쓰지 않는 실제 그래프 구조이며, 각 연결선에는 소스에 명시된 것(EXTRACTED)인지 추론한 것(INFERRED)인지 표시가 붙는다. 결과로 브라우저에서 보는 graph.html, 핵심 요약 GRAPH_REPORT.md, 전체 그래프 graph.json이 만들어진다. Python으로 작성되었고 Claude Code, Cursor, Codex, Gemini CLI 등 20개 이상의 도우미를 지원한다.",
+    "features": [
+      "약 40개 언어의 호출·임포트·상속 관계를 tree-sitter로 로컬에서 분석한다.",
+      "graphify query, path, explain 명령으로 질문하기, 두 요소 사이 경로 추적, 개념 설명을 한다.",
+      "그래프를 Leiden 알고리즘으로 하위 시스템 단위로 묶고 가장 많이 연결된 핵심 요소를 찾는다.",
+      "문서, PDF, 이미지, 영상·음성까지 같은 그래프에 연결한다.",
+      "훅이나 지침 파일로 에이전트가 파일 검색보다 그래프를 먼저 참고하도록 설정할 수 있다."
+    ],
+    "use_cases": "처음 보는 프로젝트의 구조를 파악하거나, 공용 컴포넌트를 바꾸기 전에 호출 관계를 확인하거나, 버그 원인을 추적해야 하는 개발자와 코딩 에이전트에게 맞다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "fc104e63ef7b8dc0dca1a8f428597af0265fb10e",
+    "readme_truncated": true
+  }
 }

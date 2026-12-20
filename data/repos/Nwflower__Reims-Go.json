@@ -26,5 +26,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/105714958?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "Windows PC에서 GPU 가속 macOS 가상 머신을 쉽게 만들고 실행하는 데스크톱 앱",
+    "summary": "Reims-Go는 Windows에서 macOS 가상 머신(VM)을 돌리는 reims-vgpu 프로젝트를 위해 커뮤니티가 만든 Windows 데스크톱 앱이다. 실행 환경 설치, Apple 서버에서 macOS 설치 파일 내려받기, 가상 머신 만들기와 일상적인 사용을 창 하나에서 처리할 수 있게 한다. macOS의 Metal 그래픽을 Vulkan을 통해 Windows의 외장 GPU로 처리해 그래픽 가속을 제공한다. Go와 Wails로 만들어졌고 QEMU, OpenCore 등을 활용하며, 현재 초기 개발 단계로 NVIDIA RTX GPU와 macOS Tahoe 26 위주로 시험되었다. README는 macOS 라이선스가 Apple 하드웨어에서의 가상화만 허용하므로 개인 학습·연구 용도를 넘어서 쓰지 말라고 안내한다.",
+    "features": [
+      "macOS Metal 그래픽을 Vulkan으로 바꿔 Windows 외장 GPU에서 가속한다.",
+      "Apple에서 직접 설치 파일을 받고, 복구 모드에서 클릭 한 번으로 설치를 시작한다.",
+      "클립보드, 공유 폴더, 파일 끌어다 놓기, Windows 입력기, SSH와 VS Code Remote-SSH를 지원한다.",
+      "복원 지점, 가상 머신 복제, 트레이 모드, 명령줄 도구를 제공한다.",
+      "테마, 언어 팩, VM 템플릿 등을 플러그인으로 추가할 수 있다."
+    ],
+    "use_cases": "가상화가 켜진 Windows 10/11 PC와 외장 GPU(NVIDIA RTX 권장), 16GB 이상 메모리를 갖추고 학습·연구 목적으로 macOS 환경을 시험해 보려는 사람에게 맞다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "c2d355e8c648b4613443b4754cc9e63b3f0e043d",
+    "readme_truncated": false
+  }
 }

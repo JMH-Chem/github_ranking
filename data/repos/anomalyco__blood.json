@@ -23,5 +23,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "unsafe 코드 없이 안전성을 목표로 하는 시스템 프로그래밍 언어 Blood의 저장소",
+    "summary": "Blood는 unsafe 블록을 전혀 쓰지 않는 안전한 시스템 프로그래밍 언어다. 함수가 파일·네트워크 같은 어떤 기능을 쓰고 어떤 오류를 낼 수 있는지를 타입으로 밝히는 타입 효과(typed effects), 값 의미론(value semantics)과 소유권(ownership) 개념을 갖추었으며, 가비지 컬렉터 없이 예측 가능한 메모리 사용을 목표로 한다. 컴파일러는 Blood 자신으로 작성된 자체 호스팅(self-hosting) 방식이다. README에 따르면 컴파일러와 표준 라이브러리 소스는 아직 공개되지 않았고 곧 공개될 예정이며, 현재는 Blood로 만든 명령줄 도구 다섯 개를 내려받아 써 볼 수 있다.",
+    "features": [
+      "컴파일러, 표준 라이브러리, 도구 모두를 unsafe 블록 없이 작성한다.",
+      "needs와 fails 키워드로 함수가 필요한 기능과 낼 수 있는 오류를 선언한다.",
+      "가비지 컬렉터 없이 값 의미론과 소유권으로 메모리를 관리한다.",
+      "현재 ripgrep, fd, du, jq, awk를 대체하는 bgrep, bfd, bdu, bjq, bawk 도구를 Homebrew 등으로 설치할 수 있다."
+    ],
+    "use_cases": "새로운 안전한 시스템 프로그래밍 언어에 관심 있는 개발자, 그리고 grep·jq 같은 명령줄 도구의 대안을 써 보고 싶은 사람에게 맞다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "54f1eb1554ceb738c2c64e5f81a3154348d01237",
+    "readme_truncated": false
+  }
 }

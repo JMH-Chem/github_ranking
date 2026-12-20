@@ -2,3 +2,6 @@
 #   owner/name   그 레포 하나만 뺀다
 #   owner/*      그 계정의 레포를 전부 뺀다
 # 주간 랭킹은 GitHub 트렌딩을 그대로 기록하므로 이 목록과 관계없다.
+
+# 2026-12-20: README가 없고 설명(React 웹앱)·언어(Go)·토픽(Flutter)이 서로 맞지 않는 자동 생성 의심 레포
+LowerPyromancerLobby/react-todo-list-app

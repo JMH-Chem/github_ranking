@@ -15,5 +15,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/464563?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "AI 코딩 도구로 세일즈포스(Salesforce) 앱을 만들 수 있게 해 주는 에이전트 스킬·플러그인 모음",
+    "summary": "sf-skills는 세일즈포스가 관리하는 에이전트 스킬, 플러그인, 예제 앱 모음이다. Agentforce 에이전트, Lightning 앱, Flow, Apex, SOQL, Lightning 웹 컴포넌트(LWC), 객체·필드, 권한 세트 등 세일즈포스 개발 작업을 AI 코딩 도구가 수행할 수 있도록 작업 절차와 스크립트, 참고 자료를 묶어 두었다. 자연어 요청에서 시작해 세일즈포스에 배포된 앱까지 이어지는 흐름을 지원한다. 공개 Agent Skills 규격을 따르므로 Agentforce Vibes뿐 아니라 Claude Code, Codex, Cursor, OpenCode 등에서도 쓸 수 있으며, 자주 바뀔 수 있다고 안내하고 있다.",
+    "features": [
+      "Apex, Flow, LWC, 사용자 정의 객체 생성 등 세일즈포스 개발 작업별 스킬을 제공한다.",
+      "스킬에 훅, 명령, 모델 컨텍스트 프로토콜(MCP) 설정을 더한 Salesforce Development 플러그인이 있다.",
+      "npx skills add 명령 하나로 여러 AI 코딩 도구에 스킬을 설치할 수 있다.",
+      "React 기반 예제 앱 등 참고용 샘플을 함께 제공한다."
+    ],
+    "use_cases": "Claude Code나 Codex 같은 AI 코딩 도구로 세일즈포스 앱, 자동화, 에이전트를 빠르게 만들고 배포하려는 세일즈포스 개발자에게 알맞다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "6e20479df90b7b06abe99de3829cfd0e01e73da1",
+    "readme_truncated": false
+  }
 }

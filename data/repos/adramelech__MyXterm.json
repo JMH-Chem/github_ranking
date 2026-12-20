@@ -36,5 +36,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/4595897?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "macOS·윈도우·리눅스에서 쓰는 무료 오픈소스 SSH 클라이언트이자 서버 접속 관리 도구",
+    "summary": "MyXterm은 여러 서버에 원격으로 접속하는 SSH 클라이언트이자 접속 정보를 저장·관리하는 데스크톱 앱이다. 윈도우 전용이거나 유료인 기존 도구 대신 macOS, 윈도우, 리눅스에서 똑같이 쓸 수 있는 오픈소스 MobaXterm 대안을 목표로 한다. 모든 원격 화면에 접속 중인 서버와 환경(운영·스테이징 등)을 숨길 수 없는 띠로 표시해, 키 입력이 어느 서버로 가는지 헷갈리지 않게 하는 안전 설계를 강조한다. 계정, 텔레메트리, 클라우드 없이 로컬에서만 동작하고 비밀번호는 운영체제 키체인에만 저장한다. Rust로 작성했고 화면은 Zed 에디터의 GPU UI 프레임워크인 GPUI로 그린다.",
+    "features": [
+      "탭과 분할 화면을 갖춘 GPU 렌더링 터미널에서 SSH, 텔넷(Telnet), 시리얼, mosh 접속을 지원한다.",
+      "접속한 서버와 연결된 SFTP 파일 패널과 두 칸짜리 파일 관리자(Commander)로 파일을 검증하며 전송한다.",
+      "SSH 터널, 점프 호스트(ProxyJump), X11 전달, 내장 RDP 탭과 VNC 실행을 제공한다.",
+      "1만 개 이상의 호스트를 폴더·환경별로 관리하고 MobaXterm, PuTTY, SecureCRT, OpenSSH 설정을 가져올 수 있다.",
+      "핑, 트레이스라우트, DNS 조회, 포트 확인, Wake-on-LAN 같은 네트워크 도구를 함께 제공한다."
+    ],
+    "use_cases": "하루 종일 여러 서버와 네트워크 장비에 접속하는 시스템·네트워크·보안 엔지니어가 맥이나 리눅스에서도 MobaXterm 같은 통합 접속 도구를 쓰고 싶을 때 알맞다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "492a28beb5738cb6c066f3fa68a49ae72f4814bf",
+    "readme_truncated": false
+  }
 }

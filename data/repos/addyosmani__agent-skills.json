@@ -22,5 +22,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/110953?v=4",
-  "last_seen": "2026-W46"
+  "last_seen": "2026-W46",
+  "ko": {
+    "one_liner": "AI 코딩 에이전트가 숙련 엔지니어의 개발 절차를 따르게 하는 스킬 모음",
+    "summary": "Agent Skills는 AI 코딩 에이전트가 소프트웨어를 만들 때 숙련된 엔지니어가 쓰는 작업 절차, 품질 기준, 모범 사례를 일관되게 따르도록 정리한 스킬 묶음이다. 명세 작성, 계획, 구현, 테스트, 리뷰, 배포까지 개발 단계별로 26개의 스킬과 10개의 슬래시 명령(/spec, /plan, /build, /test, /review, /ship 등)을 제공한다. 각 스킬은 단계별 절차, 점검 지점, 에이전트가 단계를 건너뛰려 할 때 쓰는 핑계와 그 반박을 담은 표, 완료를 증명할 근거 요구 사항으로 구성된다. 스킬은 평범한 마크다운 파일이어서 Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot 등 여러 에이전트에서 쓸 수 있다.",
+    "features": [
+      "개발 단계에 맞춘 10개의 슬래시 명령이 필요한 스킬을 자동으로 불러온다.",
+      "테스트 주도 개발, 코드 리뷰, 보안 강화, 성능 최적화, 접근성 점검 등 26개 스킬을 담았다.",
+      "코드 리뷰어, 테스트 엔지니어, 보안 감사자 등 전문가 역할의 에이전트 페르소나를 제공한다.",
+      "/build auto로 승인한 계획을 따라 작업을 하나씩 테스트하고 커밋하며 자동으로 구현한다.",
+      "npx skills add 명령이나 각 에이전트의 플러그인 기능으로 설치할 수 있다."
+    ],
+    "use_cases": "AI 코딩 에이전트에게 일을 맡기지만 결과물의 품질과 절차를 일정하게 유지하고 싶은 개발자나 팀에 맞다. 새 프로젝트에 처음부터 적용하거나 기존 코드베이스에 단계적으로 도입할 수 있다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "0cf437f9e6a40e764b01bd1a9716ffa2a1dc07ed",
+    "readme_truncated": true
+  }
 }

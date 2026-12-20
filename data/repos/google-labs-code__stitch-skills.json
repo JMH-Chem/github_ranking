@@ -15,5 +15,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/161364575?v=4",
-  "last_seen": "2026-W49"
+  "last_seen": "2026-W49",
+  "ko": {
+    "one_liner": "구글의 UI 디자인 도구 Stitch를 AI 코딩 에이전트에서 쓰게 해 주는 에이전트 스킬 모음",
+    "summary": "stitch-skills는 구글의 UI 디자인 생성 도구인 구글 스티치(Google Stitch)를 코딩 에이전트에서 다룰 수 있게 해 주는 스킬 16개를 담은 저장소다. 스킬은 에이전트 스킬(Agent Skills) 공개 표준을 따르며 Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, OpenCode에서 쓸 수 있고, 사용하려면 Stitch 모델 컨텍스트 프로토콜(MCP) 서버와 API 키가 필요하다. 스킬은 디자인 작업(stitch-design), 코드 생성(stitch-build), 보조 도구(stitch-utilities)의 세 묶음으로 나뉜다. 글이나 이미지로 화면을 만들고, 기존 프런트엔드 코드를 Stitch 디자인으로 옮기거나 반대로 Stitch 화면을 React 컴포넌트로 바꿀 수 있다. README는 구글의 공식 지원 제품이 아니라고 밝히고 있다.",
+    "features": [
+      "글이나 이미지로 새 화면을 만들고, 기존 화면을 수정하거나 여러 디자인 변형을 생성한다.",
+      "React·Vue 같은 프런트엔드 코드나 실행 중인 웹 앱을 Stitch 디자인으로 옮기고, 디자인 시스템을 DESIGN.md 파일로 뽑아낸다.",
+      "Stitch 화면을 React, React Native, React+Vite 대시보드 코드로 변환한다.",
+      "Remotion으로 Stitch 프로젝트를 둘러보는 소개 영상을 만든다.",
+      "모호한 UI 아이디어를 Stitch용 프롬프트로 다듬고, 한 번의 요청으로 여러 페이지짜리 웹사이트를 만든다."
+    ],
+    "use_cases": "구글 스티치로 화면을 디자인하고 그 결과를 실제 프런트엔드 코드로 옮기고 싶은 개발자나 디자이너에게 맞다. 기존 웹 앱의 디자인을 정리하거나 새 서비스의 화면 시안을 빠르게 만들어야 할 때 쓸 수 있다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "95ff2de416966107e224272a179deb689a60b51e",
+    "readme_truncated": false
+  }
 }

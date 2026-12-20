@@ -36,5 +36,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/136984999?v=4",
-  "last_seen": "2026-W43"
+  "last_seen": "2026-W43",
+  "ko": {
+    "one_liner": "대규모 언어 모델(LLM)을 빠르고 메모리 효율적으로 실행·서빙하는 오픈소스 엔진",
+    "summary": "vLLM은 대규모 언어 모델(LLM)을 실행하고 여러 사용자에게 서비스(serving)하기 위한 라이브러리다. LLM을 서비스할 때는 많은 요청을 동시에 처리하면서 GPU 메모리를 아껴 쓰는 것이 중요한데, vLLM은 어텐션 키·값 메모리를 효율적으로 관리하는 PagedAttention과 요청을 계속 묶어 처리하는 연속 배칭(continuous batching)으로 이 문제를 다룬다. Hugging Face의 200개가 넘는 모델 구조를 지원하고, OpenAI 호환 API 서버를 제공해 기존 프로그램에 쉽게 붙일 수 있다. UC 버클리 Sky Computing Lab에서 시작된 Python 프로젝트로, NVIDIA·AMD·Intel GPU와 CPU, TPU 등 다양한 하드웨어를 지원한다.",
+    "features": [
+      "PagedAttention, 연속 배칭, 프리픽스 캐싱(prefix caching)으로 처리량과 메모리 효율을 높인다.",
+      "FP8, INT4, GPTQ/AWQ, GGUF 등 여러 양자화(quantization) 방식을 지원한다.",
+      "OpenAI 호환 API 서버와 Anthropic Messages API, gRPC를 제공한다.",
+      "텐서·파이프라인·데이터·전문가 병렬화로 여러 GPU에 나눠 추론할 수 있다.",
+      "추측 디코딩(speculative decoding), 구조화된 출력, 도구 호출, 멀티 LoRA를 지원한다."
+    ],
+    "use_cases": "공개 LLM을 자체 서버에 올려 챗봇이나 API 서비스로 운영하려는 개발팀, 그리고 많은 요청을 적은 GPU로 처리해야 하는 연구자나 기업에 맞다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "d01261427d0535d9e8f2494f1fc6704e6488bbf4",
+    "readme_truncated": false
+  }
 }

@@ -27,5 +27,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/46266943?v=4",
-  "last_seen": "2026-W46"
+  "last_seen": "2026-W46",
+  "ko": {
+    "one_liner": "여러 AI 에이전트 봇을 메신저처럼 대화하며 부리는 오픈소스 데스크톱 앱",
+    "summary": "OpenMausBot은 xAI의 Grok Bot에서 아이디어를 얻은 오픈소스 프로젝트로, 여러 AI 봇을 메신저 앱의 연락처처럼 두고 대화하며 일을 맡기는 데스크톱 앱이다. 각 봇은 내 컴퓨터에 설치된 Claude Code나 Codex 명령줄 도구(CLI), 또는 앱에 포함된 Grok Build로 동작하므로 이미 쓰고 있는 로그인과 구독을 그대로 활용한다. 봇마다 자기 성격, 모델, 클라우드 리눅스 데스크톱이나 로컬 가상 머신(VM) 같은 작업용 컴퓨터, 연결된 앱을 따로 가진다. 대화 기록과 키는 내 컴퓨터의 ~/.openmausbot 폴더에 저장되고, 셸 명령이나 파일 수정처럼 위험한 동작은 허용·거부 카드로 사용자에게 먼저 묻는다. TypeScript로 작성되었고 Electron, React, Vite, Tailwind CSS를 사용하며 Apache 2.0 라이선스로 공개되어 있다.",
+    "features": [
+      "봇마다 Claude·Codex 등 원하는 모델을 고르고 대화 중에도 바꿀 수 있다.",
+      "봇마다 클라우드 데스크톱이나 로컬 VM을 주고, 작업 화면을 실시간으로 볼 수 있다.",
+      "셸 명령, 파일 수정 같은 위험한 동작은 허용·거부 카드로 사용자 승인을 받는다.",
+      "Composio를 통해 Gmail, Slack, GitHub, Notion 등 수백 개 앱을 봇의 도구로 연결한다.",
+      "채널, 음성 대화, MCP 서버, 스크립트·CI용 명령줄 도구, 마크다운 파일로 팀 단위 봇 설치를 지원한다."
+    ],
+    "use_cases": "이미 Claude Code나 Codex를 쓰는 사람이 여러 AI 에이전트를 역할별로 나눠 두고 채팅하듯 일을 시키고 싶을 때 쓰면 좋다. 클라우드 서비스에 데이터를 맡기지 않고 내 컴퓨터에서 에이전트를 관리하고 싶은 사람에게 맞다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "0517817446927f52e2d0993b9ad0960668e35410",
+    "readme_truncated": true
+  }
 }

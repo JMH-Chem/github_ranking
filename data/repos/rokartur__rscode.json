@@ -15,5 +15,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/79342641?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "Visual Studio Code를 Rust로 다시 구현해 VS Code 설정과 확장을 그대로 쓰는 코드 에디터",
+    "summary": "RSCode는 Microsoft의 코드 에디터 Visual Studio Code(VS Code)를 Rust로 다시 만든 프로젝트다. VS Code 1.151.0의 작업 화면(workbench), 편집기, 서비스를 Rust와 GPUI 프레임워크로 구현했고, 확장 프로그램은 Bun 위에서 동작하는 VS Code 확장 호스트에서 수정 없이 실행된다. 그래서 macOS, Linux, Windows에서 기존 VS Code의 설정, 단축키, 확장을 그대로 쓸 수 있다. 확장 마켓은 기본적으로 Open VSX를 쓰며, AI 기능, Microsoft 서비스, 원격 접속, 원격 측정(telemetry)은 의도적으로 넣지 않았다. README는 VS Code의 각 부분을 얼마나 옮겼는지 추적하는 목록과 한국어를 포함한 16개 언어 팩 현황을 공개한다.",
+    "features": [
+      "VS Code의 설정, 단축키, 확장 프로그램을 그대로 불러와 쓴다.",
+      "VS Code 확장을 수정 없이 실행하는 확장 호스트를 Bun 위에서 돌린다.",
+      "Open VSX를 기본 확장 마켓으로 쓰고 다른 마켓을 추가할 수 있다.",
+      "원격 측정과 Microsoft 서비스, AI 기능을 빼고 만들었다.",
+      "Homebrew, Scoop, APT, DNF, Nix 등 여러 방식으로 설치할 수 있다."
+    ],
+    "use_cases": "VS Code의 확장과 사용 습관은 유지하면서 Electron 대신 네이티브로 만든 에디터를 써 보고 싶은 개발자, 그리고 원격 측정 없는 에디터를 원하는 사람에게 맞다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "3ccfe084bc9b4a9cc613aae5f1fb2a864b8d96b0",
+    "readme_truncated": false
+  }
 }

@@ -29,5 +29,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/996596?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "전 세계 뉴스·분쟁·해운·시장 정보를 지도 하나에 실시간으로 모아 보여 주는 오픈소스 대시보드",
+    "summary": "World Monitor는 세계 곳곳의 뉴스와 공개 출처 정보(OSINT)를 모아 하나의 실시간 지도 대시보드로 보여 주는 오픈소스 프로젝트이다. 지정학 동향, 분쟁, 해상·항공 교통, 금융 시장, 사이버, 기후 정보를 지도 위 레이어로 겹쳐 보고, AI가 뉴스를 요약한 브리핑도 제공한다. 웹, 데스크톱 앱, 터미널 대시보드, CLI, 여러 언어의 SDK, REST API, 모델 컨텍스트 프로토콜(MCP) 서버 등 다양한 방식으로 쓸 수 있다. TypeScript와 Vite, globe.gl·deck.gl로 만들어졌고 AGPL-3.0 라이선스이며, 도커로 직접 설치하면 Ollama를 이용한 로컬 AI로도 돌릴 수 있다.",
+    "features": [
+      "3D 지구본과 평면 지도 위에 분쟁, 해운, 항공, 시장, 기후 정보를 레이어로 표시한다.",
+      "여러 출처의 뉴스를 모아 AI가 요약한 브리핑을 만든다.",
+      "주요 31개국의 국가 불안정 지수(CII)와 주식·원자재·암호화폐 시장 지표를 보여 준다.",
+      "MCP 서버, REST API, CLI, Python·Go·Ruby SDK로 에이전트나 스크립트에서 데이터를 가져올 수 있다.",
+      "무료 웹 버전 외에 도커로 직접 설치해 운영할 수 있고 데스크톱 앱도 제공한다."
+    ],
+    "use_cases": "국제 정세, 공급망, 금융 시장 흐름을 한눈에 살펴야 하는 연구자, 기자, 투자자나 AI 에이전트에 실시간 세계 정보를 연결하고 싶은 개발자에게 알맞다.",
+    "category": "data",
+    "generated_at": "2026-12-20",
+    "readme_sha": "49fa8d6c8ef579b1f6232b0490930d7fd5208de2",
+    "readme_truncated": false
+  }
 }

@@ -25,5 +25,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/7244317?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W48",
+  "ko": {
+    "one_liner": "AI 코딩 에이전트의 계획과 코드 변경을 브라우저에서 검토하고 의견을 바로 돌려보내는 로컬 도구",
+    "summary": "Plannotator는 Claude Code, Codex, Copilot CLI, Gemini CLI, OpenCode 같은 AI 코딩 에이전트를 위한 로컬 브라우저 기반 검토 화면이다. 에이전트가 계획을 세우거나 작업을 마치면 브라우저에 화면이 열리고, 사용자는 그 위에 표시와 댓글을 남겨 에이전트에게 바로 피드백으로 보낼 수 있다. 계획 문서뿐 아니라 마크다운, HTML, 로컬에서 실행 중인 웹사이트, 코드 변경 내용(diff)과 GitHub·GitLab의 PR도 검토할 수 있다. 여러 에이전트가 남긴 질문과 결과물을 한 곳에 모아 답하는 'Inbox' 기능도 있으며, TypeScript로 작성되었다.",
+    "features": [
+      "에이전트가 계획을 만들면 자동으로 검토 화면이 열려 승인하거나, 구조화된 피드백과 함께 거절할 수 있다.",
+      "로컬 변경 사항이나 GitHub PR·GitLab MR의 코드 차이에 줄 단위 댓글을 달아 에이전트에게 돌려보낸다.",
+      "큰 변경은 에이전트가 중요한 순서대로 장(chapter)을 나눠 보여 주는 안내형 리뷰를 제공한다.",
+      "여러 에이전트의 메시지·질문·파일을 한 창에서 받아 답하는 Inbox를 제공하며, 모델 컨텍스트 프로토콜(MCP)로도 연결된다.",
+      "계획을 링크로 팀원과 공유하고, 승인된 계획을 Obsidian, Bear, Notion에 저장할 수 있다."
+    ],
+    "use_cases": "AI 코딩 에이전트에게 일을 맡기되 계획과 결과물을 꼼꼼히 확인하고 의견을 정확히 전달하고 싶은 개발자에게 맞다. 여러 에이전트를 동시에 돌리면서 결정할 일을 한곳에서 처리하고 싶을 때도 쓸 수 있다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "3e6a78f070cf67096affa7c25291ef3cd558a118",
+    "readme_truncated": true
+  }
 }

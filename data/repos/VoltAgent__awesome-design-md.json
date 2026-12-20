@@ -25,5 +25,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/201282378?v=4",
-  "last_seen": "2026-W49"
+  "last_seen": "2026-W49",
+  "ko": {
+    "one_liner": "유명 브랜드 웹사이트의 디자인 규칙을 정리해 AI 코딩 에이전트가 비슷한 UI를 만들게 하는 DESIGN.md 모음",
+    "summary": "awesome-design-md는 여러 유명 웹사이트의 디자인 시스템을 분석해 DESIGN.md 파일로 정리한 모음이다. DESIGN.md는 색상, 글꼴, 버튼 모양 같은 디자인 규칙을 담은 평범한 마크다운 문서로, 프로젝트에 넣어 두면 AI 코딩 에이전트가 이를 읽고 일관된 화면을 만들 수 있다. 피그마 파일이나 별도 도구 없이 텍스트만으로 '이런 느낌의 페이지를 만들어 달라'고 지시할 수 있다는 점이 핵심이다. AI 플랫폼, 개발 도구, 핀테크, 쇼핑, 미디어 등 분야별로 Claude, GitHub, Stripe, Apple, Notion 같은 사이트의 DESIGN.md를 제공한다.",
+    "features": [
+      "실제 웹사이트에서 추출한 디자인 패턴, 토큰, 규칙을 DESIGN.md 형식으로 제공한다.",
+      "AI·개발 도구·핀테크·이커머스·미디어 등 분야별로 정리되어 있다.",
+      "파일을 프로젝트 루트에 넣기만 하면 코딩 에이전트나 Google Stitch가 읽을 수 있다.",
+      "원하는 웹사이트의 DESIGN.md를 따로 요청할 수 있다."
+    ],
+    "use_cases": "AI 코딩 에이전트로 랜딩 페이지나 웹 앱을 만들 때 특정 브랜드처럼 정돈된 디자인을 빠르게 입히고 싶은 개발자, 디자이너, 바이브 코더에게 알맞다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "cb87e4641eb933668270ca1536caa1c25b121146",
+    "readme_truncated": true
+  }
 }

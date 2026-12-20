@@ -24,5 +24,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/50469282?v=4",
-  "last_seen": "2026-W49"
+  "last_seen": "2026-W49",
+  "ko": {
+    "one_liner": "AI 코딩 에이전트가 말로 요청받은 다이어그램을 HTML+SVG 파일 하나로 그려 주는 에이전트 스킬",
+    "summary": "diagram-design은 Claude Code, Codex, Cursor, GitHub Copilot 같은 AI 에이전트에 설치해 쓰는 에이전트 스킬(Agent Skill)로, 다이어그램을 그리는 방법과 디자인 규칙을 담고 있다. 사용자가 \"앱 구조도를 그려 줘\"처럼 평범한 말로 요청하면 에이전트가 알맞은 다이어그램 종류를 고르고, 브라우저에서 바로 열리는 HTML 파일 하나(SVG 그림 포함)를 만든다. 구조도, 순서도, 시퀀스 다이어그램, 간트 차트, 사분면 등 54가지 종류를 지원하며, 각 종류마다 밝은 테마·어두운 테마·편집 디자인 버전이 있다. 그림자 없이 얇은 선과 강조색 하나만 쓰는 정해진 스타일을 따르고, 웹사이트 주소를 알려 주면 그 사이트의 색과 글꼴을 가져와 다이어그램에 적용한다.",
+    "features": [
+      "구조도, 순서도, ER 다이어그램, 타임라인, 사분면, 간트 차트 등 54가지 다이어그램 종류를 지원한다.",
+      "결과물은 별도 빌드나 자바스크립트 없이 더블클릭으로 열리는 HTML 파일 하나이며, SVG나 PNG로 내보낼 수 있다.",
+      "웹사이트 주소를 주면 색상과 글꼴을 가져와 이후 모든 다이어그램을 그 브랜드 스타일에 맞춘다.",
+      "Mermaid, draw.io, Excalidraw, PlantUML로 만든 기존 다이어그램을 이 스타일로 다시 그린다.",
+      "설치 상태와 PNG 내보내기 환경을 점검하는 진단(doctor) 명령을 제공한다."
+    ],
+    "use_cases": "블로그 글, 발표 자료, 기술 문서에 넣을 깔끔한 다이어그램이 필요한데 직접 그리기는 번거로운 사람에게 맞다. 다만 README는 자주 바뀌는 Git 문서용으로는 텍스트로 수정하기 쉬운 Mermaid가 더 낫다고 밝히고 있다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "2100b73717f9c063e09736eda90672f7742d1f8c",
+    "readme_truncated": true
+  }
 }

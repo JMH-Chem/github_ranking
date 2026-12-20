@@ -36,5 +36,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
-  "last_seen": "2026-W49"
+  "last_seen": "2026-W49",
+  "ko": {
+    "one_liner": "레딧·X·유튜브 등 여러 소셜 플랫폼에서 최근 30일 반응을 모아 요약해 주는 AI 에이전트 리서치 스킬",
+    "summary": "last30days는 어떤 주제에 대해 최근 30일 동안 사람들이 실제로 어떤 이야기를 했는지 여러 플랫폼에서 한꺼번에 찾아 정리해 주는 AI 에이전트 스킬이다. Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub 등 수십 개 출처를 동시에 검색하고, 추천 수·좋아요·조회 수·예측 시장 배당처럼 실제 참여도를 기준으로 점수를 매긴 뒤 AI가 하나의 브리핑으로 종합한다. Reddit, HN, Polymarket, GitHub는 별도 설정 없이 바로 쓸 수 있고, 다른 출처는 설정 마법사나 사용자의 키·로그인으로 추가한다. 회사를 검색하면 채용 페이지와 미국 특허 출원을 읽어 아직 발표되지 않은 움직임을 짚어 주는 기능도 있으며, Python으로 작성되었다.",
+    "features": [
+      "Reddit, X, YouTube, TikTok, HN, Polymarket 등 여러 출처를 동시에 검색한다.",
+      "추천 수, 좋아요, 조회 수, 예측 시장 배당 같은 실제 참여 지표로 결과에 점수를 매긴다.",
+      "AI가 결과를 종합해 인용문과 수치가 들어간 하나의 보고서로 정리한다.",
+      "회사 검색 시 채용 공고와 특허 출원, 주가 변화를 함께 살펴본다.",
+      "Claude Code 플러그인과 Agent Skills 형식으로 Codex, Cursor, Gemini CLI 등에 설치할 수 있다."
+    ],
+    "use_cases": "미팅 전에 상대방이나 회사의 최근 소식을 파악하거나, 제품을 사기 전 실제 사용자 반응을 확인하거나, 빠르게 변하는 분야의 최신 흐름을 따라잡고 싶을 때 쓰기 좋다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "97c0a8b3ad64cad17bde4878efec377eb46bcaf3",
+    "readme_truncated": true
+  }
 }

@@ -34,5 +34,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/114428061?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "웹캠 얼굴 추적으로 2D 캐릭터를 움직이는 브라우저용 Live2D 스타일 애니메이션 작업 도구",
+    "summary": "LangCore Live2D Studio는 브라우저에서 2D 캐릭터 그림을 움직이게 만드는 WebGL2 기반 애니메이션·얼굴 캡처(face capture) 작업 공간이다. 캐릭터 설정화 한 장을 생성형 이미지 모델 Nano Banana 3로 47개 층(레이어)으로 나누고, 카메라를 켜면 고개 돌리기·눈 깜빡임·미소 같은 표정을 따라 캐릭터가 움직인다. 비공개 Cubism SDK에 의존하지 않고 자체 WebGL2 엔진으로 그물망 변형과 머리카락·옷자락의 물리 흔들림을 구현했으며, 얼굴 추적은 MediaPipe로 기기 안에서만 처리한다. TypeScript와 React로 만들어졌고 Cloudflare Workers에 배포할 수 있으며, AI 코딩 에이전트가 같은 과정을 재현하도록 돕는 에이전트 스킬(Agent Skill)도 함께 들어 있다.",
+    "features": [
+      "MediaPipe로 얼굴의 52가지 신호를 로컬에서 추적해 캐릭터 표정과 움직임에 반영하고, 마이크 소리로 입 모양을 맞춘다.",
+      "자체 WebGL2 엔진으로 곡면 변형과 몸·목·머리를 잇는 움직임을 처리한다.",
+      "여러 갈래의 진자 물리로 앞머리, 옆머리, 치마, 리본 등이 자연스럽게 흔들린다.",
+      "스냅숏 PNG, 편집 데이터, 공유 링크, 오프라인 HTML 카드로 작업 결과를 저장·공유한다.",
+      "공개 GitHub 저장소를 확장 팩으로 불러와 캐릭터, 액세서리, 플러그인을 추가할 수 있다."
+    ],
+    "use_cases": "캐릭터 그림 한 장으로 움직이는 아바타를 만들어 보고 싶은 버튜버(VTuber)나 일러스트레이터, 그리고 브라우저 기반 2D 애니메이션 기술에 관심 있는 개발자에게 맞다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "95e897156b0fb4c696ac20705b39ac5653c94a47",
+    "readme_truncated": false
+  }
 }

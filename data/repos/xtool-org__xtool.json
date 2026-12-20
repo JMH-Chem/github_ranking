@@ -22,5 +22,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/210473630?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "리눅스·윈도우·맥에서 Xcode 없이 iOS 앱을 빌드하고 기기에 설치하는 크로스 플랫폼 도구",
+    "summary": "xtool은 애플의 개발 도구인 Xcode의 기능을 열린 표준으로 다시 구현한 크로스 플랫폼 도구이다. 원래 iOS 앱은 맥의 Xcode가 있어야 만들 수 있지만, xtool을 쓰면 리눅스, 윈도우(WSL), macOS에서 Swift 패키지 관리자(SwiftPM) 프로젝트를 iOS 앱으로 빌드할 수 있다. 앱 서명과 기기 설치, 애플 개발자 서비스와의 연동도 명령줄에서 처리한다. Swift로 작성되었으며, 베타인 2.0에서는 핫 리로드, Xcode 프로젝트 빌드, macOS 앱 컴파일도 지원한다.",
+    "features": [
+      "SwiftPM 패키지를 iOS 앱으로 빌드한다.",
+      "iOS 앱에 서명하고 연결된 기기에 설치·실행·삭제한다.",
+      "애플 개발자 서비스 인증과 관련 작업을 명령줄에서 처리한다.",
+      "XKit 라이브러리로 다른 Swift 앱에서도 iOS 기기나 애플 개발자 서비스와 연동할 수 있다."
+    ],
+    "use_cases": "맥이 없거나 리눅스·윈도우 환경에서 작업하는 개발자가 iOS 앱을 만들어 자기 아이폰에 설치해 보고 싶을 때 쓰기 좋다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "1a3666d33f215e2035292624186c3d4da562e4da",
+    "readme_truncated": false
+  }
 }

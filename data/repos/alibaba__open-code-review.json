@@ -22,5 +22,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/1961952?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W48",
+  "ko": {
+    "one_liner": "정해진 처리 절차와 LLM 에이전트를 결합해 코드 변경을 줄 단위로 검토하는 AI 코드 리뷰 명령줄 도구",
+    "summary": "Open Code Review는 Git의 변경 내용(diff)을 읽어 대규모 언어 모델(LLM)에게 검토를 맡기고, 줄 단위로 정확한 리뷰 댓글을 만들어 주는 명령줄(CLI) 도구다. README에 따르면 알리바바 그룹 내부에서 쓰던 AI 코드 리뷰 도우미를 오픈소스로 공개한 것이다. 일반 에이전트로 리뷰할 때 생기는 파일 누락, 줄 위치 어긋남, 들쭉날쭉한 품질을 줄이기 위해, 검토할 파일 선택·관련 파일 묶기·규칙 연결·댓글 위치 보정은 정해진 프로그램 로직이 맡고 맥락 탐색과 판단은 에이전트가 맡는 혼합 구조를 쓴다. Go로 작성되었고 OpenAI·Anthropic 호환 모델을 지원하며, Apache-2.0 라이선스로 공개되어 있다.",
+    "features": [
+      "작업 중인 변경, 브랜치 범위, 특정 커밋을 검토하고 줄 단위로 구조화된 리뷰 댓글을 만든다.",
+      "변경 내역이 없는 낯선 코드베이스도 `ocr scan`으로 파일 전체를 검토할 수 있다.",
+      "널 참조, 스레드 안전성, XSS, SQL 인젝션 등을 다루는 여러 언어용 규칙이 내장되어 있다.",
+      "Claude Code, Codex, Cursor 등에서 스킬로 쓸 수 있고, 별도 API 키 없이 기존 에이전트가 검토를 수행하는 위임 모드를 지원한다.",
+      "GitHub Actions, GitLab CI, Gerrit 등과 연동하는 CI/CD 통합과 리뷰 세션 뷰어를 제공한다."
+    ],
+    "use_cases": "코드 리뷰에 AI를 쓰고 싶지만 일반 코딩 에이전트의 리뷰가 파일을 빠뜨리거나 위치가 틀리는 문제를 겪는 개발팀에게 맞다. CI 파이프라인에 자동 코드 리뷰를 붙이거나 처음 보는 코드베이스를 점검할 때도 쓸 수 있다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "24b1565e3e7ae79f07de6aa209a6936abcdbb3f3",
+    "readme_truncated": false
+  }
 }

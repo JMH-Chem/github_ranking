@@ -22,5 +22,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/166579949?v=4",
-  "last_seen": "2026-W43"
+  "last_seen": "2026-W43",
+  "ko": {
+    "one_liner": "노드를 연결해 이미지·영상·오디오·3D를 생성하는 확산 모델용 그래픽 도구이자 엔진",
+    "summary": "ComfyUI는 확산 모델(diffusion model) 같은 생성형 AI 모델로 이미지, 영상, 오디오, 3D 모델 등을 만드는 프로그램이다. 코드를 쓰는 대신 화면 위에 노드(node)라는 블록을 선으로 이어 작업 흐름(workflow)을 짜고, 이를 저장해 다시 쓸 수 있다. Stable Diffusion, Flux, Wan, Hunyuan 등 여러 공개 모델을 기본으로 지원하고, 내 컴퓨터에서 오프라인으로 돌릴 수 있도록 메모리 관리와 모델 오프로딩 기능을 갖췄다. Python과 PyTorch로 만들어졌으며 Windows, Linux, macOS에서 쓸 수 있고, 데스크톱 앱·포터블 설치·클라우드 등 여러 방식으로 제공된다.",
+    "features": [
+      "노드 그래프로 이미지·영상·오디오·3D·텍스트 생성 작업 흐름을 코드 없이 만들고 재사용한다.",
+      "인페인팅, 아웃페인팅, 업스케일, 마스크 합성, 깊이 추정 같은 편집 도구가 기본으로 들어 있다.",
+      "만든 이미지나 영상을 캔버스에 끌어다 놓으면 그것을 만든 작업 흐름과 시드 값을 그대로 불러온다.",
+      "로컬 API와 앱 모드(App Mode)로 복잡한 작업 흐름을 다른 프로그램이나 간단한 화면에 연결할 수 있다.",
+      "커스텀 노드로 기능을 넓힐 수 있고 ComfyUI-Manager로 설치·업데이트한다."
+    ],
+    "use_cases": "내 컴퓨터에서 생성형 AI로 그림이나 영상을 만들면서 과정을 세밀하게 조절하고 싶은 크리에이터, 그리고 생성 작업 흐름을 서비스나 제작 파이프라인에 붙이려는 개발자에게 맞다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "2de691bdb3483b221553d83a553650c323235110",
+    "readme_truncated": false
+  }
 }

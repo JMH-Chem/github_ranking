@@ -54,6 +54,7 @@ def test_exclusions():
                                    blocked) is None
     assert rising.exclusion_reason(cand("a/ai-jailbreaks"), blocked) == "keyword"
     assert rising.exclusion_reason(cand("a/b", topics=["keygen"]), blocked) == "keyword"
+    assert rising.exclusion_reason(cand("a/Hentai-Park"), blocked) == "keyword"
     assert rising.exclusion_reason(cand("a/b"), blocked, {"a/b"}) == "blocklist"
     assert rising.exclusion_reason(cand("a/b"), blocked, {"a/*"}) == "blocklist"
     assert rising.exclusion_reason(cand("a/b"), blocked) is None

@@ -24,5 +24,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/196133609?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "웹 페이지와 터미널에 움직이는 아스키 아트를 넣어 주는 타입스크립트 라이브러리",
+    "summary": "ascii.rest는 웹 페이지에 움직이는 아스키 아트(문자로 그린 그림)를 넣는 타입스크립트(TypeScript) 라이브러리다. 회전하는 도넛, 로딩 표시, 차트, 프로그래밍 언어 로고, 리눅스 배포판 로고 등 245개의 작품을 React, Next.js, Astro에서 쓰거나 빌드 과정 없이 HTML 태그 하나로 넣을 수 있다. 개발자는 터미널 느낌의 단순한 웹사이트 스타일을 해치지 않으면서 약간의 움직임을 더하려고 만들었다고 설명한다. 스크립트가 돌지 않는 GitHub README용으로 애니메이션 SVG와 글자 배너를 제공하고, 터미널에서 재생하거나 CLI 시작 화면으로 쓸 수도 있다.",
+    "features": [
+      "React·Next.js·Astro 컴포넌트와 빌드 없이 쓰는 HTML 태그로 245개 작품을 페이지에 넣는다.",
+      "GitHub README에 넣을 수 있는 애니메이션 SVG 로고와, URL만으로 만드는 글자 배너를 제공한다.",
+      "kit 모듈로 바다, 불꽃, 시계 같은 작품을 이름과 옵션만으로 직접 만들 수 있다.",
+      "자신의 로고나 사진을 브라우저 안에서 아스키 애니메이션으로 바꿀 수 있다.",
+      "터미널에서 작품을 재생하거나 CLI 프로그램의 시작 화면과 배너로 쓸 수 있다."
+    ],
+    "use_cases": "미니멀한 터미널 스타일 웹사이트나 GitHub README를 꾸미고 싶은 개발자, CLI 도구에 시작 화면을 넣고 싶은 사람에게 알맞다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "e647927524b6cee66fd8b84a9b4e8adb61b446ba",
+    "readme_truncated": true
+  }
 }

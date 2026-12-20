@@ -26,5 +26,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/155424887?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "AI 모델이 글 대신 화면(UI)을 만들어 실시간으로 그려 내게 하는 생성형 UI 프레임워크",
+    "summary": "OpenUI는 AI 모델의 출력을 글자에 그치지 않고 차트, 표, 입력 폼 같은 실제 화면 요소로 바꿔 보여 주는 생성형 UI(Generative UI) 프레임워크이다. 핵심은 스트리밍에 맞춰 설계된 간결한 언어인 OpenUI Lang으로, 개발자가 허용한 컴포넌트 목록에서 모델용 지시문(프롬프트)을 만들고 모델이 답을 내보내는 동안 화면을 조금씩 그려 나간다. README에 따르면 같은 내용을 JSON으로 표현할 때보다 토큰을 최대 67% 적게 쓴다. React, Vue, Svelte, Angular, SwiftUI, Jetpack Compose용 런타임이 있고, Slack·Teams·Discord·Telegram·WhatsApp에서는 상호작용 가능한 카드 메시지로 바꿔 보여 준다.",
+    "features": [
+      "모델 출력을 스트리밍으로 받으면서 화면을 점진적으로 그리는 렌더러를 제공한다.",
+      "허용한 컴포넌트 라이브러리로부터 모델용 시스템 프롬프트를 자동으로 만든다.",
+      "차트, 폼, 표, 레이아웃 등 기본 컴포넌트 라이브러리와 채팅 화면을 제공한다.",
+      "웹 프레임워크와 iOS·안드로이드, 채팅 앱 메시지까지 같은 출력으로 렌더링한다.",
+      "LangChain·LangGraph 연동 패키지와 앱 뼈대를 만드는 CLI가 있다."
+    ],
+    "use_cases": "AI 비서나 챗봇이 답변을 글 대신 표, 차트, 입력 폼 같은 대화형 화면으로 보여 주게 만들고 싶은 웹·앱 개발자에게 알맞다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "abda4a93c2dee808ff9797e29aff44a50d5fe2ad",
+    "readme_truncated": false
+  }
 }

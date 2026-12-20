@@ -24,5 +24,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/263587422?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "바뀐 함수에 영향받는 부분만 다시 검사하고 테스트하는 Rust 컴파일러이자 빌드 도구",
+    "summary": "Blaze는 Rust 코드를 수정한 뒤 다시 빌드하는 시간을 줄이는 것을 목표로 한 독자적인 Rust 컴파일러이자 빌드 시스템이다. 함수나 타입 같은 항목 단위로 작업 결과를 캐시해 두고, 코드를 고치면 영향받지 않은 검사는 재사용하고 바뀐 부분에 의존하는 테스트만 다시 실행한다. 실행할 때 함수가 호출되는 순간 컴파일하는 JIT 방식을 써서 별도 링크 단계 없이 바로 실행할 수 있다. 기존 rustc, Cargo, LLVM 없이 동작하며, 기존 Cargo.toml 프로젝트에서 그대로 쓸 수 있다. README의 2026년 10월 측정에서는 함수 하나를 고친 뒤 재빌드 시간이 Cargo보다 19~83배 짧았다고 밝힌다.",
+    "features": [
+      "blaze check, blaze test, blaze run 명령으로 기존 Cargo 프로젝트를 검사·테스트·실행한다.",
+      "항목 단위 캐시로 바뀐 코드에 의존하는 검사와 테스트만 다시 실행한다.",
+      "JIT 실행으로 링크 단계 없이 바로 실행하고, 필요하면 미리 컴파일한 실행 파일도 만든다.",
+      "대화형 Rust 실행 환경(REPL)과 크레이트 간 질의 명령(blaze eval)을 제공한다.",
+      "macOS(애플 실리콘)와 리눅스를 지원하며 윈도우는 실험 단계다."
+    ],
+    "use_cases": "큰 Rust 프로젝트에서 작은 수정 후에도 빌드와 테스트를 오래 기다려야 하는 개발자나, 수정과 확인을 빠르게 반복하는 AI 코딩 에이전트 환경에 쓸 만하다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "910be03bd3a855355c8796875ea245c5e3d21281",
+    "readme_truncated": false
+  }
 }

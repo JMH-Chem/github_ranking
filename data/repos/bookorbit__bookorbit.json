@@ -27,5 +27,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/279911312?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "전자책, PDF, 오디오북, 만화를 한곳에 모아 읽고 듣는 셀프호스팅 독서 플랫폼",
+    "summary": "BookOrbit은 전자책, PDF, 오디오북, 만화를 내 서버 하나에 모아 두고 웹, 아이폰·아이패드, 애플워치, 안드로이드, 코보(Kobo), KOReader에서 읽고 들을 수 있게 하는 오픈소스 셀프호스팅 서재다. 한 기기에서 읽던 위치와 하이라이트, 메모가 다른 기기로 그대로 이어지도록 동기화해, 여러 기기와 앱에 흩어진 독서 기록 문제를 푼다. 전자책과 오디오북을 묶어 낭독에 맞춰 글자를 강조하는 리드얼롱, 메타데이터 자동 수집, 독서 통계, OPDS와 Send-to-Kindle 전송, 다중 사용자와 OIDC 단일 로그인(SSO)을 지원한다. 도커(Docker)로 설치하며 서버는 NestJS, 웹 화면은 Vue로 만들었다.",
+    "features": [
+      "EPUB·MOBI·PDF·만화(CBZ 등)·오디오북(M4B·MP3 등)을 플러그인 없이 웹에서 바로 읽고 듣는다.",
+      "웹, 모바일 앱, 코보, KOReader 사이에서 진도와 하이라이트를 양방향으로 동기화한다.",
+      "구글 북스, 오픈 라이브러리 등 내장 메타데이터 제공처 12개와 외부 제공처 15개로 책 정보를 채운다.",
+      "관리자가 켜면 읽은 부분까지만 사용해 줄거리와 인물을 알려 주는 AI 독서 도우미를 쓸 수 있다.",
+      "Hardcover, Readwise, StoryGraph로 기록을 보내고 Calibre-Web Automated, Audiobookshelf 등에서 데이터를 가져온다."
+    ],
+    "use_cases": "가지고 있는 전자책과 오디오북을 직접 관리하면서 여러 기기에서 이어 읽고 싶은 사람, 가족이나 지인과 서재를 함께 쓰려는 셀프호스팅 사용자에게 맞다.",
+    "category": "infra",
+    "generated_at": "2026-12-20",
+    "readme_sha": "f0da10e2ec6e71d33834cb1110afea9d82e3c65a",
+    "readme_truncated": false
+  }
 }

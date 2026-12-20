@@ -41,7 +41,8 @@ MIN_STARS_WEEK = 100        # weekly gain (real or estimated) needed to be recom
 ESTABLISHED_DAYS = 365      # repos older than this need real momentum to count as rising:
 ESTABLISHED_MIN_RATIO = 0.05  # weekly gain / total stars
 # Never recommend repos whose name, description or topics contain these words.
-BLOCKED_KEYWORDS = ["jailbreak", "jailbreaks", "keygen", "cracked", "piracy", "warez"]
+BLOCKED_KEYWORDS = ["jailbreak", "jailbreaks", "keygen", "cracked", "piracy", "warez",
+                    "hentai", "nsfw", "porn"]
 # Hand-maintained list of repos to leave out (owner/name or owner/*).
 BLOCKLIST_FILE = ROOT / "pipeline" / "blocklist.txt"
 NEW_REPO_DAYS = 30           # "new repo" search window

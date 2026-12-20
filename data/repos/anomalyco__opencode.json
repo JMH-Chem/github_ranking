@@ -15,5 +15,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
-  "last_seen": "2026-W43"
+  "last_seen": "2026-W43",
+  "ko": {
+    "one_liner": "터미널과 데스크톱 앱에서 쓰는 오픈소스 AI 코딩 에이전트",
+    "summary": "OpenCode는 오픈소스 AI 코딩 에이전트로, 터미널에서 명령줄 도구로 쓰거나 베타 버전 데스크톱 앱으로 쓸 수 있다. Tab 키로 두 가지 기본 에이전트를 오가며 쓰는데, build는 개발 작업을 위해 모든 권한을 가진 기본 에이전트이고, plan은 파일 수정을 기본으로 막고 셸 명령 실행 전에 허락을 구하는 읽기 전용 분석 에이전트다. 복잡한 검색이나 여러 단계 작업에는 general 하위 에이전트를 @general로 불러 쓸 수 있다. 설치 스크립트, npm, Homebrew, pacman, Nix 등 다양한 방법으로 설치할 수 있으며, TypeScript로 작성되었다.",
+    "features": [
+      "전체 권한으로 개발 작업을 하는 build 에이전트를 기본으로 제공한다.",
+      "파일 수정을 막고 명령 실행 전 허락을 구하는 읽기 전용 plan 에이전트로 코드를 안전하게 탐색한다.",
+      "복잡한 검색과 여러 단계 작업을 맡는 general 하위 에이전트를 @general로 부른다.",
+      "macOS, Windows, Linux용 데스크톱 앱(베타)을 제공한다.",
+      "npm, Homebrew, pacman, mise, Nix 등 여러 패키지 관리자로 설치할 수 있다."
+    ],
+    "use_cases": "터미널에서 AI에게 코드 작성, 수정, 분석을 맡기고 싶은 개발자에게 맞다. 낯선 코드베이스를 파악하거나 변경 계획을 세울 때는 plan 에이전트로 안전하게 살펴볼 수 있다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "0184babab2f1daa14beeb0f15af1ca3c8534933e",
+    "readme_truncated": false
+  }
 }

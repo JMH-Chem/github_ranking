@@ -36,5 +36,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/65011256?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W48",
+  "ko": {
+    "one_liner": "AI 에이전트가 메모 앱 Obsidian과 그 파일 형식을 다룰 수 있게 가르치는 공식 스킬 모음",
+    "summary": "obsidian-skills는 메모·지식 관리 앱 옵시디언(Obsidian)을 AI 에이전트가 다룰 수 있도록 만든 에이전트 스킬(Agent Skills) 모음이다. 에이전트 스킬 명세를 따르기 때문에 Claude, Claude Code, ChatGPT, Cursor, GitHub Copilot, OpenCode 등 스킬을 지원하는 여러 에이전트에서 쓸 수 있다. 옵시디언식 마크다운, 데이터베이스처럼 보는 Bases, 화이트보드 형식의 JSON Canvas 파일을 만들고 고치는 방법과, 옵시디언 CLI·헤드리스 동기화 도구 사용법을 에이전트에게 알려 준다. 여러 에이전트의 공식 플러그인 디렉터리에서 설치할 수 있고, 그 밖의 에이전트는 `npx skills` 명령으로 설치한다.",
+    "features": [
+      "위키링크, 임베드, 콜아웃, 속성 등 옵시디언 전용 문법이 들어간 마크다운 문서를 만들고 고친다.",
+      "보기, 필터, 수식, 요약이 들어간 Obsidian Bases(.base) 파일과 노드·연결선이 있는 JSON Canvas(.canvas) 파일을 다룬다.",
+      "옵시디언 CLI로 보관함(vault)을 조작하고 플러그인·테마 개발을 돕는다.",
+      "데스크톱 앱 없이 명령줄에서 보관함을 동기화하고 게시하는 Obsidian Headless 사용법을 담고 있다.",
+      "웹 페이지에서 군더더기를 빼고 깔끔한 마크다운을 뽑는 Defuddle, JSON·CSV 데이터로 마크다운 템플릿을 채우는 Knap 스킬이 있다."
+    ],
+    "use_cases": "옵시디언으로 메모와 지식을 관리하면서 AI 에이전트에게 노트 작성·정리를 맡기고 싶은 사람에게 맞다. 웹 자료를 마크다운으로 모으거나 데이터로 노트를 대량 생성할 때도 쓸 수 있다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "b959bae4bd7e4f07bec34d5dcbca7d55dadbba25",
+    "readme_truncated": false
+  }
 }

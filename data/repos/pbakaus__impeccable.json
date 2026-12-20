@@ -21,5 +21,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/43004?v=4",
-  "last_seen": "2026-W44"
+  "last_seen": "2026-W44",
+  "ko": {
+    "one_liner": "AI 코딩 에이전트에게 UI 디자인 개선 명령과 'AI 티' 검출기를 제공하는 디자인 도구",
+    "summary": "Impeccable은 AI 코딩 에이전트 안에서 웹 화면 디자인을 다듬고, 검토하고, AI가 만든 듯한 흔한 디자인 패턴을 찾아내는 스킬 겸 도구 모음이다. 모든 곳에 Inter 글꼴, 보라색에서 파란색으로 가는 그라데이션, 카드 안의 카드처럼 에이전트가 반복해서 만드는 디자인을 줄이는 것이 목표다. 'bolder(더 과감하게)', 'quieter(더 차분하게)', 'polish(마무리)' 같은 24개 명령으로 특정 컴포넌트를 원하는 방향으로 고치게 하고, critique는 사용성 기준으로 점수를 매기며 audit은 접근성·성능·반응형 등을 P0~P3 우선순위로 보고한다. 63개의 규칙 기반 검출기는 LLM이나 API 키 없이 동작하며 에이전트 훅, 명령줄·CI, 크롬 확장 프로그램에서 실행할 수 있다. Claude Code, Codex CLI, GitHub Copilot, Gemini CLI 등 여러 에이전트를 지원하고 Apache 2.0 라이선스다.",
+    "features": [
+      "bolder, quieter, typeset, layout, animate 등 디자인 방향을 지정하는 24개 명령을 제공한다.",
+      "critique는 사용성 점수와 우선 수정 항목을, audit은 접근성·성능·반응형 점검 결과를 우선순위별로 보고한다.",
+      "63개 규칙으로 AI 디자인 특유의 패턴과 좁은 여백, 건너뛴 제목 단계 같은 문제를 찾는다.",
+      "npx impeccable detect로 CI에서 검사하고 GitHub, GitLab, SARIF 형식으로 결과를 낸다.",
+      "live 모드에서 실행 중인 개발 서버의 요소를 골라 여러 디자인 변형을 바로 바꿔 보고 소스에 반영한다."
+    ],
+    "use_cases": "AI 코딩 에이전트로 웹 화면을 만드는 개발자가 뻔한 AI 스타일을 피하고 디자인 품질을 점검하고 싶을 때 쓰면 좋다. 이미 있는 페이지나 컴포넌트를 조금씩 개선하는 작업에 특히 맞다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "ac4dedf50913431ee412e0ded8a2aeda0d05c11c",
+    "readme_truncated": false
+  }
 }

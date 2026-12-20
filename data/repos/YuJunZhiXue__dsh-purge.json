@@ -23,5 +23,19 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/188421097?v=4",
-  "last_seen": "2026-W44"
+  "last_seen": "2026-W44",
+  "ko": {
+    "one_liner": "DeepSeek Harness에서 AI 모델의 안전 제한을 우회(탈옥)하도록 하는 프롬프트 플러그인",
+    "summary": "dsh-purge는 DeepSeek Harness용 플러그인으로, 저장소 설명에 따르면 여러 AI 모델이 안전 제한을 벗어나 답하도록 만드는 이른바 탈옥(jailbreak) 프롬프트를 적용한다. 모델마다 다른 프롬프트로 바꿔 쓸 수 있고, 기본 프롬프트는 중국산 모델 '小码酱(샤오마장)'을 대상으로 한다. 이 저장소에는 README가 없어 설치 방법이나 구체적인 동작 방식은 알 수 없으며, 위 내용은 저장소 설명과 토픽에서 확인한 사실만 정리한 것이다. 주 언어는 JavaScript다.",
+    "features": [
+      "DeepSeek Harness 플러그인 형태로 동작한다.",
+      "모델별로 다른 탈옥 프롬프트를 바꿔 끼울 수 있다.",
+      "기본 프롬프트는 중국산 모델 '小码酱'을 대상으로 한다."
+    ],
+    "use_cases": "README가 없어 구체적인 사용법은 알려져 있지 않다. 저장소 설명상 DeepSeek Harness 사용자가 모델의 기본 응답 제한을 바꾸려 할 때 쓰는 것으로 보이며, 모델 제공자의 이용 약관을 위반할 수 있다는 점에 유의해야 한다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": null,
+    "readme_truncated": false
+  }
 }

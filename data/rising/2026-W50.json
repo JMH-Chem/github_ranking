@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "generated_at": "2026-12-14T13:58:41+00:00",
+  "generated_at": "2026-12-20T14:40:02+00:00",
   "categories": [
     {
       "key": "ai-llm",
@@ -16,33 +16,6 @@
           "reason": "최근 7일 ★ 약 +6,539 (추정) · 공개 일주일 이내"
         },
         {
-          "repo": "HKUDS/Game-Anything",
-          "score": 11.2133,
-          "stars_week": 6355,
-          "stars_week_estimated": true,
-          "stars": 7263,
-          "age_days": 8,
-          "reason": "최근 7일 ★ 약 +6,355 (추정) · 공개 8일 차"
-        },
-        {
-          "repo": "Misakago/langcore-live2d-studio",
-          "score": 11.1834,
-          "stars_week": 3224,
-          "stars_week_estimated": true,
-          "stars": 3224,
-          "age_days": 5,
-          "reason": "최근 7일 ★ 약 +3,224 (추정) · 공개 일주일 이내"
-        },
-        {
-          "repo": "wrong-nebula/sculta",
-          "score": 10.4879,
-          "stars_week": 16163,
-          "stars_week_estimated": true,
-          "stars": 25399,
-          "age_days": 11,
-          "reason": "최근 7일 ★ 약 +16,163 (추정) · 공개 11일 차"
-        },
-        {
           "repo": "erkamyaman/sleepytoken",
           "score": 10.0469,
           "stars_week": 1418,
@@ -50,6 +23,33 @@
           "stars": 1418,
           "age_days": 6,
           "reason": "최근 7일 ★ 약 +1,418 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "warpdotdev/open-factory-spec",
+          "score": 9.9139,
+          "stars_week": 1288,
+          "stars_week_estimated": true,
+          "stars": 1288,
+          "age_days": 4,
+          "reason": "최근 7일 ★ 약 +1,288 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "baidu/Unlimited-SVG",
+          "score": 6.4937,
+          "stars_week": 1905,
+          "stars_week_estimated": true,
+          "stars": 5170,
+          "age_days": 19,
+          "reason": "최근 7일 ★ 약 +1,905 (추정) · 공개 19일 차"
+        },
+        {
+          "repo": "microsoft/FreeHand",
+          "score": 6.162,
+          "stars_week": 3017,
+          "stars_week_estimated": true,
+          "stars": 11637,
+          "age_days": 27,
+          "reason": "최근 7일 ★ 약 +3,017 (추정) · 공개 27일 차"
         }
       ]
     },
@@ -67,13 +67,13 @@
           "reason": "최근 7일 ★ 약 +1,728 (추정) · 공개 일주일 이내"
         },
         {
-          "repo": "Lemxy/WinRust",
-          "score": 5.5995,
-          "stars_week": 1342,
+          "repo": "rokartur/rscode",
+          "score": 6.7437,
+          "stars_week": 2550,
           "stars_week_estimated": true,
-          "stars": 4983,
-          "age_days": 26,
-          "reason": "최근 7일 ★ 약 +1,342 (추정) · 공개 26일 차"
+          "stars": 6922,
+          "age_days": 19,
+          "reason": "최근 7일 ★ 약 +2,550 (추정) · 공개 19일 차"
         },
         {
           "repo": "adramelech/MyXterm",
@@ -109,15 +109,6 @@
       "name": "웹·프론트엔드",
       "repos": [
         {
-          "repo": "egoist/mygo",
-          "score": 3.9948,
-          "stars_week": 695,
-          "stars_week_estimated": false,
-          "stars": 8389,
-          "age_days": 78,
-          "reason": "이번 주 ★ +695 · 공개 78일 차"
-        },
-        {
           "repo": "lucasmarkes/hairline",
           "score": 3.2373,
           "stars_week": 465,
@@ -152,6 +143,15 @@
           "stars": 1969,
           "age_days": 63,
           "reason": "최근 7일 ★ 약 +219 (추정) · 공개 63일 차"
+        },
+        {
+          "repo": "bas3line/ascii",
+          "score": 2.6396,
+          "stars_week": 141,
+          "stars_week_estimated": true,
+          "stars": 1371,
+          "age_days": 68,
+          "reason": "최근 7일 ★ 약 +141 (추정) · 공개 68일 차"
         }
       ]
     },
@@ -187,15 +187,6 @@
           "reason": "최근 7일 ★ 약 +105 (추정) · 공개 51일 차"
         },
         {
-          "repo": "ollaya-dev/ollaya",
-          "score": 2.55,
-          "stars_week": 132,
-          "stars_week_estimated": true,
-          "stars": 1523,
-          "age_days": 81,
-          "reason": "최근 7일 ★ 약 +132 (추정) · 공개 81일 차"
-        },
-        {
           "repo": "stackia/rtp2httpd",
           "score": 2.4184,
           "stars_week": 424,
@@ -216,15 +207,6 @@
       "name": "보안",
       "repos": [
         {
-          "repo": "twobirdsfly/Hentai-Park",
-          "score": 9.319,
-          "stars_week": 8532,
-          "stars_week_estimated": false,
-          "stars": 14276,
-          "age_days": 64,
-          "reason": "이번 주 ★ +8,532 · 전체 스타의 60%가 이번 주 유입 · 공개 64일 차"
-        },
-        {
           "repo": "Exploit-Garbage/Plumb",
           "score": 8.6836,
           "stars_week": 529,
@@ -232,6 +214,15 @@
           "stars": 529,
           "age_days": 2,
           "reason": "최근 7일 ★ 약 +529 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "DrCintas/quantum-safe",
+          "score": 6.6386,
+          "stars_week": 252,
+          "stars_week_estimated": true,
+          "stars": 324,
+          "age_days": 9,
+          "reason": "최근 7일 ★ 약 +252 (추정) · 공개 9일 차"
         },
         {
           "repo": "MehaanM/Operation-Phantom32",
@@ -276,31 +267,31 @@
           "reason": "최근 7일 ★ 약 +9,153 (추정) · 공개 일주일 이내"
         },
         {
-          "repo": "Ray-lea/Argus",
-          "score": 9.3787,
-          "stars_week": 11030,
-          "stars_week_estimated": false,
-          "stars": 19329,
-          "age_days": 63,
-          "reason": "이번 주 ★ +11,030 · 전체 스타의 57%가 이번 주 유입 · 공개 63일 차"
+          "repo": "HKUDS/Game-Anything",
+          "score": 11.2133,
+          "stars_week": 6355,
+          "stars_week_estimated": true,
+          "stars": 7263,
+          "age_days": 8,
+          "reason": "최근 7일 ★ 약 +6,355 (추정) · 공개 8일 차"
         },
         {
-          "repo": "LewisOrton/tailremote",
-          "score": 8.006,
-          "stars_week": 2231,
+          "repo": "Misakago/langcore-live2d-studio",
+          "score": 11.1834,
+          "stars_week": 3224,
           "stars_week_estimated": true,
-          "stars": 3824,
-          "age_days": 12,
-          "reason": "최근 7일 ★ 약 +2,231 (추정) · 공개 12일 차"
+          "stars": 3224,
+          "age_days": 5,
+          "reason": "최근 7일 ★ 약 +3,224 (추정) · 공개 일주일 이내"
         },
         {
-          "repo": "Nwflower/Reims-Go",
-          "score": 6.9262,
-          "stars_week": 1905,
+          "repo": "wrong-nebula/sculta",
+          "score": 10.4879,
+          "stars_week": 16163,
           "stars_week_estimated": true,
-          "stars": 4355,
-          "age_days": 16,
-          "reason": "최근 7일 ★ 약 +1,905 (추정) · 공개 16일 차"
+          "stars": 25399,
+          "age_days": 11,
+          "reason": "최근 7일 ★ 약 +16,163 (추정) · 공개 11일 차"
         }
       ]
     }

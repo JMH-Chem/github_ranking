@@ -15,5 +15,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/11896738?v=4",
-  "last_seen": "2026-W48"
+  "last_seen": "2026-W48",
+  "ko": {
+    "one_liner": "에르메스 전용 시계 화면을 일반 애플워치에서도 쓸 수 있게 해 주는 비공식 앱",
+    "summary": "HermesEnabler는 원래 에르메스 에디션 애플워치에서만 쓸 수 있는 에르메스 워치 페이스(시계 화면)를 다른 애플워치에서도 켜 주는 Objective-C 앱이다. 앱 스토어가 아닌 사이드로딩 방식으로 설치해야 하며, macOS에서는 Sideloadly, Windows에서는 WatchBridge 같은 도구와 애플 ID가 필요하고 아이폰과 워치 모두 개발자 모드를 켜야 한다. 워치에서 직접 설정을 바꾸는 방법(watchOS 27.0~27.3 beta 1)과, 실험적 기능으로 아이폰에서 워치 페이스를 동기화하는 방법(iOS 17.0~27.3, 27.4 beta 1)을 제공한다. README는 지원 버전이 정해져 있다고 밝히고, 본인 책임하에 사용하라고 안내한다.",
+    "features": [
+      "애플워치에서 원하는 에르메스 워치 페이스 옵션을 켜고 끌 수 있다.",
+      "설정을 바꾸기 전에 기기 정보(MobileGestalt) 백업을 만들고, 앱을 지우기 전에 원래대로 복원할 수 있다.",
+      "실험적 기능으로 아이폰 앱에서 에르메스 워치 페이스를 추가해 워치로 동기화하거나 다시 제거할 수 있다.",
+      "릴리스의 IPA 파일을 사이드로딩하거나 Xcode로 직접 빌드해 설치한다."
+    ],
+    "use_cases": "에르메스 에디션이 아닌 애플워치에서 에르메스 시계 화면을 써 보고 싶은 사용자에게 맞다. 지원되는 watchOS·iOS 버전에서만 동작하고 사이드로딩과 개발자 모드 설정이 필요하므로, 그 과정과 위험을 감수할 수 있는 사람에게 적합하다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "adcf59478bd84a5e48b24d3235a552d01f0cf2d3",
+    "readme_truncated": false
+  }
 }

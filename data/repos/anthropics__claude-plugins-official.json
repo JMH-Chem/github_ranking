@@ -19,5 +19,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
-  "last_seen": "2026-W43"
+  "last_seen": "2026-W43",
+  "ko": {
+    "one_liner": "Anthropic이 직접 만든 Claude Code 플러그인을 모아 둔 공식 마켓플레이스 저장소",
+    "summary": "이 저장소는 Anthropic이 만든 Claude용 플러그인과 Claude Code의 claude-plugins-official 마켓플레이스를 담고 있다. 플러그인은 슬래시 명령(slash command), 에이전트 정의, 스킬(skill), 모델 컨텍스트 프로토콜(MCP) 서버 설정 등을 묶어 Claude Code의 기능을 넓히는 꾸러미다. Claude Code 안에서 /plugin install 명령이나 /plugin 메뉴의 Discover 화면으로 바로 설치할 수 있다. README에 따르면 외부 개발자의 플러그인 등록은 claude.ai 디렉터리로 옮겨 갔고, 이 저장소는 점차 Anthropic 자체 플러그인만 남기는 방향으로 바뀌고 있다.",
+    "features": [
+      "/plugins 폴더에 Anthropic이 개발·관리하는 플러그인이 들어 있다.",
+      "/external_plugins 폴더에 예전에 등록된 외부 플러그인과 Discord·Telegram 등 채널 플러그인이 있다.",
+      "Claude Code에서 /plugin install 명령으로 플러그인을 바로 설치할 수 있다.",
+      "플러그인 메타데이터, MCP 설정, 명령, 에이전트, 스킬로 이루어진 표준 폴더 구조를 안내한다.",
+      "플러그인 이름 변경 시 기존 설치가 자동으로 옮겨지도록 renames 설정을 지원한다."
+    ],
+    "use_cases": "Claude Code를 쓰면서 공식 플러그인으로 기능을 더하고 싶은 개발자, 그리고 Claude Code 플러그인 구조를 참고해 직접 만들어 보려는 사람에게 맞다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "5a5c942035dc451b226bb146ed9762c21a3beed0",
+    "readme_truncated": false
+  }
 }

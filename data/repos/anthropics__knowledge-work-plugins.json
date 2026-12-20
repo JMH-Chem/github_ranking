@@ -15,5 +15,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
-  "last_seen": "2026-W43"
+  "last_seen": "2026-W43",
+  "ko": {
+    "one_liner": "Claude를 영업·법무·재무 등 직무별 전문가로 만들어 주는 Anthropic 공식 플러그인 모음",
+    "summary": "Knowledge Work Plugins는 Anthropic이 직접 만든 플러그인을 모아 둔 저장소로, Claude가 특정 직무나 팀의 전문가처럼 일하도록 돕는다. Claude Cowork를 위해 만들어졌고 Claude Code에서도 쓸 수 있다. 각 플러그인은 해당 직무에 필요한 스킬, 외부 도구 연결(커넥터), 슬래시 명령, 하위 에이전트를 묶은 것으로, 생산성, 영업, 고객 지원, 제품 관리, 마케팅, 법무, 재무, 데이터, 사내 검색, 바이오 연구, 플러그인 관리 등 11개가 공개되어 있다. 모든 구성 요소가 마크다운과 JSON 파일로만 되어 있어 코드나 빌드 없이 회사의 도구, 용어, 업무 절차에 맞게 고쳐 쓸 수 있다.",
+    "features": [
+      "영업, 고객 지원, 법무, 재무, 마케팅 등 직무별 11개 플러그인을 제공한다.",
+      "모델 컨텍스트 프로토콜(MCP) 커넥터로 Slack, Notion, Jira, HubSpot, Snowflake 같은 업무 도구와 연결한다.",
+      "/sales:call-prep, /data:write-query 같은 직무별 슬래시 명령을 제공한다.",
+      "마크다운과 JSON만으로 되어 있어 회사 상황에 맞게 커넥터와 절차를 쉽게 바꿀 수 있다.",
+      "cowork-plugin-management 플러그인으로 새 플러그인을 만들거나 기존 플러그인을 맞춤 설정한다."
+    ],
+    "use_cases": "Claude Cowork나 Claude Code를 쓰는 회사의 영업, 법무, 재무, 데이터 담당자가 자기 업무에 맞는 AI 도우미를 빠르게 갖추고 싶을 때 쓰면 좋다. 팀 관리자는 회사 절차를 담아 맞춤 플러그인을 만들 수 있다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "5c69913c6dab9967ad0ab52226c323d359aa6f35",
+    "readme_truncated": false
+  }
 }

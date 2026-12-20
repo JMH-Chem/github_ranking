@@ -30,5 +30,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/88717125?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "잠든 사이 남은 AI 구독 사용량으로 메모 속 아이디어를 프로젝트로 만들어 주는 명령줄 도구",
+    "summary": "sleepytoken은 Claude, ChatGPT(Codex), Gemini 같은 AI 구독의 남은 사용량을 밤사이 활용해, 사용자의 메모와 에이전트 대화에 있던 아이디어를 실제 작업으로 만들어 주는 Rust 명령줄 도구다. 구독 사용량은 쓰지 않아도 정해진 시간에 초기화되는데, 이 도구는 이미 설치된 코딩 에이전트와 로그인 정보를 그대로 써서 남은 양을 작업에 돌린다. 메모, TODO 주석, GitHub 이슈, 지난 에이전트 대화에서 아이디어를 모아 순위를 매기고, 에이전트가 오늘 밤 할 일을 골라 스스로 질문·답변하며 명세(SPEC.md)를 쓴 뒤 여러 에이전트가 나눠 만든다. 한 에이전트가 사용 한도에 걸리면 다른 에이전트가 작업 기록(NOTES.md)을 보고 이어받으며, 아침에는 무엇을 왜 골랐고 어디까지 했는지 담은 보고서 하나를 남긴다.",
+    "features": [
+      "에이전트 대화 기록, 마크다운·Obsidian 메모, TODO 주석, GitHub 이슈 등에서 아이디어를 모아 순위를 매긴다.",
+      "Claude Code, Codex, Gemini CLI, Cursor, Copilot CLI 등 설치된 여러 에이전트를 동시에 실행한다.",
+      "에이전트별 남은 사용량과 초기화 시간을 읽어 한도에 걸리면 다른 에이전트에게 작업을 넘긴다.",
+      "작업마다 별도 git 저장소나 로컬 브랜치를 만들고 원격으로 푸시하지 않는다.",
+      "아침에 report 명령으로 결과 보고서를, replay 명령으로 밤사이 진행 과정을 다시 본다."
+    ],
+    "use_cases": "여러 AI 구독을 쓰면서 남는 사용량이 아깝거나, 미뤄 둔 아이디어와 작은 수정 작업을 밤사이 에이전트에게 맡기고 싶은 개발자에게 맞다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "e8d16ecbf60b32a3375ccef25a1d0713cc7a66bd",
+    "readme_truncated": true
+  }
 }

@@ -27,5 +27,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/5107241?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "IPTV 멀티캐스트·RTSP 방송 스트림을 일반 HTTP 스트림으로 바꿔 주는 경량 전달 서버",
+    "summary": "rtp2httpd는 IPTV의 멀티캐스트 RTP/UDP 스트림과 RTSP 스트림을 HTTP 스트림으로 바꾸거나, 내부망의 HLS 스트림을 외부로 중계하는 IPTV 전달 서버다. 중국 본토 IPTV 환경에 맞춰 만들어졌으며, 통신사 서버와 연동해 채널을 빠르게 바꾸는 FCC(Fast Channel Change) 프로토콜을 구현해 셋톱박스에 가까운 시청 경험을 목표로 한다. 기존 도구인 udpxy와 msd_lite를 대체할 수 있고 udpxy의 URL 형식과 호환된다. 순수 C로 작성되어 의존성이 없고 실행 파일이 약 509KB로 작아, 공유기, 광모뎀, NAS 같은 임베디드 기기에서도 돌릴 수 있다.",
+    "features": [
+      "멀티캐스트 RTP/UDP와 RTSP를 HTTP 스트림으로 변환하고, 내부망 HLS를 외부로 중계한다.",
+      "FCC 빠른 채널 전환과 RTSP 기반 시간 이동·다시 보기를 지원한다.",
+      "M3U 재생 목록의 주소를 자동으로 변환해 표준 재생 목록으로 제공한다.",
+      "패킷 순서 복원과 리드-솔로몬 오류 정정(FEC)으로 화면 깨짐을 줄인다.",
+      "브라우저에서 쓰는 내장 웹 플레이어와 실시간 상태 대시보드를 제공한다."
+    ],
+    "use_cases": "집에서 IPTV를 공유기나 NAS를 통해 PC, 휴대폰, TV 앱으로 보고 싶은 사용자, 특히 중국 본토 통신사 IPTV 환경을 쓰는 사람에게 맞다.",
+    "category": "infra",
+    "generated_at": "2026-12-20",
+    "readme_sha": "637c954f2d01d3299517135e43bf93776034cc97",
+    "readme_truncated": false
+  }
 }

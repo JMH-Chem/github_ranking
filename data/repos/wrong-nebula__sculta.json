@@ -24,5 +24,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/263823322?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "AI 에이전트가 짧은 명령으로 3D 모델을 만들 수 있게 하는 Rust 기반 3D 모델링 엔진",
+    "summary": "Sculta는 AI 에이전트가 화면 없이(headless) 3D 모델을 만들고 내보낼 수 있도록 만든 순수 Rust 3D 모델링 엔진이다. 그동안 에이전트가 3D 작업을 하려면 용량이 큰 Blender를 화면 없이 띄우고 bpy 스크립트를 써야 했는데, Sculta는 약 1.7MB 크기의 실행 파일 하나와 Sculta-Pipe라는 간단한 선언형 언어로 이를 대신한다. box | bevel | cut처럼 도형과 작업을 이어 쓰고, '윗면', '옆면' 같은 의미 있는 이름으로 모서리와 면을 고를 수 있다. 명령줄 도구(CLI), 웹어셈블리(WASM) 버전, 모델 컨텍스트 프로토콜(MCP) 서버로 제공되어 Claude Code, Cursor 같은 에이전트에 바로 연결할 수 있다.",
+    "features": [
+      "Sculta-Pipe 언어로 도형 생성, 모깎기, 속 비우기, 불리언(boolean) 연산 등을 이어 쓴다.",
+      "GPU 없이 4방향 미리보기 PNG와 치수가 표시된 SVG 설계도를 만든다.",
+      "glb, step, 3mf, stl, obj 등 여러 3D 파일 형식으로 가져오고 내보낸다.",
+      "간격 측정, 단면 계산, 벽 두께 같은 형상 정보 조회와 조립 상태 점검(lint)을 제공한다.",
+      "MCP 서버, npm 패키지, 정적 실행 파일로 브라우저·엣지·서버리스·오프라인 샌드박스 등 여러 환경에서 실행된다."
+    ],
+    "use_cases": "AI 에이전트에게 부품이나 3D 모델 제작을 맡기고 싶은 개발자, 그리고 무거운 3D 프로그램 없이 서버나 샌드박스에서 3D 모델을 자동으로 만들어야 하는 사람에게 맞다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "5c398ed1e7be1b55da7c9eec1462303c488fdba9",
+    "readme_truncated": true
+  }
 }

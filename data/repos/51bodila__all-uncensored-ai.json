@@ -29,5 +29,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/360441996?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "내 컴퓨터 사양에 맞는 검열 해제 로컬 AI 모델을 골라 Ollama에 설치해 주는 명령줄 도구",
+    "summary": "uai는 내 컴퓨터에서 인터넷 없이 돌아가는 대규모 언어 모델(LLM)을 고르고 설치해 주는 Python 명령줄 도구다. 로컬 모델을 직접 고르려면 수많은 모델과 양자화(quantization) 버전을 그래픽 메모리 용량과 비교해야 하는데, 이 도구는 GPU·RAM·디스크 여유 공간을 읽어 들어갈 수 있는 모델을 추천한다. 거절 응답을 제거한 검열 해제(uncensored) 버전과 제작사의 원본 모델을 UGI 리더보드 점수로 나란히 보여 주고 사용자가 고르게 한다. 고른 모델을 Ollama에 설치한 뒤 남은 메모리에 맞춰 대화 길이(컨텍스트)를 8K~64K로 설정하고 속도를 측정한다. 설치 후에는 오프라인으로 동작하며, 대화 내용은 컴퓨터 밖으로 나가지 않는다고 밝힌다.",
+    "features": [
+      "하드웨어를 검사해 메모리에 맞는 모델과 양자화 버전을 골라 준다.",
+      "Ollama와 모델을 설치하고 남은 메모리에 맞춘 컨텍스트 길이로 my-ai 모델을 만든다.",
+      "uai test 명령으로 20개 질문에 대한 응답 수와 초당 토큰 속도를 확인한다.",
+      "uai phone 명령으로 휴대폰 RAM에 맞는 모델 파일과 PocketPal AI 앱 실행 방법을 알려 준다.",
+      "Claude Code, Codex, OpenCode 같은 코딩 에이전트를 로컬 모델로 실행하는 명령을 제공한다."
+    ],
+    "use_cases": "클라우드 AI 대신 개인 컴퓨터에서 오프라인으로 LLM을 쓰고 싶지만 어떤 모델이 내 사양에 맞는지 고르기 어려운 사람에게 맞다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "8e74d96c4bf1979ce391b21a717b8dee0cd92b70",
+    "readme_truncated": false
+  }
 }

@@ -17,5 +17,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/32689599?v=4",
-  "last_seen": "2026-W43"
+  "last_seen": "2026-W43",
+  "ko": {
+    "one_liner": "AI 에이전트가 안드로이드 개발 모범 사례를 따르도록 돕는 공식 스킬 모음",
+    "summary": "Android skills는 AI 에이전트가 안드로이드 앱 개발 작업을 developer.android.com의 모범 사례와 지침에 맞게 수행하도록 돕는 지침과 자료 모음이다. 개방형 에이전트 스킬 표준을 따르는 마크다운 파일(SKILL.md)로 되어 있으며, 특정 작업의 기술 명세를 담아 대형 언어 모델(LLM)이 전문 분야 정보를 바탕으로 답하게 한다. 평가 결과 LLM이 잘 못하는 사용 사례와 작업 흐름에 집중하고, 기본적인 Jetpack Compose 모범 사례처럼 이미 잘하는 분야는 우선순위에서 뺐다. Android CLI의 android skills add 명령이나 Claude Code·Codex 플러그인으로 설치하며, Apache 2.0 라이선스다.",
+    "features": [
+      "안드로이드 개발 작업별 명세를 SKILL.md 형식의 모듈식 지침으로 제공한다.",
+      "LLM이 약한 것으로 평가된 안드로이드 작업 흐름에 집중해 스킬을 만든다.",
+      "android skills add/update 명령으로 특정 스킬 또는 전체 스킬을 설치·갱신한다.",
+      "Claude Code와 Codex에서 플러그인으로 설치할 수 있다.",
+      "관련 작업을 요청하면 에이전트가 설치된 스킬을 자동으로 찾아 쓴다."
+    ],
+    "use_cases": "AI 코딩 에이전트로 안드로이드 앱을 만드는 개발자가 화면 가장자리까지 쓰는 UI 적용 같은 작업을 공식 지침에 맞게 처리하고 싶을 때 쓰면 좋다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "6636206616de644079b8b1d3334f4da22c8b379a",
+    "readme_truncated": false
+  }
 }

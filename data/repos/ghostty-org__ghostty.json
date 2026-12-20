@@ -15,5 +15,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/169223740?v=4",
-  "last_seen": "2026-W44"
+  "last_seen": "2026-W44",
+  "ko": {
+    "one_liner": "빠른 속도, 풍부한 기능, 운영체제 고유의 화면을 함께 갖춘 크로스플랫폼 터미널 에뮬레이터",
+    "summary": "Ghostty는 명령어를 입력하는 터미널 창 프로그램(터미널 에뮬레이터)으로, 속도·기능·운영체제 고유 UI 중 하나를 포기하지 않고 셋 다 갖추는 것을 목표로 한다. 터미널마다 읽기·쓰기·렌더링 스레드를 따로 두고, macOS에서는 Metal, Linux에서는 OpenGL로 GPU 가속 렌더링을 한다. macOS 앱은 SwiftUI로, Linux 앱은 GTK로 만들어 각 플랫폼에 맞는 창, 메뉴, 설정 화면을 제공하며 여러 창, 탭, 화면 분할을 지원한다. 자주 쓰이는 제어 시퀀스와 Kitty 그래픽 프로토콜 같은 최신 기능을 지원하고, 다른 프로그램에 터미널 기능을 넣을 수 있는 C·Zig 라이브러리 libghostty도 함께 제공한다. 핵심 부분은 Zig로 작성되었다.",
+    "features": [
+      "GPU 가속 렌더링과 멀티스레드 구조로 빠르게 동작한다.",
+      "macOS는 SwiftUI, Linux는 GTK 기반의 네이티브 앱으로 여러 창·탭·화면 분할을 지원한다.",
+      "표준 제어 시퀀스와 Kitty 그래픽·이미지 프로토콜, 클립보드, 라이트·다크 모드 알림 같은 최신 기능을 지원한다.",
+      "다른 앱에 터미널을 넣거나 새 터미널을 만들 수 있는 라이브러리 libghostty(libghostty-vt)를 제공한다.",
+      "충돌 보고서를 내 컴퓨터에만 저장하고 자동으로 외부에 보내지 않는다."
+    ],
+    "use_cases": "개발자나 서버 관리자처럼 터미널을 오래 쓰는 사람이 빠르면서도 macOS·Linux에 자연스럽게 어울리는 터미널을 원할 때 쓰면 좋다. 자기 앱에 터미널 기능을 넣고 싶은 개발자는 libghostty를 활용할 수 있다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "c04ca3be8f255a314e84dfb2fd0f6bef8720f5b9",
+    "readme_truncated": false
+  }
 }

@@ -17,5 +17,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
-  "last_seen": "2026-W46"
+  "last_seen": "2026-W46",
+  "ko": {
+    "one_liner": "AI 모델 Claude가 특정 작업을 잘하도록 불러 쓰는 '스킬'의 예제와 명세를 모은 Anthropic 공식 저장소",
+    "summary": "이 저장소는 Anthropic이 Claude용으로 만든 스킬(skill)들을 모아 공개한 곳이다. 스킬은 지시문, 스크립트, 참고 자료를 담은 폴더로, Claude가 필요할 때 불러와 회사 브랜드 지침에 맞춘 문서 작성, 조직의 방식에 맞춘 데이터 분석 같은 전문 작업을 반복해서 같은 방식으로 해낼 수 있게 한다. 예술·음악·디자인 같은 창작 작업부터 웹 앱 테스트, MCP 서버 생성 같은 기술 작업, 사내 커뮤니케이션 같은 업무용 작업까지 예제가 있으며, Claude의 문서 기능에 실제로 쓰이는 Word(docx), PDF, PowerPoint(pptx), Excel(xlsx) 스킬도 포함되어 있다. 에이전트 스킬 명세와 스킬 템플릿도 함께 들어 있고, 많은 스킬이 Apache 2.0 라이선스로 공개되어 있다. README는 이 스킬들이 시연과 학습용이며 실제 Claude의 동작과 다를 수 있다고 밝히고 있다.",
+    "features": [
+      "창작·디자인, 개발·기술, 업무·커뮤니케이션 분야의 스킬 예제를 제공한다.",
+      "Claude의 문서 생성·편집 기능에 쓰이는 docx, pdf, pptx, xlsx 스킬을 참고용으로 공개한다.",
+      "에이전트 스킬(Agent Skills) 명세와 새 스킬을 만들 때 쓰는 템플릿을 담고 있다.",
+      "Claude Code에서 플러그인 마켓플레이스로 등록해 문서 스킬이나 예제 스킬 묶음을 바로 설치할 수 있다."
+    ],
+    "use_cases": "Claude나 Claude Code에 자기 업무에 맞는 스킬을 직접 만들어 붙이고 싶은 사람이 예제와 구조를 참고하기에 맞다. 문서 생성 같은 복잡한 스킬이 실제로 어떻게 짜여 있는지 보고 싶은 개발자에게도 쓸모가 있다.",
+    "category": "ai-llm",
+    "generated_at": "2026-12-20",
+    "readme_sha": "4171c2c9eba15bf2bdefb496d941ba559368438b",
+    "readme_truncated": false
+  }
 }

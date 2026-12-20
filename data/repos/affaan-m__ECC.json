@@ -24,5 +24,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/124439313?v=4",
-  "last_seen": "2026-W44"
+  "last_seen": "2026-W44",
+  "ko": {
+    "one_liner": "코딩 에이전트에 계획·테스트·리뷰·기억 체계를 더해 주는 대규모 스킬·에이전트·훅 모음",
+    "summary": "ECC는 Claude Code, Codex 같은 AI 코딩 에이전트에 체계적인 엔지니어링 방식을 설치해 주는 오픈소스 도구 모음이다. 에이전트가 만들기 전에 계획하고, 테스트로 변경을 검증하고, 새로운 맥락에서 자기 작업을 리뷰하고, 중요한 내용을 기억하며, 반복해서 성공한 방법을 재사용 가능한 스킬로 바꾸도록 돕는다. 72개의 전문 에이전트, 329개의 스킬, 99개의 명령, 훅과 규칙, 기억 기능, 그리고 프롬프트·훅·MCP 설정·권한·비밀 정보를 검사하는 AgentShield 보안 스캔을 포함한다. Claude Code에서 가장 잘 동작하며 Codex와 Qoder는 기본 플러그인으로, Cursor·OpenCode·Gemini 등은 기능이 제한된 어댑터로 지원한다. JavaScript로 작성되었고 MIT 라이선스이며, 비공개 저장소용 유료 GitHub 앱(ECC Pro)도 따로 있다.",
+    "features": [
+      "계획, 리뷰, 빌드 오류 수정, 보안, 아키텍처를 맡는 72개의 전문 에이전트를 제공한다.",
+      "테스트 주도 개발, 리서치, 문서화, 프론트엔드, 데이터, 머신러닝 등 329개의 스킬을 담았다.",
+      "훅으로 규칙 강제, 세션 요약, 지속 학습, 컨텍스트 관리를 수행한다.",
+      "AgentShield가 프롬프트, 훅, MCP 설정, 권한, 비밀 정보, 에이전트 파일을 검사한다.",
+      "npx ecc-universal setup 안내형 설치로 Claude Code, Codex, Kimi Code에 한 번에 설정한다."
+    ],
+    "use_cases": "Claude Code나 Codex를 본격적으로 쓰는 개발자가 매번 프롬프트로 작업 절차를 설명하지 않고, 계획·테스트·리뷰 체계를 에이전트에 한 번에 갖추고 싶을 때 쓰면 좋다.",
+    "category": "devtools",
+    "generated_at": "2026-12-20",
+    "readme_sha": "246acdd0307801e6c03a5d7201b7b63839675a43",
+    "readme_truncated": true
+  }
 }

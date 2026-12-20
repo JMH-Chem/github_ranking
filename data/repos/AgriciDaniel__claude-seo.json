@@ -23,5 +23,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/223140489?v=4",
-  "last_seen": "2026-W44"
+  "last_seen": "2026-W44",
+  "ko": {
+    "one_liner": "Claude Code 안에서 웹사이트 검색엔진 최적화(SEO) 점검을 해 주는 무료 플러그인",
+    "summary": "Claude SEO는 Claude Code에 설치해 웹사이트의 검색엔진 최적화(SEO) 상태를 점검하는 무료 오픈소스 플러그인이다. 사이트 주소를 주면 여러 전문 에이전트가 동시에 기술적 SEO, 콘텐츠 품질, 구조화 데이터, 페이지 속도 등을 살펴보고, 중요한 순서로 정리한 실행 계획을 내놓는다. 각 권고 사항에는 왜 중요한지와 개선되었는지 확인하는 방법이 함께 적힌다. 구글 AI 개요(AI Overviews), ChatGPT, Perplexity 같은 AI 검색에 인용될 가능성을 보는 생성형 엔진 최적화(GEO) 점검도 포함한다. Python으로 작성되었고 MIT 라이선스이며, 결과는 마크다운으로 저장되고 PDF, HTML, 엑셀 보고서로도 만들 수 있다.",
+    "features": [
+      "크롤링·색인·사이트맵·robots.txt·Core Web Vitals 등 기술적 SEO를 점검한다.",
+      "콘텐츠의 경험·전문성·권위·신뢰(E-E-A-T)와 Schema.org 구조화 데이터를 검사하고 작성해 준다.",
+      "AI 검색 인용 가능성(GEO)과 AI 에이전트가 사이트를 쓰기 쉬운 정도를 평가한다.",
+      "지역 SEO(구글 비즈니스 프로필), 전자상거래, 다국어 사이트, 백링크 분석을 지원한다.",
+      "구글 Search Console, PageSpeed, GA4 등 무료 구글 API와 DataForSEO 같은 선택형 확장을 연결할 수 있다."
+    ],
+    "use_cases": "SEO 대행사, 사내 SEO 담당자, 프리랜서 컨설턴트가 사이트 점검을 자주, 일정한 기준으로 하고 싶을 때 쓰면 좋다. 자기 웹사이트가 검색과 AI 답변에 잘 노출되는지 확인하려는 운영자에게도 맞다.",
+    "category": "web",
+    "generated_at": "2026-12-20",
+    "readme_sha": "f2a7147d25e845f6dd4f72f7a8466f333acf0125",
+    "readme_truncated": false
+  }
 }

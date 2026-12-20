@@ -26,5 +26,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/16928201?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "코드베이스를 양자 내성 암호로 안전하게 옮겨 주는 AI 에이전트용 스킬",
+    "summary": "quantum-safe는 Claude Code처럼 에이전트 스킬(Agent Skills)을 지원하는 AI 에이전트가 기존 프로그램을 양자 컴퓨터에도 견디는 양자 내성 암호(post-quantum cryptography, PQC)로 옮기도록 돕는 스킬이다. 미래의 양자 컴퓨터는 지금 널리 쓰이는 RSA, 타원곡선 같은 암호를 풀 수 있다는 우려가 있어, 오래 비밀로 지켜야 할 데이터일수록 미리 대비가 필요하다. 이 스킬은 내장 스캐너로 취약한 암호 사용처를 찾고, 데이터를 얼마나 오래 지켜야 하는지에 따라 우선순위를 정한 뒤, 키 교환은 기존 방식과 ML-KEM을 섞은 하이브리드 방식으로, 서명은 ML-DSA·SLH-DSA로 바꾼다. 바꿀 때마다 테스트와 TLS 연결 점검을 돌려 기존 데이터와 기능이 깨지지 않는지 확인하고, 마지막에 변경 내용과 남은 과제를 QUANTUM_SAFE.md 보고서로 남긴다. 암호 알고리즘을 직접 구현하지 않고 검증된 표준 라이브러리만 쓰는 것을 원칙으로 한다.",
+    "features": [
+      "내장 스캐너가 RSA, ECDH, ECDSA, 오래된 암호·해시, TLS/SSH 설정, 저장소 안의 키 파일을 찾아낸다(비밀 값은 출력하지 않는다).",
+      "키 교환은 하이브리드 ML-KEM으로, 서명은 ML-DSA·SLH-DSA로 옮기고 알고리즘을 한 모듈에서 관리하게 만든다.",
+      "변경할 때마다 테스트, 기존 데이터 호환성 검사, 실제 TLS 핸드셰이크 점검을 수행한다.",
+      "변경 위치와 남은 과제를 정리한 QUANTUM_SAFE.md를 쓰고, 이후 작업에도 규칙이 지켜지도록 CLAUDE.md/AGENTS.md에 규칙을 추가한다.",
+      "스캐너는 Python 표준 라이브러리만으로 단독 실행할 수 있고 CI 검사에도 쓸 수 있다."
+    ],
+    "use_cases": "자사 서비스의 암호 구성을 양자 내성 암호로 점검·전환해야 하는 개발자와 보안 담당자가 AI 에이전트와 함께 단계적으로 작업할 때 맞다. 중요한 설계는 별도의 암호 전문가 검토가 필요하다고 README는 밝힌다.",
+    "category": "security",
+    "generated_at": "2026-12-20",
+    "readme_sha": "dc7a1788bc2deeabe177a80c28f18e5362f5b389",
+    "readme_truncated": false
+  }
 }

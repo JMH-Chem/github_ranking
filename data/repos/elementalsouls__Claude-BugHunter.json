@@ -32,5 +32,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
-  "last_seen": "2026-W49"
+  "last_seen": "2026-W49",
+  "ko": {
+    "one_liner": "Claude Code를 버그 바운티·외부 레드팀 작업에 맞게 만들어 주는 보안 점검 스킬 묶음",
+    "summary": "Claude-BugHunter는 Claude Code에 설치해 쓰는 버그 바운티(취약점 신고 포상)와 외부 레드팀 작업용 스킬 묶음이다. 87개의 스킬과 17개의 슬래시 명령으로 구성되며, 공개된 HackerOne 신고 사례 681건에서 정리한 24개 핵심 취약점 유형별 탐지 패턴과 우회 방법, M365·Okta·VPN 장비 같은 기업 플랫폼 공격 체인을 담고 있다. 정찰부터 공격 표면 순위 매기기, 취약점 탐색, 검증, 보고서 작성까지 단계별 흐름을 따르고, 제출 전에 범위 확인 등 7가지 질문으로 점검한다. 내부 액티브 디렉터리 공격이나 C2, 백신 우회 등은 의도적으로 다루지 않으며, 소유하거나 서면 허가를 받은 대상에만 쓰도록 안내한다.",
+    "features": [
+      "XSS, SQL 인젝션, SSRF, IDOR 등 웹 취약점 유형별로 58개의 탐색 스킬을 제공한다.",
+      "M365·Entra, Okta, vCenter, SSL VPN 장비 등 인터넷에 노출된 기업 플랫폼 공격 절차를 담았다.",
+      "서브도메인 수집 등 정찰·OSINT부터 HackerOne·Bugcrowd 형식 보고서 작성까지 지원한다.",
+      "설명한 작업 내용에 따라 알맞은 스킬이 자동으로 불려 오며, Burp MCP와 HackerOne MCP를 연동할 수 있다.",
+      "Codex CLI, OpenCode, Hermes Agent 등 다른 에이전트에도 스킬을 설치할 수 있다."
+    ],
+    "use_cases": "허가받은 범위에서 버그 바운티나 웹 침투 테스트, 외부 레드팀 진단을 하는 보안 연구자가 AI 코딩 에이전트를 보조 분석가로 활용하고 싶을 때 쓴다.",
+    "category": "security",
+    "generated_at": "2026-12-20",
+    "readme_sha": "b533591a17541a88784856ab06df83a6e47451b8",
+    "readme_truncated": true
+  }
 }

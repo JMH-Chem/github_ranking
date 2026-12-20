@@ -19,5 +19,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/4233744?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "안드로이드 폰의 일반 앱 안에서 수정하지 않은 iOS를 그대로 실행하는 프로젝트",
+    "summary": "iDroid는 안드로이드 스마트폰에서 평범한 앱 하나로 iOS 시스템을 홈 화면과 앱까지 실행하는 프로젝트다. 안드로이드폰과 아이폰이 같은 arm64 CPU 구조를 쓴다는 점을 이용해, CPU 에뮬레이션이나 하이퍼바이저 없이 운영체제의 핵심인 커널만 ikernel이라는 작은 프로그램으로 바꿔 끼운다. 루팅이나 펌웨어 재설치(플래싱)가 필요 없고, 안드로이드 시스템과 데이터는 건드리지 않는다. 저장소에는 Apple 소프트웨어가 들어 있지 않으며 앱이 설치 과정에서 Apple 서버로부터 펌웨어를 직접 내려받는다. C++로 작성되었고 아직 개발 중이라 빠진 기능과 불안정한 부분이 있다고 밝히고 있다.",
+    "features": [
+      "iOS의 시스템 호출을 seccomp로 가로채 ikernel이 Apple XNU 커널 대신 응답한다.",
+      "지원되는 GPU에서는 iOS의 Metal 그래픽을 Vulkan으로 바꿔 하드웨어 가속으로 화면을 그린다.",
+      "터치, 제스처, 볼륨 키, 소리, 각종 센서, 인터넷 연결을 iOS에 전달한다.",
+      "암호화되지 않은 .ipa 앱 파일을 설치할 수 있다(App Store에서 받은 암호화된 앱은 실행되지 않는다).",
+      "외부 키보드, 마우스, 게임 컨트롤러를 연결해 쓸 수 있고, arm64 리눅스나 Apple Silicon 맥에서 Docker로도 실행할 수 있다."
+    ],
+    "use_cases": "충분한 메모리(6GB 이상)와 저장 공간(약 50GB)을 갖춘 안드로이드 폰에서 iOS를 직접 체험해 보고 싶은 사람, 그리고 운영체제 커널 호환 기술에 관심 있는 개발자에게 맞다.",
+    "category": "etc",
+    "generated_at": "2026-12-20",
+    "readme_sha": "8aed80536bbfabd8879eda39beb0f4184e4a66ae",
+    "readme_truncated": false
+  }
 }

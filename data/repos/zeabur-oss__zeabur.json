@@ -26,5 +26,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/347201155?v=4",
-  "last_seen": "2026-W50"
+  "last_seen": "2026-W50",
+  "ko": {
+    "one_liner": "Zeabur 방식 그대로 내 서버에 앱을 배포하는 쿠버네티스 기반 셀프호스팅 배포 플랫폼",
+    "summary": "Zeabur OSS는 클라우드 배포 서비스 Zeabur의 사용 방식을 내 서버에서 그대로 쓰게 해 주는 오픈소스 배포 플랫폼이다. 프로젝트와 서비스, 도메인, 환경 변수, 앱 템플릿을 Zeabur와 같은 방식으로 다루면서, 서버와 호스팅 업체는 직접 고른다. Git, Docker Compose, 도커 이미지, 앱 템플릿, 폴더 업로드로 배포할 수 있고, 로그 확인과 이전 버전으로 되돌리기도 지원한다. 쿠버네티스(Kubernetes) 위에서 동작하며, 새 서버에서는 Zeatend가 쿠버네티스 설치부터 해 준다. 대신 업그레이드, 데이터 백업, 서버 관리는 사용자가 직접 맡아야 한다.",
+    "features": [
+      "Git, Docker Compose, 도커 이미지, 앱 템플릿, 폴더 업로드로 서비스를 배포한다.",
+      "서비스별 도메인 연결, 환경 변수 관리, 로그 확인, 이전 버전 되돌리기를 지원한다.",
+      "주의가 필요한 문제를 원인별로 모아 쉬운 말로 진단하고 해야 할 일을 알려 준다.",
+      "데이터베이스 연결 정보, CPU·메모리 사용량, 서버 디스크 부족, 백업 상태를 보여 준다.",
+      "zeaburctl ui 명령으로 내 컴퓨터에서 클러스터를 브라우저로 살펴볼 수 있다."
+    ],
+    "use_cases": "Zeabur 같은 편한 배포 경험을 원하지만 비용이나 데이터 관리 때문에 자기 서버나 홈랩에서 직접 운영하고 싶은 개발자와 팀에게 맞다.",
+    "category": "infra",
+    "generated_at": "2026-12-20",
+    "readme_sha": "5bdc1f80166955ccb9b134fbf6d547cc068947b6",
+    "readme_truncated": false
+  }
 }
