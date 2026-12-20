@@ -13,6 +13,7 @@ import argparse
 import json
 import re
 import sys
+import time
 
 import requests
 from bs4 import BeautifulSoup
@@ -20,6 +21,7 @@ from bs4 import BeautifulSoup
 from . import config
 
 PERIOD_RE = re.compile(r"([\d,]+)\s+stars?\s+(today|this week|this month)", re.I)
+RETRY_STATUSES = {429, 500, 502, 503, 504}
 
 
 def trending_url(language: str | None = None, since: str = "weekly") -> str:
@@ -28,10 +30,26 @@ def trending_url(language: str | None = None, since: str = "weekly") -> str:
 
 
 def fetch_trending(session: requests.Session, language: str | None = None,
-                   since: str = "weekly") -> str:
-    resp = session.get(trending_url(language, since), timeout=30)
-    resp.raise_for_status()
-    return resp.text
+                   since: str = "weekly", attempts: int | None = None) -> str:
+    """GET a trending page, retrying 5xx/429 answers and dropped connections."""
+    url = trending_url(language, since)
+    attempts = attempts or config.FETCH_ATTEMPTS
+    for attempt in range(attempts):
+        last = attempt == attempts - 1
+        try:
+            resp = session.get(url, timeout=30)
+            if resp.status_code not in RETRY_STATUSES or last:
+                resp.raise_for_status()
+                return resp.text
+            reason = f"HTTP {resp.status_code}"
+        except (requests.ConnectionError, requests.Timeout) as exc:
+            if last:
+                raise
+            reason = type(exc).__name__
+        wait = config.RETRY_DELAY * 2 ** attempt
+        print(f"{url}: {reason}, retrying in {wait:.0f}s", file=sys.stderr)
+        time.sleep(wait)
+    raise AssertionError("unreachable")
 
 
 def _int(text: str | None) -> int | None:

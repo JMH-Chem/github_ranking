@@ -37,10 +37,14 @@ def unslug(s: str) -> str:
 def week_label(now: datetime) -> str:
     """Label for a capture taken at `now`.
 
-    The Monday-morning capture describes the week that just ended, so the
-    label is the ISO week of the previous day in KST.
+    The Monday capture describes the week that just ended. GitHub often
+    starts scheduled runs hours late, so a capture taken any time up to the
+    end of Tuesday (KST) still counts as the previous week: the label is the
+    ISO week of the day two days before `now`. A manual run from Wednesday
+    to Sunday labels the current week and is overwritten by the next
+    Monday capture.
     """
-    day = (now.astimezone(KST) - timedelta(days=1)).date()
+    day = (now.astimezone(KST) - timedelta(days=2)).date()
     year, week, _ = day.isocalendar()
     return f"{year}-W{week:02d}"
 

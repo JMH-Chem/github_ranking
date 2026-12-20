@@ -13,6 +13,18 @@ def test_midweek_run_labels_current_week():
     assert store.week_label(datetime(2026, 10, 24, 17, 0, tzinfo=timezone.utc)) == "2026-W43"
 
 
+def test_late_scheduled_run_still_labels_previous_week():
+    # GitHub started the W50 run at Monday 22:55 KST
+    assert store.week_label(datetime(2026, 12, 14, 13, 55, tzinfo=timezone.utc)) == "2026-W50"
+    # Tuesday 23:59 KST is the last moment that still counts as the previous week
+    assert store.week_label(datetime(2026, 10, 27, 14, 59, tzinfo=timezone.utc)) == "2026-W43"
+
+
+def test_wednesday_run_labels_current_week():
+    # Wednesday 00:01 KST
+    assert store.week_label(datetime(2026, 10, 27, 15, 1, tzinfo=timezone.utc)) == "2026-W44"
+
+
 def test_year_boundary():
     # Monday 2027-01-04 09:00 KST -> Sunday 2027-01-03 is in ISO 2026-W53
     assert store.week_label(datetime(2027, 1, 4, 0, 0, tzinfo=timezone.utc)) == "2026-W53"

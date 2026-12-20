@@ -147,7 +147,8 @@ def gather_candidates(session: requests.Session, gh: GitHub, week: str,
     for lang in config.LANGUAGE_TABS:
         time.sleep(config.REQUEST_DELAY)
         try:
-            entries = parse_trending(fetch_trending(session, lang, "weekly"))
+            # Optional source: one retry only, so an outage can't stall the job.
+            entries = parse_trending(fetch_trending(session, lang, "weekly", attempts=2))
         except requests.RequestException as exc:
             print(f"skip trending/{lang}: {exc}", file=sys.stderr)
             continue

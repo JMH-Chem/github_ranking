@@ -20,6 +20,10 @@ LANGUAGE_TABS = [
 
 # Seconds to wait between trending page requests.
 REQUEST_DELAY = 2.0
+# GitHub occasionally answers the trending page with 5xx; retry with backoff
+# (15s, 30s, 60s, 120s) before giving up on the run.
+FETCH_ATTEMPTS = 5
+RETRY_DELAY = 15.0
 
 # Korean summaries
 SUMMARY_LIMIT_PER_RUN = 60   # ranked repos first, then rising shortlist
