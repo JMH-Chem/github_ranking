@@ -1,8 +1,12 @@
 """Pick repos that need a Korean summary and stage their inputs for Claude.
 
     python -m pipeline.prepare_summaries --week 2026-W43
+    python -m pipeline.prepare_summaries --all-weeks --limit 200 --readme-source raw
 
-Targets are this week's ranked repos first, then the rising shortlist. A repo
+Targets are this week's ranked repos first (with --all-weeks, every week's,
+newest first), then the rising shortlist. --readme-source raw reads READMEs
+from raw.githubusercontent.com, for running outside Actions without API
+access. A repo
 is skipped if it already has a summary that is either recent or whose README
 hasn't changed. For each target this writes
 
@@ -20,8 +24,10 @@ import shutil
 import sys
 from datetime import date, datetime, timezone
 
+import requests
+
 from . import config, rising, store
-from .github_api import GitHub
+from .github_api import GitHub, raw_readme
 
 
 def clean_readme(text: str) -> tuple[str, bool]:
@@ -75,11 +81,15 @@ def render_input(doc: dict, readme: str, truncated: bool) -> str:
     return "\n".join(lines)
 
 
-def targets(week: str) -> list[str]:
-    week_doc = store.load_week(week)
-    if week_doc is None:
+def targets(week: str, all_weeks: bool = False) -> list[str]:
+    weeks = [w for w in reversed(store.list_weeks()) if w <= week] if all_weeks else [week]
+    if week not in weeks or store.load_week(week) is None:
         raise SystemExit(f"no ranking for {week}")
-    names = [e["repo"] for e in week_doc["entries"]]
+    names = []
+    for w in weeks:
+        for e in store.load_week(w)["entries"]:
+            if e["repo"] not in names:
+                names.append(e["repo"])
 
     snap = store.read_json(store.snapshot_path(week), {"candidates": []})
     for c in rising.shortlist(snap["candidates"], week):
@@ -92,6 +102,10 @@ def targets(week: str) -> list[str]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--week", help="defaults to the latest collected week")
+    ap.add_argument("--all-weeks", action="store_true",
+                    help="target repos ranked in any week up to --week, not just that week")
+    ap.add_argument("--limit", type=int, default=config.SUMMARY_LIMIT_PER_RUN)
+    ap.add_argument("--readme-source", choices=["api", "raw"], default="api")
     args = ap.parse_args()
     week = args.week or (store.list_weeks() or [None])[-1]
     if week is None:
@@ -99,19 +113,23 @@ def main() -> int:
         return 1
 
     today = datetime.now(timezone.utc).date()
-    gh = GitHub()
+    if args.readme_source == "raw":
+        session = requests.Session()
+        fetch_readme = lambda name: raw_readme(name, session)  # noqa: E731
+    else:
+        fetch_readme = GitHub().readme
     pending_root = config.WORK_DIR / "pending"
     shutil.rmtree(pending_root, ignore_errors=True)
     (config.WORK_DIR / "out").mkdir(parents=True, exist_ok=True)
 
     manifest = {}
-    for name in targets(week):
-        if len(manifest) >= config.SUMMARY_LIMIT_PER_RUN:
+    for name in targets(week, args.all_weeks):
+        if len(manifest) >= args.limit:
             break
         doc = store.load_repo(name)
         if doc is None or is_fresh(doc, today):
             continue
-        text, sha = gh.readme(name)
+        text, sha = fetch_readme(name)
         if doc.get("ko") and sha and doc["ko"].get("readme_sha") == sha:
             doc["ko"]["checked_at"] = today.isoformat()  # README unchanged; keep summary
             store.save_repo(doc)

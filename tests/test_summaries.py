@@ -66,3 +66,37 @@ def test_merge_writes_summary(data_dir):
 def test_skill_lists_every_category():
     keys = set(re.findall(r"^\| `([a-z-]+)` \|", SKILL.read_text(encoding="utf-8"), re.M))
     assert keys == set(config.CATEGORY_KEYS)
+
+
+class RawSession:
+    """Serves files by URL suffix; anything else is a 404."""
+
+    def __init__(self, files):
+        self.files, self.urls = files, []
+
+    def get(self, url, timeout, headers):
+        self.urls.append(url)
+        body = next((v for k, v in self.files.items() if url.endswith(k)), None)
+
+        class Resp:
+            status_code = 200 if body is not None else 404
+            content = body
+
+            def raise_for_status(self):
+                pass
+
+        return Resp()
+
+
+def test_raw_readme_falls_back_and_hashes_like_git():
+    from pipeline.github_api import raw_readme
+    session = RawSession({"/a/b/HEAD/readme.md": b"hello\n"})
+    text, sha = raw_readme("a/b", session)
+    assert text == "hello\n"
+    assert sha == "ce013625030ba8dba906f756967f9e9ca394464a"  # git hash-object of "hello\n"
+    assert session.urls[0].endswith("/a/b/HEAD/README.md")
+
+
+def test_raw_readme_missing():
+    from pipeline.github_api import raw_readme
+    assert raw_readme("a/b", RawSession({})) == (None, None)

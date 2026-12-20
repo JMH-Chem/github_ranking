@@ -77,3 +77,13 @@ def test_prepare_stages_only_stale_repos(data_dir, monkeypatch):
     assert "hello" in staged
     # unchanged README: summary kept, check date recorded
     assert store.load_repo("same/readme")["ko"]["checked_at"] == today
+
+
+def test_targets_all_weeks_newest_first(data_dir):
+    store.save_week({"week": "2026-W42", "entries": [{"repo": "old/only", "rank": 1},
+                                                     {"repo": "both/weeks", "rank": 2}]})
+    store.save_week({"week": "2026-W43", "entries": [{"repo": "both/weeks", "rank": 1},
+                                                     {"repo": "new/only", "rank": 2}]})
+    assert prepare_summaries.targets("2026-W43") == ["both/weeks", "new/only"]
+    assert prepare_summaries.targets("2026-W43", all_weeks=True) == [
+        "both/weeks", "new/only", "old/only"]

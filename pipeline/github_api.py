@@ -1,6 +1,7 @@
 """Minimal GitHub REST client: repo metadata, README, search."""
 
 import base64
+import hashlib
 import os
 import sys
 import time
@@ -11,6 +12,9 @@ import requests
 from . import config
 
 API = "https://api.github.com"
+RAW = "https://raw.githubusercontent.com"
+README_NAMES = ("README.md", "readme.md", "Readme.md", "README.MD", "README.rst", "README.txt",
+                "README", "README.markdown", "docs/README.md", ".github/README.md")
 
 
 class GitHub:
@@ -65,6 +69,26 @@ class GitHub:
         # Search allows 30 requests/minute with a token.
         time.sleep(2.5)
         return resp.json().get("items", []) if resp is not None else []
+
+
+def raw_readme(full_name: str, session: requests.Session | None = None
+               ) -> tuple[str | None, str | None]:
+    """(text, sha) of the README via raw.githubusercontent.com, for when the API isn't available.
+
+    The sha is the git blob hash of the file, the same value the API's
+    /readme endpoint returns, so summaries made either way compare equal.
+    """
+    session = session or requests.Session()
+    for name in README_NAMES:
+        resp = session.get(f"{RAW}/{full_name}/HEAD/{name}", timeout=30,
+                           headers={"User-Agent": config.USER_AGENT})
+        if resp.status_code == 404:
+            continue
+        resp.raise_for_status()
+        data = resp.content
+        sha = hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
+        return data.decode("utf-8", errors="replace"), sha
+    return None, None
 
 
 def _rate_limited(resp: requests.Response) -> bool:
