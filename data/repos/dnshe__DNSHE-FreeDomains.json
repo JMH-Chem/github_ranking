@@ -1,0 +1,19 @@
+{
+  "repo": "dnshe/DNSHE-FreeDomains",
+  "first_seen": "2026-W51",
+  "url": "https://github.com/dnshe/DNSHE-FreeDomains",
+  "description": "🌐 DNSHE — Free subdomains for developers, with Anycast DNS, a REST API, and free renewal within 180 days before expiry. Available suffixes: us.ci, cc.cd, de5.net, ccwu.cc.",
+  "homepage": "https://www.dnshe.com/",
+  "language": "JavaScript",
+  "topics": [],
+  "license": "MIT",
+  "stars": 26199,
+  "forks": 596,
+  "open_issues": 18,
+  "created_at": "2026-04-26T10:27:09Z",
+  "pushed_at": "2026-11-02T08:10:49Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/234883652?v=4",
+  "last_seen": "2026-W51"
+}

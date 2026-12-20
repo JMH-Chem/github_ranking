@@ -1,0 +1,33 @@
+{
+  "repo": "NVIDIA/physicsnemo",
+  "first_seen": "2026-W51",
+  "url": "https://github.com/NVIDIA/physicsnemo",
+  "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+  "homepage": "https://developer.nvidia.com/physicsnemo",
+  "language": "Python",
+  "topics": [
+    "cfd",
+    "deep-learning",
+    "machine-learning",
+    "nvidia-gpu",
+    "nvidia-warp",
+    "pde",
+    "physics",
+    "physics-ai",
+    "pytorch",
+    "scientific-machine-learning",
+    "sciml",
+    "structural-engineering",
+    "weather"
+  ],
+  "license": "Apache-2.0",
+  "stars": 4283,
+  "forks": 915,
+  "open_issues": 160,
+  "created_at": "2023-01-26T20:34:45Z",
+  "pushed_at": "2026-12-19T18:06:23Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
+  "last_seen": "2026-W51"
+}

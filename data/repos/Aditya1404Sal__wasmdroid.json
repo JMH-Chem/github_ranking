@@ -1,0 +1,32 @@
+{
+  "repo": "Aditya1404Sal/wasmdroid",
+  "first_seen": "2026-W51",
+  "url": "https://github.com/Aditya1404Sal/wasmdroid",
+  "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
+  "homepage": "https://wasmdroid.dev",
+  "language": "JavaScript",
+  "topics": [
+    "android",
+    "android-emulator",
+    "apk",
+    "arm64",
+    "browser",
+    "jit",
+    "lineageos",
+    "linux-kernel",
+    "unkernel",
+    "wasm",
+    "webassembly",
+    "webgl2"
+  ],
+  "license": "MIT",
+  "stars": 2220,
+  "forks": 259,
+  "open_issues": 5,
+  "created_at": "2026-12-06T06:16:11Z",
+  "pushed_at": "2026-12-20T13:57:18Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/91340059?v=4",
+  "last_seen": "2026-W51"
+}

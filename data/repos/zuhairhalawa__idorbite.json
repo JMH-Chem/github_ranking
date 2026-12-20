@@ -1,0 +1,32 @@
+{
+  "repo": "zuhairhalawa/idorbite",
+  "first_seen": "2026-W51",
+  "url": "https://github.com/zuhairhalawa/idorbite",
+  "description": "Static scanner that flags sibling-handler authorization gaps (IDOR / broken object-level authorization) in JS/TS backends — finds handlers missing the check their siblings have.",
+  "homepage": null,
+  "language": "TypeScript",
+  "topics": [
+    "api-security",
+    "appsec",
+    "bola",
+    "broken-access-control",
+    "idor",
+    "nestjs",
+    "nextjs",
+    "sast",
+    "security",
+    "static-analysis",
+    "typescript",
+    "vulnerability-scanner"
+  ],
+  "license": "MIT",
+  "stars": 863,
+  "forks": 3,
+  "open_issues": 10,
+  "created_at": "2026-11-06T13:32:30Z",
+  "pushed_at": "2026-12-16T17:43:13Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/71436209?v=4",
+  "last_seen": "2026-W51"
+}

@@ -1,0 +1,19 @@
+{
+  "repo": "anthropics/rattle",
+  "first_seen": "2026-W51",
+  "url": "https://github.com/anthropics/rattle",
+  "description": null,
+  "homepage": null,
+  "language": "Rust",
+  "topics": [],
+  "license": "Apache-2.0",
+  "stars": 24249,
+  "forks": 1805,
+  "open_issues": 394,
+  "created_at": "2026-12-17T15:10:54Z",
+  "pushed_at": "2026-12-17T18:59:46Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
+  "last_seen": "2026-W51"
+}

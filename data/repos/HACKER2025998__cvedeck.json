@@ -1,0 +1,30 @@
+{
+  "repo": "HACKER2025998/cvedeck",
+  "first_seen": "2026-W51",
+  "url": "https://github.com/HACKER2025998/cvedeck",
+  "description": "Every public vulnerability, exploit and patch in one offline desktop library for CTF players and pentesters: NVD, KEV, EPSS, Exploit-DB, Metasploit, nuclei, ATT&CK, Vulhub, Claude assistant.",
+  "homepage": null,
+  "language": "Rust",
+  "topics": [
+    "ctf",
+    "cve",
+    "cybersecurity",
+    "exploit",
+    "mitre-attack",
+    "pentesting",
+    "rust",
+    "security-tools",
+    "tauri",
+    "vulnerability"
+  ],
+  "license": "MIT",
+  "stars": 505,
+  "forks": 118,
+  "open_issues": 4,
+  "created_at": "2026-12-05T08:42:29Z",
+  "pushed_at": "2026-12-19T07:03:04Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/191906434?v=4",
+  "last_seen": "2026-W51"
+}

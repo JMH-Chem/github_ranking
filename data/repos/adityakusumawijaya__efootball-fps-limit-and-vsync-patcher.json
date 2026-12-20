@@ -1,0 +1,27 @@
+{
+  "repo": "adityakusumawijaya/efootball-fps-limit-and-vsync-patcher",
+  "first_seen": "2026-W51",
+  "url": "https://github.com/adityakusumawijaya/efootball-fps-limit-and-vsync-patcher",
+  "description": "Set eFootball FPS caps and toggle VSync to balance tearing and latency.",
+  "homepage": null,
+  "language": "HTML",
+  "topics": [
+    "efootball",
+    "game",
+    "microsoftstore",
+    "patcher",
+    "steam",
+    "vsync",
+    "windows-app"
+  ],
+  "license": null,
+  "stars": 133,
+  "forks": 0,
+  "open_issues": 0,
+  "created_at": "2026-12-18T21:45:19Z",
+  "pushed_at": "2026-12-20T13:58:13Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/264915309?v=4",
+  "last_seen": "2026-W51"
+}

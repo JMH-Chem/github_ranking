@@ -1,0 +1,26 @@
+{
+  "repo": "unitycatalog/unitycatalog",
+  "first_seen": "2026-W51",
+  "url": "https://github.com/unitycatalog/unitycatalog",
+  "description": "Open, Multi-modal Catalog for Data & AI",
+  "homepage": "https://unitycatalog.io/",
+  "language": "Java",
+  "topics": [
+    "apache-iceberg",
+    "apache-spark",
+    "catalog-managed-tables",
+    "delta-lake",
+    "iceberg-rest-catalog",
+    "unity-catalog"
+  ],
+  "license": "Apache-2.0",
+  "stars": 4292,
+  "forks": 783,
+  "open_issues": 559,
+  "created_at": "2024-06-13T14:39:25Z",
+  "pushed_at": "2026-12-19T01:20:34Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/171874451?v=4",
+  "last_seen": "2026-W51"
+}

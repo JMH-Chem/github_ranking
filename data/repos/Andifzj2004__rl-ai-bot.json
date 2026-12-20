@@ -1,0 +1,33 @@
+{
+  "repo": "Andifzj2004/rl-ai-bot",
+  "first_seen": "2026-W51",
+  "url": "https://github.com/Andifzj2004/rl-ai-bot",
+  "description": "Rl Ai Bot automatically joins Rocket League matches and collects rewards for you",
+  "homepage": null,
+  "language": "HTML",
+  "topics": [
+    "api",
+    "game",
+    "hacktoberfest",
+    "league",
+    "mod",
+    "modding",
+    "plugin",
+    "plugins",
+    "rl",
+    "rocket",
+    "rocket-league",
+    "sdk",
+    "unofficial"
+  ],
+  "license": null,
+  "stars": 133,
+  "forks": 0,
+  "open_issues": 0,
+  "created_at": "2026-12-18T21:48:28Z",
+  "pushed_at": "2026-12-20T11:59:45Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/169089048?v=4",
+  "last_seen": "2026-W51"
+}

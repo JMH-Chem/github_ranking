@@ -1,0 +1,28 @@
+{
+  "repo": "Zaneris/passenger",
+  "first_seen": "2026-W51",
+  "url": "https://github.com/Zaneris/passenger",
+  "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+  "homepage": "https://passenger-ide.net",
+  "language": "C#",
+  "topics": [
+    "avalonia",
+    "csharp",
+    "debugger",
+    "dotnet",
+    "ide",
+    "mcp",
+    "profiler",
+    "roslyn"
+  ],
+  "license": "MIT",
+  "stars": 2373,
+  "forks": 165,
+  "open_issues": 172,
+  "created_at": "2026-10-11T23:52:13Z",
+  "pushed_at": "2026-12-20T14:46:30Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/1270698?v=4",
+  "last_seen": "2026-W51"
+}
