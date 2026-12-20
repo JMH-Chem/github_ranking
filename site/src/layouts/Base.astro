@@ -5,7 +5,7 @@ import { href } from "../lib/format";
 interface Props {
   title?: string;
   description?: string;
-  active?: "week" | "archive" | "rising" | "about";
+  active?: "week" | "archive" | "rising" | "live" | "about";
 }
 const { title, description = "GitHub 주간 트렌딩 레포를 기록하고 한국어로 설명합니다.", active } = Astro.props;
 const siteName = "깃허브 주간 트렌딩";
@@ -14,6 +14,7 @@ const nav = [
   { key: "week", label: "이번 주", to: "" },
   { key: "archive", label: "지난 랭킹", to: "weeks/" },
   { key: "rising", label: "떠오르는 레포", to: "rising/" },
+  { key: "live", label: "실시간 보기", to: "live/" },
   { key: "about", label: "소개", to: "about/" },
 ];
 ---

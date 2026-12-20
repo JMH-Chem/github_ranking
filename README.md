@@ -4,6 +4,8 @@ GitHub 주간 트렌딩에 오른 레포를 매주 기록하고, 각 레포가 �
 
 - 사이트 주소(GitHub Pages를 켠 뒤): https://jmh-chem.github.io/github_ranking/
 - 기획 문서: [docs/PLAN.md](docs/PLAN.md)
+- 실시간 보기: https://jmh-chem.github.io/github_ranking/live/ (데이터 파일을 불러와 브라우저에서 그리는 페이지)
+- 데이터 형식(API): [docs/DATA_FORMAT.md](docs/DATA_FORMAT.md)
 
 ## 처음 한 번만 하는 설정
 
@@ -24,7 +26,7 @@ GitHub 주간 트렌딩에 오른 레포를 매주 기록하고, 각 레포가 �
 | collect | github.com/trending 주간 탭을 파싱하고 GitHub API로 레포 정보를 보강해 `data/weeks/`, `data/repos/`에 저장합니다. 언어별 주간 탭과 신규 레포 검색으로 "떠오르는 레포" 후보를 모아 점수를 매깁니다(`data/snapshots/`). 요약이 필요한 레포의 README를 정리해 둡니다. |
 | summarize | Claude Code(`anthropics/claude-code-action`)가 구독 토큰으로 `/summarize-repos` 스킬을 실행해 한국어 설명 JSON을 씁니다. 8개씩 나눠 최대 2개 작업을 동시에 돌리며, 이 작업에는 저장소 쓰기 권한이 없습니다. |
 | publish | 결과 JSON을 스키마로 검사해 통과한 것만 `data/repos/`에 합치고, 분야별 5개를 골라 `data/rising/`에 저장합니다. |
-| deploy | `site/`의 Astro 사이트를 다시 빌드해 GitHub Pages에 올립니다. |
+| deploy | `data/`를 정해진 형식의 JSON(`api/`)으로 내보내고, `site/`의 Astro 사이트를 다시 빌드해 GitHub Pages에 올립니다. |
 
 실패하면 `weekly-failure` 라벨이 붙은 이슈가 열립니다.
 

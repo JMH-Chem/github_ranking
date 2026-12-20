@@ -9,6 +9,7 @@ on:
       - "site/**"
       - "data/**"
       - "pipeline/categories.json"
+      - "pipeline/export.py"
       - ".github/workflows/deploy.yml"
   workflow_dispatch:
   workflow_call:

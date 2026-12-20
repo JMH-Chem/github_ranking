@@ -1,0 +1,338 @@
+---
+import Base from "../layouts/Base.astro";
+import { href } from "../lib/format";
+---
+
+<Base title="실시간 보기" active="live" description="최신 데이터 파일을 불러와 바로 보여 주는 페이지입니다.">
+  <section class="hero">
+    <p class="eyebrow">데이터를 바로 불러오는 페이지</p>
+    <h1>실시간 보기</h1>
+    <p class="hero-sub">
+      이 페이지는 열 때마다 최신 데이터 파일을 불러와 화면을 그립니다. 주차를 바꾸거나 검색해도 새로고침이 필요 없고, 새 데이터가
+      올라오면 5분 안에 알려 드립니다.
+    </p>
+    <p class="live-status" id="status" aria-live="polite">데이터를 불러오는 중…</p>
+  </section>
+
+  <div class="live-banner" id="banner" hidden>
+    <span>새 데이터가 올라왔습니다.</span>
+    <button type="button" id="banner-load">불러오기</button>
+  </div>
+
+  <div class="tabs" role="tablist" aria-label="보기 선택">
+    <button type="button" role="tab" class="tab" data-tab="ranking" aria-selected="true">주간 랭킹</button>
+    <button type="button" role="tab" class="tab" data-tab="rising" aria-selected="false">떠오르는 레포</button>
+    <button type="button" role="tab" class="tab" data-tab="search" aria-selected="false">전체 검색</button>
+  </div>
+
+  <form class="controls" id="controls" onsubmit="return false">
+    <label data-show="ranking rising">주차
+      <select id="week"></select>
+    </label>
+    <label class="grow" data-show="ranking rising search">검색
+      <input id="q" type="search" placeholder="이름이나 설명으로 찾기" autocomplete="off" />
+    </label>
+    <label data-show="ranking rising search">언어
+      <select id="lang"><option value="">전체</option></select>
+    </label>
+    <label data-show="ranking rising search">분야
+      <select id="cat"><option value="">전체</option></select>
+    </label>
+    <label data-show="ranking search">정렬
+      <select id="sort"></select>
+    </label>
+  </form>
+
+  <p class="muted live-summary" id="summary"></p>
+  <div id="results" class="card-list"></div>
+  <div class="live-more"><button type="button" id="more" hidden>더 보기</button></div>
+
+  <noscript>
+    <p class="panel">이 페이지는 JavaScript가 필요합니다. <a href={href("")}>이번 주 랭킹</a>에서 같은 내용을 볼 수 있습니다.</p>
+  </noscript>
+</Base>
+
+<script>
+  import { href, langColor, n, short, weekTitle, range } from "../lib/format";
+
+  type Ko = { one_liner: string; summary: string; features: string[]; use_cases: string; category: string };
+  type RepoInfo = { repo: string; url: string; language: string | null; description: string | null; ko: Ko | null };
+  type Entry = RepoInfo & {
+    rank: number; stars_week: number | null; stars_total: number | null; forks: number | null;
+    prev_rank: number | null; is_new: boolean; weeks_on_chart: number; streak: number;
+  };
+  type Pick = RepoInfo & { reason: string; stars: number | null; stars_week: number | null };
+  type WeekDoc = { week: string; start: string; end: string; captured_at: string | null; entries: Entry[] };
+  type RisingDoc = { week: string; categories: { key: string; name: string; repos: Pick[] }[] };
+  type IndexRow = {
+    repo: string; url: string; language: string | null; stars: number | null; category: string | null;
+    one_liner: string | null; description: string | null;
+    weeks: { week: string; rank: number }[]; rising_weeks: string[];
+  };
+  type Index = {
+    generated_at: string; latest_week: string | null;
+    categories: { key: string; name: string; hint: string }[];
+    weeks: { week: string; start: string; end: string; captured_at: string | null; count: number }[];
+    rising_weeks: string[];
+  };
+
+  const API = href("api/");
+  const POLL_MS = 5 * 60 * 1000;
+  const PAGE = 60;
+  const SORTS: Record<string, [string, string][]> = {
+    ranking: [["rank", "순위"], ["stars_week", "이번 주 스타"], ["stars_total", "전체 스타"]],
+    search: [["stars", "스타 많은 순"], ["ranked", "랭킹에 많이 오른 순"], ["name", "이름순"]],
+  };
+
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const ui = {
+    status: $("status"), banner: $("banner"), bannerLoad: $("banner-load"), summary: $("summary"),
+    results: $("results"), more: $<HTMLButtonElement>("more"),
+    week: $<HTMLSelectElement>("week"), q: $<HTMLInputElement>("q"), lang: $<HTMLSelectElement>("lang"),
+    cat: $<HTMLSelectElement>("cat"), sort: $<HTMLSelectElement>("sort"),
+  };
+
+  const params = new URLSearchParams(location.search);
+  const state = {
+    tab: params.get("tab") ?? "ranking",
+    week: params.get("week") ?? "",
+    q: params.get("q") ?? "",
+    lang: params.get("lang") ?? "",
+    cat: params.get("cat") ?? "",
+    sort: params.get("sort") ?? "",
+    shown: PAGE,
+  };
+
+  let index: Index;
+  const cache = new Map<string, unknown>();
+  let lastChecked = new Date();
+
+  async function getJSON<T>(path: string, fresh = false): Promise<T> {
+    if (!fresh && cache.has(path)) return cache.get(path) as T;
+    const res = await fetch(API + path, { cache: fresh ? "no-store" : "default" });
+    if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
+    const body = (await res.json()) as T;
+    cache.set(path, body);
+    return body;
+  }
+
+  // Build elements from text only, so repo descriptions can never inject markup.
+  type Child = Node | string | number | null | undefined | false;
+  function el(tag: string, attrs: Record<string, unknown> = {}, ...children: Child[]): HTMLElement {
+    const node = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (v == null || v === false) continue;
+      if (k === "class") node.className = String(v);
+      else if (k.startsWith("on") && typeof v === "function") node.addEventListener(k.slice(2), v as EventListener);
+      else node.setAttribute(k, String(v));
+    }
+    for (const c of children) if (c != null && c !== false) node.append(c instanceof Node ? c : String(c));
+    return node;
+  }
+  const safeUrl = (u: string) => (/^https:\/\//.test(u) ? u : "#");
+  const slug = (name: string) => name.replace("/", "__");
+  const catName = (key?: string | null) => index.categories.find((c) => c.key === key)?.name ?? "";
+
+  function movement(e: Entry): HTMLElement | null {
+    if (e.is_new) return el("span", { class: "badge new", title: "처음 진입" }, "NEW");
+    if (e.prev_rank == null && e.weeks_on_chart > 1) return el("span", { class: "badge back" }, "재진입");
+    if (e.prev_rank == null) return null;
+    if (e.prev_rank > e.rank) return el("span", { class: "badge up", title: `지난주 ${e.prev_rank}위` }, `▲${e.prev_rank - e.rank}`);
+    if (e.prev_rank < e.rank) return el("span", { class: "badge down", title: `지난주 ${e.prev_rank}위` }, `▼${e.rank - e.prev_rank}`);
+    return el("span", { class: "badge same" }, "–");
+  }
+
+  function card(info: RepoInfo, opts: { entry?: Entry; reason?: string; stars?: number | null; extra?: Child[] } = {}) {
+    const [owner, name] = info.repo.split("/");
+    const { entry, ko } = { entry: opts.entry, ko: info.ko };
+    const stars = entry?.stars_total ?? opts.stars ?? null;
+    return el("article", { class: "card" },
+      entry && el("div", { class: "rank", "aria-label": `${entry.rank}위` }, entry.rank),
+      el("div", { class: "card-body" },
+        el("header", { class: "card-head" },
+          el("a", { class: "repo-name", href: href(`repos/${slug(info.repo)}/`) },
+            el("span", { class: "owner" }, `${owner} /`), " ", el("strong", {}, name)),
+          entry && movement(entry),
+          entry && entry.streak >= 2 && el("span", { class: "badge streak" }, `${entry.streak}주 연속`),
+          el("a", { class: "gh-link", href: safeUrl(info.url), rel: "noopener", "aria-label": "GitHub에서 열기" }, "GitHub ↗")),
+        el("p", { class: ko ? "one-liner" : "one-liner en" }, ko?.one_liner ?? info.description ?? "설명이 없는 레포입니다."),
+        opts.reason && el("p", { class: "reason" }, opts.reason),
+        ko && el("details", {},
+          el("summary", {}, "자세히 보기"),
+          el("p", {}, ko.summary),
+          el("ul", {}, ...ko.features.map((f) => el("li", {}, f))),
+          el("p", { class: "use-cases" }, el("strong", {}, "이럴 때 좋아요"), " ", ko.use_cases)),
+        el("footer", { class: "card-meta" },
+          info.language && el("span", {}, el("i", { class: "lang-dot", style: `background:${langColor(info.language)}` }), info.language),
+          el("span", { title: `스타 ${n(stars)}개` }, `★ ${short(stars)}`),
+          entry?.stars_week != null && el("span", { class: "gain" }, `이번 주 +${n(entry.stars_week)}`),
+          ko ? el("span", { class: "chip" }, catName(ko.category)) : el("span", { class: "muted" }, "한국어 설명 준비 중"),
+          ...(opts.extra ?? []))));
+  }
+
+  const matches = (info: { repo: string; description: string | null; one_liner?: string | null; ko?: Ko | null }) => {
+    const q = state.q.trim().toLowerCase();
+    if (!q) return true;
+    return [info.repo, info.description, info.one_liner, info.ko?.one_liner, info.ko?.summary]
+      .some((t) => t && t.toLowerCase().includes(q));
+  };
+  const langOk = (l: string | null) => !state.lang || l === state.lang;
+  const catOk = (c: string | null | undefined) => !state.cat || c === state.cat;
+
+  function fillSelect(select: HTMLSelectElement, options: [string, string][], value: string) {
+    select.replaceChildren(...options.map(([v, label]) => el("option", { value: v }, label)));
+    select.value = options.some(([v]) => v === value) ? value : options[0]?.[0] ?? "";
+  }
+  function fillLanguages(langs: (string | null)[]) {
+    const uniq = [...new Set(langs.filter(Boolean) as string[])].sort((a, b) => a.localeCompare(b));
+    fillSelect(ui.lang, [["", "전체"], ...uniq.map((l): [string, string] => [l, l])], state.lang);
+    state.lang = ui.lang.value;
+  }
+
+  function syncUrl() {
+    const p = new URLSearchParams();
+    for (const k of ["tab", "week", "q", "lang", "cat", "sort"] as const) if (state[k]) p.set(k, state[k]);
+    history.replaceState(null, "", `${location.pathname}${p.size ? "?" + p : ""}`);
+  }
+
+  function setStatus(capturedAt?: string | null) {
+    const t = (d: Date) => d.toLocaleString("ko-KR", { timeZone: "Asia/Seoul", month: "long", day: "numeric", hour: "2-digit", minute: "2-digit" });
+    const parts = [`데이터 생성 ${t(new Date(index.generated_at))}`];
+    if (capturedAt) parts.unshift(`수집 ${t(new Date(capturedAt))}`);
+    parts.push(`마지막 확인 ${lastChecked.toLocaleTimeString("ko-KR", { timeZone: "Asia/Seoul", hour: "2-digit", minute: "2-digit" })}`);
+    ui.status.textContent = parts.join(" · ");
+  }
+
+  async function renderRanking() {
+    const weeks = index.weeks;
+    fillSelect(ui.week, weeks.map((w) => [w.week, `${weekTitle(w.week)} (${range(w.start, w.end)})`]), state.week || index.latest_week || "");
+    state.week = ui.week.value;
+    if (!state.week) return showEmpty("아직 수집된 주차가 없습니다.");
+    const doc = await getJSON<WeekDoc>(`weeks/${state.week}.json`);
+    fillLanguages(doc.entries.map((e) => e.language));
+    const key = state.sort as "rank" | "stars_week" | "stars_total";
+    const rows = doc.entries
+      .filter((e) => matches(e) && langOk(e.language) && catOk(e.ko?.category))
+      .sort((a, b) => key === "rank" ? a.rank - b.rank : (b[key] ?? -1) - (a[key] ?? -1));
+    ui.summary.textContent = `${weekTitle(doc.week)} · ${doc.entries.length}개 중 ${rows.length}개`;
+    ui.results.replaceChildren(...rows.map((e) => card(e, { entry: e })));
+    ui.more.hidden = true;
+    setStatus(doc.captured_at);
+  }
+
+  async function renderRising() {
+    fillSelect(ui.week, index.rising_weeks.map((w) => [w, weekTitle(w)]), state.week || index.rising_weeks[0] || "");
+    state.week = ui.week.value;
+    if (!state.week) return showEmpty("아직 떠오르는 레포 기록이 없습니다.");
+    const doc = await getJSON<RisingDoc>(`rising/${state.week}.json`);
+    fillLanguages(doc.categories.flatMap((c) => c.repos.map((p) => p.language)));
+    let total = 0;
+    const sections = doc.categories.flatMap((c) => {
+      const picks = c.repos.filter((p) => matches(p) && langOk(p.language) && catOk(c.key));
+      total += picks.length;
+      if (!picks.length) return [];
+      return [el("section", { class: "category" },
+        el("h2", {}, c.name),
+        el("div", { class: "card-list" }, ...picks.map((p) => card(p, { reason: p.reason, stars: p.stars }))))];
+    });
+    ui.summary.textContent = `${weekTitle(doc.week)} 떠오르는 레포 · ${total}개`;
+    ui.results.replaceChildren(...sections);
+    ui.more.hidden = true;
+    setStatus();
+  }
+
+  async function renderSearch() {
+    const { repos } = await getJSON<{ repos: IndexRow[] }>("repos.json");
+    fillLanguages(repos.map((r) => r.language));
+    const sorters: Record<string, (a: IndexRow, b: IndexRow) => number> = {
+      stars: (a, b) => (b.stars ?? -1) - (a.stars ?? -1),
+      ranked: (a, b) => b.weeks.length - a.weeks.length || (b.stars ?? -1) - (a.stars ?? -1),
+      name: (a, b) => a.repo.localeCompare(b.repo),
+    };
+    const rows = repos.filter((r) => matches(r) && langOk(r.language) && catOk(r.category))
+      .sort(sorters[state.sort] ?? sorters.stars);
+    ui.summary.textContent = `랭킹이나 추천에 한 번이라도 오른 레포 ${repos.length}개 중 ${rows.length}개`;
+    ui.results.replaceChildren(...rows.slice(0, state.shown).map((r) => {
+      const best = r.weeks.length ? Math.min(...r.weeks.map((w) => w.rank)) : null;
+      const history = [
+        r.weeks.length && `랭킹 ${r.weeks.length}회 · 최고 ${best}위`,
+        r.rising_weeks.length && `추천 ${r.rising_weeks.length}회`,
+      ].filter(Boolean).join(" · ");
+      const info: RepoInfo = {
+        repo: r.repo, url: r.url, language: r.language, description: r.description,
+        ko: r.one_liner ? { one_liner: r.one_liner, category: r.category ?? "", summary: "", features: [], use_cases: "" } : null,
+      };
+      const node = card(info, { stars: r.stars, extra: [history && el("span", {}, history)] });
+      node.querySelector("details")?.remove(); // the index carries only the one-liner
+      return node;
+    }));
+    ui.more.hidden = rows.length <= state.shown;
+    setStatus();
+  }
+
+  function showEmpty(message: string) {
+    ui.summary.textContent = "";
+    ui.results.replaceChildren(el("p", { class: "panel muted" }, message));
+    ui.more.hidden = true;
+  }
+
+  async function render() {
+    for (const tab of document.querySelectorAll<HTMLElement>(".tab"))
+      tab.setAttribute("aria-selected", String(tab.dataset.tab === state.tab));
+    for (const label of document.querySelectorAll<HTMLElement>("[data-show]"))
+      label.hidden = !label.dataset.show!.split(" ").includes(state.tab);
+    if (SORTS[state.tab]) {
+      fillSelect(ui.sort, SORTS[state.tab], state.sort);
+      state.sort = ui.sort.value;
+    }
+    fillSelect(ui.cat, [["", "전체"], ...index.categories.map((c): [string, string] => [c.key, c.name])], state.cat);
+    ui.q.value = state.q;
+    try {
+      if (state.tab === "rising") await renderRising();
+      else if (state.tab === "search") await renderSearch();
+      else await renderRanking();
+    } catch (err) {
+      showEmpty(`데이터를 불러오지 못했습니다 (${(err as Error).message}). 잠시 뒤 다시 시도해 주세요.`);
+    }
+    syncUrl();
+  }
+
+  async function checkForUpdate() {
+    try {
+      const fresh = await getJSON<Index>("index.json", true);
+      lastChecked = new Date();
+      if (fresh.generated_at !== index.generated_at) ui.banner.hidden = false;
+      else setStatus();
+    } catch { /* keep showing what we have */ }
+  }
+
+  ui.bannerLoad.addEventListener("click", async () => {
+    const onLatest = !state.week || state.week === index.latest_week || state.week === index.rising_weeks[0];
+    cache.clear();
+    index = await getJSON<Index>("index.json", true);
+    if (onLatest) state.week = "";
+    ui.banner.hidden = true;
+    render();
+  });
+  for (const tab of document.querySelectorAll<HTMLElement>(".tab"))
+    tab.addEventListener("click", () => {
+      if (state.tab === tab.dataset.tab) return;
+      state.tab = tab.dataset.tab!;
+      state.week = ""; state.sort = ""; state.shown = PAGE;
+      render();
+    });
+  let typing: number | undefined;
+  ui.q.addEventListener("input", () => {
+    clearTimeout(typing);
+    typing = window.setTimeout(() => { state.q = ui.q.value; state.shown = PAGE; render(); }, 150);
+  });
+  for (const [key, select] of [["week", ui.week], ["lang", ui.lang], ["cat", ui.cat], ["sort", ui.sort]] as const)
+    select.addEventListener("change", () => { state[key] = select.value; state.shown = PAGE; render(); });
+  ui.more.addEventListener("click", () => { state.shown += PAGE; render(); });
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") checkForUpdate(); });
+  setInterval(checkForUpdate, POLL_MS);
+
+  getJSON<Index>("index.json", true)
+    .then((i) => { index = i; return render(); })
+    .catch((err) => { ui.status.textContent = `데이터를 불러오지 못했습니다: ${(err as Error).message}`; });
+</script>

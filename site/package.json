@@ -3,7 +3,10 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "export-data": "cd .. && python3 -m pipeline.export --out site/public/api",
+    "predev": "npm run export-data",
     "dev": "astro dev",
+    "prebuild": "npm run export-data",
     "build": "astro build",
     "preview": "astro preview"
   },
