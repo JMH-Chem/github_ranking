@@ -17,13 +17,13 @@
     "webgpu-shaders"
   ],
   "license": "MIT",
-  "stars": 6145,
-  "forks": 296,
-  "open_issues": 3,
+  "stars": 6204,
+  "forks": 301,
+  "open_issues": 0,
   "created_at": "2026-09-29T16:36:26Z",
-  "pushed_at": "2026-12-04T17:50:46Z",
+  "pushed_at": "2026-12-19T00:40:01Z",
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/265144305?v=4",
-  "last_seen": "2026-W49"
+  "last_seen": "2026-W51"
 }

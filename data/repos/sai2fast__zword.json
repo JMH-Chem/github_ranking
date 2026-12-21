@@ -1,0 +1,19 @@
+{
+  "repo": "sai2fast/zword",
+  "first_seen": "2026-W51",
+  "url": "https://github.com/sai2fast/zword",
+  "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+  "homepage": "https://zword.to/",
+  "language": "Rust",
+  "topics": [],
+  "license": "Apache-2.0",
+  "stars": 4627,
+  "forks": 561,
+  "open_issues": 29,
+  "created_at": "2026-12-07T06:58:03Z",
+  "pushed_at": "2026-12-16T00:51:10Z",
+  "archived": false,
+  "is_fork": false,
+  "owner_avatar": "https://avatars.githubusercontent.com/u/87082093?v=4",
+  "last_seen": "2026-W51"
+}
