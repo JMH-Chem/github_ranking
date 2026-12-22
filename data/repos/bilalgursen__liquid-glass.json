@@ -20,5 +20,20 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/107859927?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "버튼·스위치·슬라이더를 빛이 굴절되는 유리처럼 그리는 React용 WebGL UI 컴포넌트 모음",
+    "summary": "Liquid Glass UI는 React에서 쓰는 유리 질감 UI 컴포넌트 모음으로, 각 컴포넌트를 WebGL2로 그려 뒤쪽 화면이 굴절되어 보이고 스프링 물리로 움직이게 한다. 버튼, 탭, 배지, 슬라이드해서 확인하기, 카드, 메뉴, 대화상자, 알림(토스트), 날짜 선택기, 검색창, 입력창 등 20개가 넘는 컴포넌트가 있으며, 컴포넌트마다 '누르기', '미끄러지기'처럼 하는 일 하나에 맞춰 이름을 붙였다. shadcn 명령으로 설치하거나 파일을 그대로 복사해 쓰며, React 19와 Tailwind CSS v4가 필요하다. 한 사람이 만들고 관리하며 MIT 라이선스로 공개되어 있다.",
+    "features": [
+      "WebGL2로 그린 유리 렌즈 효과와 스프링 물리 애니메이션을 버튼·스위치·슬라이더 등에 적용한다.",
+      "메뉴, 대화상자, 알림, 날짜 선택기, 검색창 등 20개가 넘는 컴포넌트를 제공한다.",
+      "shadcn 명령 한 줄로 설치하거나 컴포넌트 파일을 복사해 쓸 수 있다.",
+      "AI 코딩 도우미용 llms.txt와 스킬을 함께 제공한다."
+    ],
+    "use_cases": "애플의 유리 질감 디자인처럼 눈에 띄는 인터페이스를 React 앱에 넣고 싶은 프런트엔드 개발자에게 맞다.",
+    "category": "web",
+    "generated_at": "2026-12-22",
+    "readme_sha": "5f24385b0dfc30f51a38cfb9ca9492d9e4292e62",
+    "readme_truncated": false
+  }
 }

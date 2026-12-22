@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "generated_at": "2026-12-21T05:27:43+00:00",
+  "generated_at": "2026-12-22T00:50:29+00:00",
   "categories": [
     {
       "key": "ai-llm",
@@ -25,6 +25,15 @@
           "reason": "최근 7일 ★ 약 +6,709 (추정) · 공개 일주일 이내"
         },
         {
+          "repo": "lymvista/DeskDive",
+          "score": 11.6798,
+          "stars_week": 4615,
+          "stars_week_estimated": true,
+          "stars": 4615,
+          "age_days": 5,
+          "reason": "최근 7일 ★ 약 +4,615 (추정) · 공개 일주일 이내"
+        },
+        {
           "repo": "ACE-Music/ACE-Music-V1-Flash",
           "score": 9.5808,
           "stars_week": 4629,
@@ -41,15 +50,6 @@
           "stars": 2387,
           "age_days": 22,
           "reason": "최근 7일 ★ 약 +760 (추정) · 공개 22일 차"
-        },
-        {
-          "repo": "ccch1mneyyy/dsh-Go",
-          "score": 4.9549,
-          "stars_week": 8454,
-          "stars_week_estimated": true,
-          "stars": 67632,
-          "age_days": 56,
-          "reason": "최근 7일 ★ 약 +8,454 (추정) · 공개 56일 차"
         }
       ]
     },
@@ -65,6 +65,15 @@
           "stars": 26647,
           "age_days": 3,
           "reason": "최근 7일 ★ 약 +26,647 (추정) · 공개 일주일 이내"
+        },
+        {
+          "repo": "rustyardorg/rustyard",
+          "score": 9.4441,
+          "stars_week": 917,
+          "stars_week_estimated": true,
+          "stars": 917,
+          "age_days": 6,
+          "reason": "최근 7일 ★ 약 +917 (추정) · 공개 일주일 이내"
         },
         {
           "repo": "stencil-hq/tern",
@@ -92,15 +101,6 @@
           "stars": 1095,
           "age_days": 13,
           "reason": "최근 7일 ★ 약 +590 (추정) · 공개 13일 차"
-        },
-        {
-          "repo": "brunnojob/stackatlas",
-          "score": 5.1613,
-          "stars_week": 117,
-          "stars_week_estimated": true,
-          "stars": 184,
-          "age_days": 11,
-          "reason": "최근 7일 ★ 약 +117 (추정) · 공개 11일 차"
         }
       ]
     },
@@ -127,6 +127,15 @@
           "reason": "최근 7일 ★ 약 +1,168 (추정) · 공개 55일 차"
         },
         {
+          "repo": "bilalgursen/liquid-glass",
+          "score": 3.8337,
+          "stars_week": 1004,
+          "stars_week_estimated": true,
+          "stars": 7460,
+          "age_days": 52,
+          "reason": "최근 7일 ★ 약 +1,004 (추정) · 공개 52일 차"
+        },
+        {
           "repo": "spin311/epic-free-games-claim",
           "score": 3.4031,
           "stars_week": 841,
@@ -136,22 +145,13 @@
           "reason": "이번 주 ★ +841 · 전체 스타의 37%가 이번 주 유입 · 2025년 시작"
         },
         {
-          "repo": "Zen-Labs-Corp/hatamoto",
-          "score": 3.1049,
-          "stars_week": 283,
+          "repo": "shader-effects-inc/shaders",
+          "score": 3.2664,
+          "stars_week": 530,
           "stars_week_estimated": true,
-          "stars": 2221,
-          "age_days": 55,
-          "reason": "최근 7일 ★ 약 +283 (추정) · 공개 55일 차"
-        },
-        {
-          "repo": "opencoredev/islandcn",
-          "score": 3.0565,
-          "stars_week": 173,
-          "stars_week_estimated": true,
-          "stars": 914,
-          "age_days": 37,
-          "reason": "최근 7일 ★ 약 +173 (추정) · 공개 37일 차"
+          "stars": 6204,
+          "age_days": 82,
+          "reason": "최근 7일 ★ 약 +530 (추정) · 공개 82일 차"
         }
       ]
     },
@@ -235,6 +235,15 @@
       "name": "보안",
       "repos": [
         {
+          "repo": "sai2fast/zword",
+          "score": 7.8277,
+          "stars_week": 2491,
+          "stars_week_estimated": true,
+          "stars": 4627,
+          "age_days": 13,
+          "reason": "최근 7일 ★ 약 +2,491 (추정) · 공개 13일 차"
+        },
+        {
           "repo": "R3DRUN3/loop",
           "score": 5.4988,
           "stars_week": 126,
@@ -269,15 +278,6 @@
           "stars": 2932,
           "age_days": 68,
           "reason": "최근 7일 ★ 약 +302 (추정) · 공개 68일 차"
-        },
-        {
-          "repo": "zuhairhalawa/idorbite",
-          "score": 2.815,
-          "stars_week": 137,
-          "stars_week_estimated": true,
-          "stars": 863,
-          "age_days": 44,
-          "reason": "최근 7일 ★ 약 +137 (추정) · 공개 44일 차"
         }
       ]
     },

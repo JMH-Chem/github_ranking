@@ -36,5 +36,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/368971516?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "Rust로 만든 프로그램을 찾아 설치·업데이트하는 오픈소스 앱 스토어 겸 패키지 관리자",
+    "summary": "Rustyard는 Rust로 작성된 애플리케이션만 모아 둔 무료 오픈소스 앱 스토어이자 패키지 관리자다. 평소 쓰는 프로그램 이름(예: VS Code, grep, TeamViewer)을 입력하면 이를 대신할 Rust 프로그램(Zed, ripgrep, RustDesk 등)과 얼마나 완전히 대체하는지, 아직 못 하는 일이 무엇인지 보여 준다. 설치할 때는 공개된 체크섬으로 파일을 검증하고 사용자 계정 안에 설치하며, 계정·원격 수집·백그라운드 서비스 없이 오프라인에서도 동작한다고 README는 설명한다. GPU로 그리는 데스크톱 앱과 같은 기능의 명령줄 도구가 있고, AI 에이전트용 MCP 서버와 키 없이 쓰는 REST API, 공개 레지스트리를 함께 제공한다.",
+    "features": [
+      "쓰고 있는 프로그램 이름으로 Rust 대체 프로그램을 찾고 기능을 비교한다.",
+      "체크섬으로 검증해 Windows·macOS·Linux에 한 번에 설치하고 깔끔하게 지운다.",
+      "컴퓨터에 있는 프로그램 중 Rust 앱으로 바꿀 수 있는 것을 찾아 준다.",
+      "데스크톱 앱과 같은 기능의 명령줄 도구를 제공한다.",
+      "AI 에이전트용 MCP 서버, REST API, JSON으로 된 공개 앱 목록을 제공한다."
+    ],
+    "use_cases": "익숙한 도구를 더 가볍고 빠른 Rust 프로그램으로 바꿔 보고 싶은 개발자에게 맞다. 앱 목록이 공개 데이터라 Rust 앱을 소개하는 서비스나 에이전트를 만들 때도 쓸 수 있다.",
+    "category": "devtools",
+    "generated_at": "2026-12-22",
+    "readme_sha": "371cb2c25747212c75bdc1f12c45286c5e12f7c4",
+    "readme_truncated": false
+  }
 }

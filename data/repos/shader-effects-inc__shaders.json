@@ -25,5 +25,21 @@
   "archived": false,
   "is_fork": false,
   "owner_avatar": "https://avatars.githubusercontent.com/u/265144305?v=4",
-  "last_seen": "2026-W51"
+  "last_seen": "2026-W51",
+  "ko": {
+    "one_liner": "AI 에이전트와 함께 WebGPU 그래픽 효과를 디자인해 웹 컴포넌트로 넣는 도구와 그 렌더링 엔진",
+    "summary": "Shaders는 그라데이션, 노이즈, 유리, 금속, 빛, 왜곡, 흐림, 커서 효과 같은 인터랙티브 그래픽 효과를 웹 페이지에 넣는 도구다. 데스크톱 앱에서 Claude Code·Cursor·Codex 같은 MCP 에이전트에게 원하는 효과를 말하면 무한 캔버스 위에 만들어 주고, 사람이 직접 색·속도 등을 조정한 뒤 에이전트가 프로젝트에 일반 컴포넌트 코드로 설치한다. 이 저장소에는 그 코드가 돌아가는 WebGPU 렌더러와 200개가 넘는 컴포넌트가 들어 있으며, MIT 라이선스의 `shaders` npm 패키지로 앱 없이도 React·Vue·Svelte·Solid나 순수 JavaScript에서 쓸 수 있다. 데스크톱 앱은 무료로 쓸 수 있고, 에이전트 편집 무제한과 프로 셰이더 라이브러리는 유료 요금제에 포함된다.",
+    "features": [
+      "200개가 넘는 WebGPU 효과 컴포넌트를 겹치고 섞고 마스킹해 쓸 수 있다.",
+      "React, Vue, Svelte, Solid와 순수 JavaScript에서 같은 컴포넌트와 속성으로 동작한다.",
+      "MCP로 AI 에이전트가 캔버스에서 효과를 디자인하고 프로젝트에 설치하게 한다.",
+      "CLI로 디자인한 효과를 프로젝트에 컴포넌트 파일로 넣고 변경 사항을 동기화한다.",
+      "WGSL로 직접 새 효과 컴포넌트를 만들 수 있다."
+    ],
+    "use_cases": "웹사이트 첫 화면 배경이나 카드에 움직이는 그래픽 효과를 넣고 싶은 프런트엔드 개발자와 디자이너에게 맞다. WebGPU를 지원하지 않는 브라우저에서는 효과 영역이 투명하게 남는다.",
+    "category": "web",
+    "generated_at": "2026-12-22",
+    "readme_sha": "9bceb248121443b0e90abb493c3c9d17a0c4415a",
+    "readme_truncated": false
+  }
 }
